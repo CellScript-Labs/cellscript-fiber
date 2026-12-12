@@ -10,9 +10,9 @@ A funding spend uses a single group input and 112 raw witness bytes. The Type te
 
 The original funding Lock delegates Schnorr authentication to ckb-auth. The Rust commitment Lock and the external verifier require separate cycle budgets and code identities.
 
-## Paired funding Lock
+## Native Lock comparison
 
-See [the separate authentication experiment](FUNDING.md) for signed funding, per-generation CKB-VM costs and verifier identity checks. The following evidence covers the earlier framing test only.
+The native Lock artifacts have 23 accepted and 29 rejected comparisons across [funding](FUNDING.md) and [commitment](COMMITMENT.md). Verdicts match. Rejection numbers differ on 26 rows. The unchanged reference suite passes 19 tests on Rust, 7 on native Locks and 19 on separate numeric diagnostics. Only the native Locks run in the [paired signed trial](SIGNED_NODE.md). These are different checks. The framing experiment below predates all three.
 
 ## Earlier Type-group experiment
 
@@ -20,7 +20,7 @@ Run `./scripts/check.sh` on Linux x86-64. The pinned compiler is `1f465296`, Rus
 
 This is a CellScript-only predicate experiment. Expected verdicts come from reading the named upstream branch. Original-ELF results are absent. The fixture uses an auxiliary Type group to exercise these rules, and always-success Locks for isolation. Synthetic input and output counts refer to the selected group. Script verification here excludes node-level capacity balance, signature and deployment checks.
 
-[Recorded rows](measurements.json) contain 8 cases with 1 expected accepts and 7 expected rejections. The test checks all rows against the tracked results. The CellScript source has 9 physical lines excluding blanks and full-line comments. Source length does not measure development time.
+[Recorded rows](measurements.json) contain 8 cases with 1 expected acceptance and 7 expected rejections. The test checks all rows against the tracked results. The CellScript source has 9 physical lines excluding blanks and full-line comments. Source length does not measure development time.
 
 | Program | ELF bytes | Code cell CKB | Accept cycles, sum | Reject cycles, sum | Peak stack bytes | Peak touched bytes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -28,8 +28,8 @@ This is a CellScript-only predicate experiment. Expected verdicts come from read
 
 The stack measurement is maximum displacement after argv setup. Touched memory counts distinct 4 KiB guest pages including initialization and syscalls. Neither is host RSS or a worst-case bound. The code cell estimate uses CKB occupied capacity for the measured bytes, a Lock with 20 argument bytes and no Type. It excludes transaction fees and upgrade infrastructure. The measurements cover only the listed inputs. A relative speed or size comparison requires the matching original program.
 
-## Acceptance boundary
+## Framing experiment boundary
 
 The test stops before authentication. It does not compute the funding digest, bind the 20-byte Lock argument, run Schnorr verification, execute commitment paths or infer a live channel state. Synthetic signature bytes only exercise framing.
 
-The independent checker admits structural artifact evidence. Strict ProofPlan issue counts are metadata checks. Review context reads, lifecycle effects and process effects in `target/artifacts/*.elf.meta.json`. No Developer or Architect ProtocolBundle acceptance, signed node run, production authorization, audit or mainnet identity is claimed. A new ELF can change the code hash, Script group identity, dependency path and signing message. A synthetic script hash is fixture-specific. See the [handover checklist](HANDOVER.md).
+The independent checker admits structural artifact evidence. Strict ProofPlan issue counts are metadata checks. Review context reads, lifecycle effects and process effects in `target/artifacts/*.elf.meta.json`. No Developer or Architect ProtocolBundle acceptance, production authorization, audit or mainnet identity is claimed. A new ELF can change the code hash, Script group identity, dependency path and signing message. A synthetic script hash is fixture-specific. See the [handover checklist](HANDOVER.md).

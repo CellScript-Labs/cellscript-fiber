@@ -1,13 +1,13 @@
 module fiber::funding;
 
-public lock unlock() {
+private fn validate() -> u64 {
     let input = source::group_input(0);
-    require ckb::cell_count(input) == 1;
-    require witness::size(input) == 112;
+    if ckb::cell_count(input) != 1 { return 5; }
+    if witness::size(input) != 112 { return 6; }
     for i in 0..4 {
-        require witness::u32_le(input, i * 4) == 16;
+        if witness::u32_le(input, i * 4) != 16 { return 7; }
     }
-    require ckb::cell_lock_size(input) >= 73;
+    if ckb::cell_lock_size(input) < 73 { return 255; }
 
     let auth = Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72");
     let deps = ckb::cell_count(source::cell_dep(0));
@@ -18,7 +18,7 @@ public lock unlock() {
             break;
         }
     }
-    require selected < deps;
+    if selected == deps { return 8; }
 
     let mut args: Vec<u8> = Vec::new();
     args.push(7 as u8);
@@ -33,6 +33,15 @@ public lock unlock() {
         args.push(ckb::cell_lock_u8(input, 53 + i) as u8);
     }
     ckb::trusted_exec_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), args, 1, 96, 32, 20);
-    require false;
-    true
+    // EXEC never returns on a successful process replacement.
+    return 8;
+}
+
+public lock unlock() {
+    validate() == 0
+}
+
+// Diagnostic entry only. Its metadata selects a Type group.
+public action diagnostic() -> u64 {
+    return validate();
 }

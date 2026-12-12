@@ -2,7 +2,7 @@
 
 ## Evidence boundary · High · Open
 
-Run `./scripts/check.sh` to reproduce the [12 signed funding pairs](docs/funding.json) and [8 earlier envelope checks](docs/measurements.json). The commitment Lock, full lifecycle, both assurance modes and pinned node execution remain open.
+Run `./scripts/check.sh` for [12 funding](docs/funding.json) and [40 commitment](docs/commitments.json) comparisons plus the [eight framing checks](docs/measurements.json). The [pinned signed trial](docs/SIGNED_NODE.md) covers opening, joint commitments, split payout and revocation. Developer and Architect assurance products, live HTLC and token transitions and off-chain integration remain open.
 
 Track these as integration gaps. No compiler defect is inferred from an unfinished protocol. Resolve them with generic role and witness bindings and compare against actual reference executions. Record each compiler change separately from the protocol revision.
 
@@ -20,15 +20,19 @@ A downstream Rust consumer enabling only `vm-runner` with default features disab
 
 See the [unfiled issue candidate and minimal reproducer](https://github.com/CellScript-Labs/cellscript-ickb/blob/main/docs/ISSUE_NATIVE_FEATURES.md). Test the supported library feature combinations in isolation and gate CLI-only imports consistently. The same build configuration is used by all ten initial projects.
 
-## Exit compatibility inventory · Medium · Open
 
-Run `./scripts/check.sh` with compiler `1f465296` and the pinned dependencies. Inspect the [paired observations](docs/funding.json) for the [translated entry](funding/src/main.cell). For example, `BadPrefix` returns 7 upstream and 5 in the translation. A client using the upstream numeric error table would need a stable way to distinguish these failures. All 12 verdicts agree, but 4 of 7 rejections have different numbers. The signer and external auth program have their own error conventions. Check which generation ran.
+## Lock error compatibility · High · Open
 
-Rows below are one-based positions in the paired array. Only differing exits are shown. Preserve the observed number and check the failing condition using the trace and the matching artifact before assigning a business meaning. See the [cross-project SDK issue candidate](https://github.com/CellScript-Labs/cellscript-nervina-dex/blob/2b8dfef792685256ae507d7c6b1dfc1036c25c5c/docs/ISSUE_EXIT_DIAGNOSTICS.md).
+With 1f465296 run `./scripts/check.sh` then `./scripts/upstream.sh native`. Only 7/19 tests pass. One funding and eleven commitment tests halt on the expected rejection number. The 52 selected acceptance decisions agree, including 29 rejections. Four funding cases (BadPrefix, Short, Long, MissingAuth) and all 22 commitment rejections differ numerically. The [old funding report](https://github.com/CellScript-Labs/cellscript-fiber/blob/73c9b45536160a9310c75a0a8914bfbbc3f0f3fe/docs/funding.json) preserves the earlier result. The [new register](docs/ISSUE_LOCK_EXITS.md) separates source-level false from failed SPAWN/WAIT and links the cross-project SDK candidate.
 
-| Row | Fixture | Upstream exit | Translated exit |
-| ---: | --- | ---: | ---: |
-| 7 | `BadPrefix` | 7 | 5 |
-| 8 | `Short` | 6 | 5 |
-| 9 | `Long` | 6 | 5 |
-| 12 | `MissingAuth` | 8 | 5 |
+## Binding diagnostics · Low · Open
+
+On 1f465296 use a scratch copy of [the commitment package](commitment/Cell.toml). Change `scope = "helper:revoke"` to `scope = "action:unlock"` and rebuild with the same strict policy after refreshing the scratch lock. The missing exact declaration correctly fails with E2113. During initial authoring the diagnostic named `helper:revoke` but reported line 0, column 0. A span pointing at the trusted call and the available manifest entries would shorten debugging. Keep the exact scope requirement. Both verifier declarations are now bound to private helpers and checked at build time.
+
+## Assignment syntax · Low · Authoring limitation
+
+On 1f465296 replace `records = records - 1;` in [the validator](commitment/src/main.cell) with `records -= 1;`. The parser reports an unexpected `=` in an expression. `+=` works in the same loop. A diagnostic naming the unsupported operator and the explicit assignment would clarify the grammar. The implementation uses ordinary subtraction. No changed arithmetic semantics are requested.
+
+## Parent stack growth · Medium · Measurement
+
+On 1f465296 run `./scripts/check.sh` and inspect [the revocation comparison](docs/commitments.json) and [funding](docs/funding.json). Maximum observed parent stack displacement grows from 3,776 to 17,472 bytes on commitment and from 2,576 to 5,072 on funding. The maxima include all recorded cases. The native validator should avoid retaining unnecessary scratch storage across helpers. Evaluate generic frame lifetime analysis against identical fixtures and separately measure the external child. This comparison with Rust does not establish a regression from an earlier compiler.

@@ -108,7 +108,11 @@ fn compare_funding_programs() {
     use FundingCase::*;
     let result = cellscript::compile_path_with_executable_surface_policy(
         "funding",
-        cellscript::CompileOptions { target: Some("riscv64-elf".into()), target_profile: Some("ckb".into()), ..Default::default() },
+        cellscript::CompileOptions {
+            target: Some("riscv64-elf".into()),
+            target_profile: Some("ckb".into()),
+            ..Default::default()
+        },
         Some(cellscript::CompileEntryScope::Lock("unlock".into())),
         cellscript::ExecutableSurfacePolicy::DenyFailClosed,
     )
@@ -122,12 +126,14 @@ fn compare_funding_programs() {
     let external = runtime["trusted_external_verifiers"].as_array().unwrap();
     assert_eq!(external.len(), 1);
     assert_eq!(external[0]["code_hash"], hex::encode(blake2b_256(&auth)));
-    assert_eq!(external[0]["scope"], "lock:unlock");
+    assert_eq!(external[0]["scope"], "helper:validate");
     assert_eq!(external[0]["compiler_proves_internal_semantics"], false);
     assert_eq!(external[0]["adapter"], "hex4-v1");
     let access = runtime["ckb_runtime_accesses"].as_array().unwrap().iter().find(|r| r["syscall"] == "EXEC").unwrap();
     assert_eq!(access["provenance"]["index"]["kind"], "dynamic");
     assert_eq!(access["provenance"]["index"]["binding"], "selected");
+    assert_eq!(translated, std::fs::read("target/artifacts/funding.elf").unwrap());
+    let diagnostic = std::fs::read("target/artifacts/funding-diagnostic.elf").unwrap();
     let mut rows = vec![];
     for (case, exit) in [
         (Signed, 0),
@@ -147,12 +153,21 @@ fn compare_funding_programs() {
         let a = measure(&original, &auth, case, exit == 0);
         assert_eq!(a["exit"], exit);
         let b = measure(translated, &auth, case, exit == 0);
+        let d = measure(&diagnostic, &auth, case, exit == 0);
+        assert_eq!(d["exit"], exit);
+        let native_exit = if matches!(exit, 6..=8) { 5 } else { exit };
+        assert_eq!(b["exit"], native_exit);
+        assert_eq!(a["tx_bytes"], d["tx_bytes"]);
+        if case != WrongDomain {
+            assert_eq!(a["signing_digest"], d["signing_digest"]);
+            assert_eq!(a["witness_digest"], d["witness_digest"]);
+        }
         assert_eq!(a["tx_bytes"], b["tx_bytes"]);
         if case != WrongDomain {
             assert_eq!(a["signing_digest"], b["signing_digest"]);
             assert_eq!(a["witness_digest"], b["witness_digest"]);
         }
-        rows.push(json!({"case":case,"upstream":a,"cellscript":b}));
+        rows.push(json!({"case":case,"upstream":a,"cellscript":b,"diagnostic":d}));
     }
     std::fs::write("target/funding.json", serde_json::to_string_pretty(&rows).unwrap() + "\n").unwrap();
     assert_eq!(serde_json::from_str::<Value>(&std::fs::read_to_string("docs/funding.json").unwrap()).unwrap(), json!(rows));

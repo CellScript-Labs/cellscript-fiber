@@ -2,3 +2,5 @@
 /.deps/
 /src/.cell/
 /funding/.cell/
+/commitment/.cell/
+/node/target/

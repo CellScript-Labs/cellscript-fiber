@@ -1,6 +1,6 @@
 # Fiber Scripts in CellScript
 
-**Experimental research.** The funding Lock matches 12 paired CKB-VM verdicts and passes the upstream MuSig2 success case. Do not use these artifacts to control funds.
+**Experimental research.** The native funding and commitment Locks match all 52 paired verdicts. **26 rejection codes differ.** Only 7 of 19 unmodified upstream tests pass with the native Locks. Do not use these artifacts to control funds.
 
 | Reference | Identity |
 | --- | --- |
@@ -22,11 +22,11 @@ Until such an arrangement is established, this repository remains an independent
 
 ## What runs today
 
-The funding Lock checks the raw 112-byte witness, computes the signing message with cleared CellDeps and calls the hash-bound upstream ckb-auth Schnorr verifier. The first eight-case [envelope probe](src/main.cell) is retained separately.
+[Funding](funding/src/main.cell) validates the raw envelope, computes the channel signing digest and replaces its VM with the pinned Schnorr verifier. [Commitment](commitment/src/main.cell) handles partial settlement, both payment hash layouts, expiry, typed amounts and revocation. It spawns and waits for the original auth verifier. A [local node trial](docs/SIGNED_NODE.md) exercises a two-party opening, two jointly signed commitments per implementation, a split payout and a revocation on each side.
 
-[Funding Lock](funding/src/main.cell) · [Signed replay](docs/FUNDING.md) · [Original entry](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs) · [Evidence and limits](docs/EQUIVALENCE.md) · [CellScript feedback](CELLSCRIPT_FEEDBACK.md)
+The native Locks return booleans. The [upstream suite](scripts/upstream.sh) checks specific error numbers, including inside successful lifecycle tests. A separate numeric diagnostic entry for each program passes 19 of 19 tests when substituted in that harness. It has Type-group metadata and is excluded from the signed node trial. [Review the distinction](docs/COMMITMENT.md) before interpreting those results.
 
-Commitment scripts, HTLCs, signed node inclusion and complete channel transitions remain open. This project depends on the pinned upstream auth binary.
+[Funding measurements](docs/FUNDING.md) · [Commitment measurements](docs/COMMITMENT.md) · [Evidence and limits](docs/EQUIVALENCE.md) · [CellScript feedback](CELLSCRIPT_FEEDBACK.md)
 
 ## Reproduce
 
@@ -38,4 +38,6 @@ rustup toolchain install 1.85.1 --profile minimal --component llvm-tools-preview
 ./scripts/check.sh
 ```
 
-The script prepares pinned source dependencies locally and runs locked Cargo builds and tests. No sibling CellScript checkout is required. The build writes RISC-V ELF, metadata, lowering records and source maps to `target/artifacts` and passes all four to the independent checker. The funding replay compares `target/funding.json` with [paired results](docs/funding.json). The earlier probe writes `target/measurements.json` and checks it against the [recorded rows](docs/measurements.json). See [handover notes](docs/HANDOVER.md) before changing a pin.
+The check builds the pinned sources, runs the original suite, compares the [funding](docs/funding.json) and [commitment](docs/commitments.json) fixtures, replays the earlier [framing probe](docs/measurements.json), runs the numeric diagnostic suite and verifies the saved signed transactions offline. All ELF, metadata, lowering records and source maps pass through the independent checker. No sibling workspace is required.
+
+Run `./scripts/upstream.sh native` after the check to reproduce the **failing** upstream numeric assertions directly. It returns the upstream failure status. Run `./scripts/node.sh` to repeat the check and create a fresh local chain. See [node prerequisites](docs/SIGNED_NODE.md) and [handover notes](docs/HANDOVER.md). No production replacement, channel migration or mainnet deployment is authorized.

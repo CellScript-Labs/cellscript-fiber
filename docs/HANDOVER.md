@@ -11,3 +11,7 @@
 Keep funding and commitment transactions separate. Resolve channel state and dependency identities before selecting the witness representation. Do not let an ordinary transaction signature substitute for the channel signing digest.
 
 This is a design constraint for future ProtocolBundle and Recipe replay. No signed bundle or cross-protocol composition is claimed.
+
+## Release blockers
+
+Repeat `./scripts/upstream.sh native` and track the 12 [failing error assertions](COMMITMENT.md). Keep the diagnostic action outside any deployment plan. Run [the fresh signed trial](SIGNED_NODE.md) before and after changing a pin. Review both Lock identities in pre-signed transactions and their successors. Preserve old signing domains, scripts and dependencies for outstanding channels. The local fixture does not establish compatibility with live channels or the off-chain node. Confirm permission for any redistribution of upstream material separately.

@@ -14,7 +14,7 @@ target_profile = "ckb"
 [[deploy.ckb.trusted_external_verifiers]]
 schema = "cellscript-trusted-external-verifier-v1"
 name = "fiber-ckb-auth"
-scope = "lock:unlock"
+scope = "helper:validate"
 operation = "exec"
 adapter = "hex4-v1"
 code_hash = "24cbc0576afd0bb1e73871363d4724d5a09f428c16090a0f2cb71de6a4221372"

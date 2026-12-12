@@ -160,3 +160,6 @@ fn scenarios() -> Vec<Case> {
 
 #[path = "support/funding.rs"]
 mod funding;
+
+#[path = "support/commitment.rs"]
+mod commitment;

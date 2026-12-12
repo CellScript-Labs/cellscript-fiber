@@ -6,11 +6,11 @@ resolver_model = "single-package-coordinate-v1"
 edition = "2027"
 name = "fiber-funding"
 version = "0.1.0"
-source_hash = "d60714cf6348c3f49d6caeb264be91ec07ce11521542194749f7d59a96906624"
+source_hash = "8cbc5184a6a0979718adb89123bf5459baa0e560d13086e17dd4346d8b214589"
 compiler_requirement = "=0.33.0-alpha.2"
 resolver_compiler_version = "0.33.0-alpha.2"
 
 [root]
-manifest_digest = "sha256:5758dc2dffe3e6abb1a74bc69694d3211e0226197d3cb77fab7c865a92c1b7fd"
+manifest_digest = "sha256:fdc5ec74beeae4aca8a5c77471c89a0669db35146b84e9161cc8c94a3ab070c0"
 
 [dependencies]

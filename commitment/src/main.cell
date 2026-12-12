@@ -1,0 +1,313 @@
+module fiber::commitment;
+
+// Script args follow the 53-byte Molecule Script prefix.
+private const ARG: u64 = 53;
+private const PARTIES: u64 = 72;
+private const REMOTE: u64 = 254;
+private const LOCAL: u64 = 255;
+
+private fn auth_index() -> u64 {
+    let auth = Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72");
+    let n = ckb::cell_count(source::cell_dep(0));
+    for i in 0..n {
+        if ckb::cell_data_hash_field(source::cell_dep(i)) == auth { return i; }
+    }
+    return n;
+}
+
+private fn delay() -> u64 {
+    let mut value: u64 = 0;
+    for i in 0..8 {
+        value = value * 256 + ckb::cell_lock_u8(source::group_input(0), ARG + 27 - i);
+    }
+    return value;
+}
+
+// Match ckb-std epoch comparison, including zero-length normalization and
+// the upstream scale factor when a fractional HTLC delay exceeds 1800.
+private fn mature(part: u64) -> bool {
+    let cell = source::group_input(0);
+    if ckb::cell_lock_u8(cell, ARG + 56) != 0 { return true; }
+    let actual = ckb::input_since_at(cell);
+    let minimum = delay();
+    if actual >> 61 != 5 { return false; }
+    if (minimum >> 61) & 3 != 1 { return false; }
+    if part == 3 && minimum >> 63 != 1 { return false; }
+    let mut index = (minimum >> 24) & 65535;
+    let mut length = (minimum >> 40) & 65535;
+    if length == 0 { index = 0; length = 1; }
+    let mut number = minimum & 16777215;
+    if part != 3 {
+        let top = (number * length + index) * part;
+        length = length * 3;
+        number = top / length;
+        index = top % length;
+        if length > 1800 {
+            let scale = length / 1800 + 1;
+            index = index / scale;
+            length = length / scale;
+        }
+    }
+    let now = actual & 16777215;
+    if now != number { return now > number; }
+    let blocks = (actual >> 40) & 65535;
+    if blocks == 0 { return index == 0; }
+    return ((actual >> 24) & 65535) * length >= index * blocks;
+}
+
+private fn timestamp() -> u64 {
+    let n = ckb::cell_count(source::input(0));
+    for i in 0..n {
+        let since = ckb::input_since_at(source::input(i));
+        if since >> 61 == 2 { return since; }
+    }
+    return 0;
+}
+
+// Revocation signs the first serialized output and its Molecule Bytes,
+// followed by the aggregate key hash, delay and big-endian new version.
+private fn revoke() -> u64 {
+    let w = source::group_input(0);
+    if witness::size(w) != 121 { return 13; }
+    for i in 0..8 {
+        let old = ckb::cell_lock_u8(w, ARG + 28 + i);
+        let next = witness::byte(w, 17 + i);
+        if old > next { return 17; }
+        if old < next { break; }
+    }
+    let raw = ckb::transaction_u32_le(4);
+    let outputs = raw + ckb::transaction_u32_le(raw + 20);
+    let data = raw + ckb::transaction_u32_le(raw + 24);
+    let output_start = outputs + ckb::transaction_u32_le(outputs + 4);
+    let data_start = data + ckb::transaction_u32_le(data + 4);
+    let offsets: Vec<u64> = [output_start, data_start];
+    let lengths: Vec<u64> = [ckb::transaction_u32_le(output_start), ckb::transaction_u32_le(data_start) + 4];
+    let prefix: Vec<u8> = [];
+    let mut suffix: Vec<u8> = Vec::new();
+    for i in 0..28 { suffix.push(ckb::cell_lock_u8(w, ARG + i) as u8); }
+    for i in 0..8 { suffix.push(witness::byte(w, 17 + i) as u8); }
+    let digest = ckb::transaction_blake2b_gather(offsets, lengths, prefix, suffix).0;
+    let mut payload: Vec<u8> = Vec::new();
+    payload.push(7 as u8);
+    for i in 25..121 { payload.push(witness::byte(w, i) as u8); }
+    for i in 0..32 { payload.push(digest[i]); }
+    for i in 0..20 { payload.push(ckb::cell_lock_u8(w, ARG + i) as u8); }
+    let selected = auth_index();
+    if selected == ckb::cell_count(source::cell_dep(0)) { return 23; }
+    ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 96, 32, 20);
+    return 0;
+}
+
+private fn amount_at(offset: u64) -> u128 {
+    let w = source::group_input(0);
+    let low = witness::u64_le(w, offset) as u128;
+    let high = witness::u64_le(w, offset + 8) as u128;
+    return high * 4294967296 * 4294967296 + low;
+}
+
+private fn preimage(entry: u64, width: u64, unlock: u64) -> bool {
+    let w = source::group_input(0);
+    let mut size: u64 = 0;
+    if witness::byte(w, unlock + 1) == 1 { size = 32; }
+    let mut hash = witness::blake2b_span(w, unlock + 67, size);
+    if (witness::byte(w, entry) & 2) != 0 {
+        if size == 32 {
+            hash = ckb::hash_sha256(Hash::from_bytes(witness::bytes32(w, unlock + 67)));
+        } else {
+            // SHA-256 of the empty slice returned for an absent preimage.
+            hash = Hash::from_bytes(b"\xe3\xb0\xc4\x42\x98\xfc\x1c\x14\x9a\xfb\xf4\xc8\x99\x6f\xb9\x24\x27\xae\x41\xe4\x64\x9b\x93\x4c\xa4\x95\x99\x1b\x78\x52\xb8\x55");
+        }
+    }
+    let digest = hash.0;
+    for i in 0..width {
+        if witness::byte(w, entry + 17 + i) != digest[i] as u64 { return false; }
+    }
+    return true;
+}
+
+private fn authenticate(unlock: u64, key: u64, selected: u64, digest: Hash) -> u64 {
+    let w = source::group_input(0);
+    let mut payload: Vec<u8> = Vec::new();
+    payload.push(0 as u8);
+    for i in 0..65 { payload.push(witness::byte(w, unlock + 2 + i) as u8); }
+    let message = digest.0;
+    for i in 0..32 { payload.push(message[i]); }
+    for i in 0..20 { payload.push(witness::byte(w, key + i) as u8); }
+    ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 65, 32, 20);
+    return 0;
+}
+
+private fn successor(expected: Hash, value: u128, party: bool) -> u64 {
+    let before = source::group_input(0);
+    let after = source::output(0);
+    let size = ckb::cell_lock_size(before);
+    if ckb::cell_lock_size(after) != size { return 19; }
+    // Includes code hash, hash type, args length and the first 36 argument bytes.
+    for i in 16..89 {
+        if ckb::cell_lock_u8(before, i) != ckb::cell_lock_u8(after, i) { return 19; }
+    }
+    let hash = expected.0;
+    for i in 0..20 {
+        if ckb::cell_lock_u8(after, ARG + 36 + i) != hash[i] as u64 { return 19; }
+    }
+    if ckb::cell_lock_u8(after, ARG + 56) != 1 { return 19; }
+    if size == 111 && ckb::cell_lock_u8(after, ARG + 57) != 1 { return 19; }
+    if ckb::cell_has_type(before) {
+        if !party && ckb::cell_capacity(before) != ckb::cell_capacity(after) { return 18; }
+        if !ckb::cell_has_type(after) { return 20; }
+        if ckb::cell_type_hash(before) != ckb::cell_type_hash(after) { return 20; }
+        if ckb::cell_data_size(after) < 16 { return 21; }
+        let high = ckb::cell_data_u64_le(after, 8) as u128;
+        let low = ckb::cell_data_u64_le(after, 0) as u128;
+        if high * 4294967296 * 4294967296 + low != value { return 21; }
+    } else {
+        if ckb::cell_has_type(after) { return 20; }
+        if ckb::cell_capacity(after) as u128 != value { return 18; }
+    }
+    return 0;
+}
+
+private fn validate() -> u64 {
+    let w = source::group_input(0);
+    if ckb::cell_count(w) != 1 { return 5; }
+    let size = ckb::cell_lock_size(w);
+    let mut width: u64 = 20;
+    if size == 111 {
+        if ckb::cell_lock_u8(w, ARG + 57) != 1 { return 12; }
+        width = 32;
+    } else {
+        if size != 110 { return 12; }
+    }
+    let n = witness::size(w);
+    if n < 17 { return 13; }
+    for i in 0..4 {
+        if witness::u32_le(w, i * 4) != 16 { return 14; }
+    }
+    if witness::byte(w, 16) == 0 { return revoke(); }
+    if n < 18 { return 13; }
+    let pending = witness::byte(w, 17);
+    let stride = 65 + width;
+    let parties = 18 + stride * pending;
+    let end = parties + PARTIES;
+    if n < end { return 13; }
+    let original = witness::blake2b_span(w, 17, end - 17).0;
+    for i in 0..20 {
+        if ckb::cell_lock_u8(w, ARG + 36 + i) != original[i] as u64 { return 15; }
+    }
+    if n == end { return 9; }
+
+    // Validate the complete unlock stream. The reference uses byte 16 only
+    // to select the branch, then walks records up to the end of the witness.
+    let mut cursor = end;
+    let mut records: u64 = 0;
+    for i in 0..((n - end) / 67 + 1) {
+        if cursor == n { break; }
+        if cursor + 67 > n { return 13; }
+        let tag = witness::byte(w, cursor);
+        if tag >= pending && tag < REMOTE { return 7; }
+        let flag = witness::byte(w, cursor + 1);
+        if flag > 1 { return 8; }
+        cursor += 67 + flag * 32;
+        if cursor > n { return 13; }
+        records += 1;
+    }
+    if cursor != n { return 13; }
+    let mut value = ckb::cell_capacity(w) as u128;
+    if ckb::cell_has_type(w) {
+        if ckb::cell_data_size(w) < 16 { return 21; }
+        let high = ckb::cell_data_u64_le(w, 8) as u128;
+        value = high * 4294967296 * 4294967296 + ckb::cell_data_u64_le(w, 0) as u128;
+    }
+    let expiry = timestamp();
+    let total = records;
+    let mut keep: Vec<u8> = Vec::new();
+    let mut remaining = pending;
+    cursor = end;
+    for i in 0..pending {
+        if cursor < n && witness::byte(w, cursor) == i {
+            let entry = 18 + i * stride;
+            if expiry == 0 {
+                if !mature(1) { return 6; }
+                if !preimage(entry, width, cursor) { return 22; }
+            } else {
+                if !mature(2) { return 6; }
+                let minimum = witness::u64_le(w, entry + stride - 8);
+                if minimum >> 61 != 2 { return 11; }
+                if (expiry & 0x00ffffffffffffff) < (minimum & 0x00ffffffffffffff) { return 11; }
+            }
+            let amount = amount_at(entry + 1);
+            if amount >= value { value = 0; } else { value = value - amount; }
+
+            cursor += 67 + witness::byte(w, cursor + 1) * 32;
+            records = records - 1;
+            remaining = remaining - 1;
+            keep.push(0 as u8);
+        } else {
+            keep.push(1 as u8);
+        }
+    }
+    if records > 1 { return 9; }
+    let mut settled: u64 = 0;
+    let mut complete = false;
+    if records == 1 {
+        settled = witness::byte(w, cursor);
+        if settled != REMOTE && settled != LOCAL { return 7; }
+        if !mature(3) { return 6; }
+        let mut key = parties;
+        let mut other = parties + 36;
+        if settled == LOCAL { key = parties + 36; other = parties; }
+        let amount = amount_at(key + 20);
+        if amount >= value { value = 0; } else { value = value - amount; }
+        complete = true;
+        for i in 0..36 {
+            if witness::byte(w, other + i) != 0 { complete = false; break; }
+        }
+
+    }
+    if value > 0 && !complete {
+        let mut prefix: Vec<u8> = Vec::new();
+        prefix.push(remaining as u8);
+        let mut suffix: Vec<u8> = Vec::new();
+        for i in 0..PARTIES {
+            if (settled == REMOTE && i < 36) || (settled == LOCAL && i >= 36) {
+                suffix.push(0 as u8);
+            } else {
+                suffix.push(witness::byte(w, parties + i) as u8);
+            }
+        }
+        let next = witness::blake2b_select_chunks(w, 18, stride, keep, prefix, suffix);
+        let status = successor(next, value, records == 1);
+        if status != 0 { return status; }
+    }
+
+    // The reference validates the successor before launching any auth child.
+    // Replay the checked record offsets in order without materializing signatures.
+    let selected = auth_index();
+    if selected == ckb::cell_count(source::cell_dep(0)) { return 23; }
+    let digest = ckb::raw_transaction_hash_without_cell_deps();
+    cursor = end;
+    for i in 0..total {
+        let tag = witness::byte(w, cursor);
+        let mut key = parties;
+        if tag == LOCAL { key += 36; }
+        if tag < REMOTE {
+            let entry = 18 + tag * stride;
+            let received = (witness::byte(w, entry) & 1) == 1;
+            key = entry + 17 + width;
+            if received == (expiry == 0) { key += 20; }
+        }
+        let status = authenticate(cursor, key, selected, digest);
+        if status != 0 { return status; }
+        cursor += 67 + witness::byte(w, cursor + 1) * 32;
+    }
+    return 0;
+}
+
+public lock unlock() {
+    validate() == 0
+}
+
+// Diagnostic entry only. Its metadata selects a Type group.
+public action diagnostic() -> u64 {
+    return validate();
+}
