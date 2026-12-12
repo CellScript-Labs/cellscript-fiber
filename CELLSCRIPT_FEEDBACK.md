@@ -8,6 +8,8 @@ Track these as integration gaps. No compiler defect is inferred from an unfinish
 
 ## Dynamic EXEC index display · Medium · Diagnostic candidate
 
+[Unfiled issue candidate and four-project comparison](docs/ISSUE_EXEC_INDEX.md)
+
 On compiler 1f465296 inspect `target/artifacts/funding.elf.meta.json` after running `./scripts/check.sh`. The claim text says `exec-process-replacement:CellDep#0`. Its structured index provenance correctly says `kind = dynamic` and `binding = selected`. The [funding tests](tests/support/funding.rs) select the same verifier at indexes 0, 1 and 2. The string can mislead reviewers who read it as a fixed dependency. A generic renderer should display the dynamic binding and reserve literal positions for statically known indexes. The structured record and real EXEC results agree.
 
 ## Native library feature selection · High · Open
