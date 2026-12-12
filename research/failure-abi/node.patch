@@ -1,0 +1,12 @@
+diff --git a/node/src/lifecycle.rs b/node/src/lifecycle.rs
+index 680b430..b5919a8 100644
+--- a/node/src/lifecycle.rs
++++ b/node/src/lifecycle.rs
+@@ -70 +69,0 @@ pub fn run(
+-        let exit = if translated && exit != 110 { 5 } else { exit };
+diff --git a/node/src/receipts.rs b/node/src/receipts.rs
+index 8863f14..1d92fd5 100644
+--- a/node/src/receipts.rs
++++ b/node/src/receipts.rs
+@@ -177 +176,0 @@ fn verify_leg(ctx: &mut Vm, saved: &Value, codes: &[String], keys: [PublicKey; 2
+-        let exit = if translated && i != 1 { 5 } else { exit };

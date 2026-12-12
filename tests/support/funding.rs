@@ -108,11 +108,7 @@ fn compare_funding_programs() {
     use FundingCase::*;
     let result = cellscript::compile_path_with_executable_surface_policy(
         "funding",
-        cellscript::CompileOptions {
-            target: Some("riscv64-elf".into()),
-            target_profile: Some("ckb".into()),
-            ..Default::default()
-        },
+        cellscript::CompileOptions { target: Some("riscv64-elf".into()), target_profile: Some("ckb".into()), ..Default::default() },
         Some(cellscript::CompileEntryScope::Lock("unlock".into())),
         cellscript::ExecutableSurfacePolicy::DenyFailClosed,
     )
@@ -155,8 +151,7 @@ fn compare_funding_programs() {
         let b = measure(translated, &auth, case, exit == 0);
         let d = measure(&diagnostic, &auth, case, exit == 0);
         assert_eq!(d["exit"], exit);
-        let native_exit = exit;
-        assert_eq!(b["exit"], native_exit);
+        assert_eq!(b["exit"], exit);
         assert_eq!(a["tx_bytes"], d["tx_bytes"]);
         if case != WrongDomain {
             assert_eq!(a["signing_digest"], d["signing_digest"]);
@@ -170,5 +165,8 @@ fn compare_funding_programs() {
         rows.push(json!({"case":case,"upstream":a,"cellscript":b,"diagnostic":d}));
     }
     std::fs::write("target/funding.json", serde_json::to_string_pretty(&rows).unwrap() + "\n").unwrap();
-    assert_eq!(serde_json::from_str::<Value>(&std::fs::read_to_string("docs/funding.json").unwrap()).unwrap(), json!(rows));
+    assert_eq!(
+        serde_json::from_str::<Value>(&std::fs::read_to_string("docs/failure-abi/funding.json").unwrap()).unwrap(),
+        json!(rows)
+    );
 }

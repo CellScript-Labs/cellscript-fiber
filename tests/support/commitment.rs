@@ -205,11 +205,7 @@ fn measure(elf: &[u8], auth: &[u8], case: Path, accept: bool) -> Value {
     let input =
         packed::CellOutput::new_builder().lock(lock.clone()).capacity(CAP).type_(token.then(|| receiver.clone()).pack()).build();
     let prev = packed::OutPoint::new([0x37u8; 32].pack(), 0);
-    ctx.create_cell_with_out_point(
-        prev.clone(),
-        input,
-        if token { Bytes::from(amount.to_le_bytes().to_vec()) } else { Bytes::new() },
-    );
+    ctx.create_cell_with_out_point(prev.clone(), input, if token { Bytes::from(amount.to_le_bytes().to_vec()) } else { Bytes::new() });
     builder = builder.input(packed::CellInput::new_builder().previous_output(prev).since(delay).build());
     if expiry {
         let prev = packed::OutPoint::new([0x38u8; 32].pack(), 0);
@@ -245,8 +241,7 @@ fn measure(elf: &[u8], auth: &[u8], case: Path, accept: bool) -> Value {
         }
         .to_be_bytes();
         msg = hash(
-            [raw.outputs().get(0).unwrap().as_slice(), raw.outputs_data().get(0).unwrap().as_slice(), &args[..28], &version]
-                .concat(),
+            [raw.outputs().get(0).unwrap().as_slice(), raw.outputs_data().get(0).unwrap().as_slice(), &args[..28], &version].concat(),
         );
         let signer = if case == WrongRevokeKey { local.keypair(&Secp256k1::new()) } else { revoke };
         let sig = Secp256k1::new().sign_schnorr_no_aux_rand(&msg, &signer);
@@ -367,10 +362,9 @@ fn compare_commitment_programs() {
         let a = measure(&original, &auth, case, exit == 0);
         assert_eq!(a["exit"], exit);
         let b = measure(&translated, &auth, case, exit == 0);
-        let translated_exit = if matches!(case, WrongKey | WrongRevokeKey) { 1 } else { exit };
         let d = measure(&diagnostic, &auth, case, exit == 0);
-        assert_eq!(d["exit"], translated_exit);
-        assert_eq!(b["exit"], translated_exit);
+        assert_eq!(d["exit"], exit);
+        assert_eq!(b["exit"], exit);
         assert_eq!(a["tx_bytes"], d["tx_bytes"]);
         assert_eq!(a["tx_bytes"], b["tx_bytes"]);
         let same = matches!(case, Subsequent | Saturating | Revoke | EqualVersion | OlderVersion | WrongRevokeKey);
@@ -380,5 +374,8 @@ fn compare_commitment_programs() {
         rows.push(json!({"case":case,"upstream":a,"cellscript":b,"diagnostic":d,"same_signing_digest":same}));
     }
     std::fs::write("target/commitments.json", serde_json::to_string_pretty(&rows).unwrap() + "\n").unwrap();
-    assert_eq!(serde_json::from_str::<Value>(&std::fs::read_to_string("docs/commitments.json").unwrap()).unwrap(), json!(rows));
+    assert_eq!(
+        serde_json::from_str::<Value>(&std::fs::read_to_string("docs/failure-abi/commitments.json").unwrap()).unwrap(),
+        json!(rows)
+    );
 }

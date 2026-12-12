@@ -114,7 +114,7 @@ private fn revoke() -> u64 {
     for i in 0..20 { payload.push(ckb::cell_lock_u8(w, ARG + i) as u8); }
     let selected = auth_index();
     require !(selected == ckb::cell_count(source::cell_dep(0))) else CommitmentError::AuthError;
-    ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 96, 32, 20);
+    require ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 96, 32, 20) else CommitmentError::AuthError;
     return 0;
 }
 
@@ -153,7 +153,7 @@ private fn authenticate(unlock: u64, key: u64, selected: u64, digest: Hash) -> u
     let message = digest.0;
     for i in 0..32 { payload.push(message[i]); }
     for i in 0..20 { payload.push(witness::byte(w, key + i) as u8); }
-    ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 65, 32, 20);
+    require ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 65, 32, 20) else CommitmentError::AuthError;
     return 0;
 }
 

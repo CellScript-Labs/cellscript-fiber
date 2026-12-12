@@ -10,8 +10,7 @@ fn main() {
         let package = name.trim_end_matches("-diagnostic");
         let src = if name == "main" { "src/main.cell".to_owned() } else { name.to_owned() };
         let file = Utf8Path::new("target/artifacts").join(format!("{name}.elf"));
-        let opts =
-            CompileOptions { target: Some("riscv64-elf".into()), target_profile: Some("ckb".into()), ..Default::default() };
+        let opts = CompileOptions { target: Some("riscv64-elf".into()), target_profile: Some("ckb".into()), ..Default::default() };
         let program = if name != "main" {
             cellscript::compile_path_with_executable_surface_policy(
                 package,
@@ -29,8 +28,7 @@ fn main() {
         .unwrap_or_else(|e| panic!("{src}: {e:?}"));
         if name != "main" {
             let meta = serde_json::to_value(&program.metadata).unwrap();
-            let (list, role, entry) =
-                if name == package { ("locks", "lock", "unlock") } else { ("actions", "type", "diagnostic") };
+            let (list, role, entry) = if name == package { ("locks", "lock", "unlock") } else { ("actions", "type", "diagnostic") };
             let selected = &meta[list][0];
             assert_eq!(selected["name"], entry);
             assert_eq!(selected["ckb_script_group"]["group_kind"], role);
@@ -38,7 +36,7 @@ fn main() {
             let (process, reads, count, helpers) = if package == "funding" {
                 (json!(["exec"]), 6, 29, vec!["helper:validate"])
             } else {
-                (json!(["spawn", "wait"]), 16, 138, vec!["helper:authenticate", "helper:revoke"])
+                (json!(["spawn", "wait"]), 16, 140, vec!["helper:authenticate", "helper:revoke"])
             };
             assert_eq!(effects["process_ops"], process);
             assert_eq!(effects["context_reads"].as_array().unwrap().len(), reads);
@@ -53,6 +51,12 @@ fn main() {
                 assert_eq!(verifier["code_hash"], "24cbc0576afd0bb1e73871363d4724d5a09f428c16090a0f2cb71de6a4221372");
                 assert_eq!(verifier["adapter"], "hex4-v1");
             }
+        }
+        if name != "main" {
+            let abi = program.metadata.typed_semantics.failure_abi.as_ref().expect("selected artifact needs its Failure ABI");
+            assert_eq!(abi.schema, cellscript_artifact_checker::FAILURE_ABI_SCHEMA);
+            assert!(!abi.assignments.is_empty());
+            assert!(abi.assignments.iter().all(|assignment| assignment.exit != 0));
         }
         program.write_to_path(&file).unwrap();
         let meta = program.default_metadata_path(&file);
