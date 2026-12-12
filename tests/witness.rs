@@ -1,5 +1,5 @@
 //! Inspect the archived ABI separately from signing and consensus replay.
-//! Only a declared WitnessArgs slot is decoded as WitnessArgs.
+//! The standard decoder is a separate transport probe. The declared encoding controls interpretation.
 use ckb_testtool::ckb_types::{packed, prelude::*};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
@@ -90,6 +90,8 @@ fn committed_witness_layouts() {
     assert_eq!(profile["upstream"], include_str!("../upstream.rev").trim());
     assert_eq!(profile["compiler"], include_str!("../compiler.rev").trim());
     let mut reviewed = 0;
+    let mut standard_transactions = 0;
+    let (mut tables, mut raw_empty, mut custom) = (0, 0, 0);
     for file in ["signed.json"] {
         let saved: Value = serde_json::from_slice(&fs::read(format!("docs/{file}")).unwrap()).unwrap();
 
@@ -125,6 +127,30 @@ fn committed_witness_layouts() {
             assert_eq!(expected["type_groups"], type_groups(&previous, tx["outputs"].as_array().unwrap()), "{path}");
             let locks = previous.iter().map(|c| &c["lock"]).collect::<Vec<_>>();
             assert_eq!(expected["lock_group_first"], json!(positions(&locks)), "{path}");
+            // Measure only this archived vector. Never infer the protocol codec from a successful parse.
+            let mut all_tables = true;
+            for raw in &slots {
+                match packed::WitnessArgs::from_slice(raw) {
+                    Ok(w) => {
+                        let rebuilt = packed::WitnessArgs::new_builder()
+                            .lock(w.lock())
+                            .input_type(w.input_type())
+                            .output_type(w.output_type())
+                            .build();
+                        assert_eq!(rebuilt.as_slice(), raw, "{path} WitnessArgs round trip");
+                        tables += 1;
+                    }
+                    Err(_) => {
+                        all_tables = false;
+                        if raw.is_empty() {
+                            raw_empty += 1;
+                        } else {
+                            custom += 1;
+                        }
+                    }
+                }
+            }
+            standard_transactions += usize::from(all_tables);
             let layout = expected["slots"].as_array().unwrap();
             assert_eq!(layout.len(), slots.len(), "{path}");
             for (i, (rule, data)) in layout.iter().zip(&slots).enumerate() {
@@ -140,13 +166,14 @@ fn committed_witness_layouts() {
         }
     }
     assert_eq!(reviewed, 11);
+    assert_eq!(standard_transactions, 1);
+    assert_eq!((tables, raw_empty, custom), (2, 0, 10));
 }
 
 #[test]
 fn witness_distinctions() {
     let none = packed::WitnessArgs::new_builder().build();
-    let empty =
-        packed::WitnessArgs::new_builder().output_type(Some(ckb_testtool::ckb_types::bytes::Bytes::new()).pack()).build();
+    let empty = packed::WitnessArgs::new_builder().output_type(Some(ckb_testtool::ckb_types::bytes::Bytes::new()).pack()).build();
     assert!(shape(none.as_slice(), "WitnessArgs")["output_type"].is_null());
     assert_eq!(shape(empty.as_slice(), "WitnessArgs")["output_type"], 0);
     assert!(packed::WitnessArgs::from_slice(&none.as_slice()[..15]).is_err());
