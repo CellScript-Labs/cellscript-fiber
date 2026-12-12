@@ -19,3 +19,16 @@ On compiler 1f465296 inspect `target/artifacts/funding.elf.meta.json` after runn
 A downstream Rust consumer enabling only `vm-runner` with default features disabled fails before compiling the protocol. An isolated empty consumer reproduced 246 compiler errors, including missing imports of base64, clap and colored. The expected outcome is either a working native library or one precise unsupported-feature diagnostic. This repository enables `cli` and `vm-runner` explicitly. CLI integration is a build dependency even when the consumer only needs compilation and VM execution.
 
 See the [unfiled issue candidate and minimal reproducer](https://github.com/CellScript-Labs/cellscript-ickb/blob/main/docs/ISSUE_NATIVE_FEATURES.md). Test the supported library feature combinations in isolation and gate CLI-only imports consistently. The same build configuration is used by all ten initial projects.
+
+## Exit compatibility inventory · Medium · Open
+
+Run `./scripts/check.sh` with compiler `1f465296` and the pinned dependencies. Inspect the [paired observations](docs/funding.json) for the [translated entry](funding/src/main.cell). For example, `BadPrefix` returns 7 upstream and 5 in the translation. A client using the upstream numeric error table would need a stable way to distinguish these failures. All 12 verdicts agree, but 4 of 7 rejections have different numbers. The signer and external auth program have their own error conventions. Check which generation ran.
+
+Rows below are one-based positions in the paired array. Only differing exits are shown. Preserve the observed number and check the failing condition using the trace and the matching artifact before assigning a business meaning. See the [cross-project SDK issue candidate](https://github.com/CellScript-Labs/cellscript-nervina-dex/blob/2b8dfef792685256ae507d7c6b1dfc1036c25c5c/docs/ISSUE_EXIT_DIAGNOSTICS.md).
+
+| Row | Fixture | Upstream exit | Translated exit |
+| ---: | --- | ---: | ---: |
+| 7 | `BadPrefix` | 7 | 5 |
+| 8 | `Short` | 6 | 5 |
+| 9 | `Long` | 6 | 5 |
+| 12 | `MissingAuth` | 8 | 5 |
