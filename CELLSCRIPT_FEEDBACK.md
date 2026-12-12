@@ -1,8 +1,14 @@
 # CellScript feedback · Fiber Scripts
 
+## Signing coverage differs from dependency binding · High · Verified interoperability boundary
+
+Run [the two-mode replay](research/mixed-bundle/) at `c4a998a86`. Both generated Lock encoders return zero entry bytes. The original 112, 157 and 121 byte records survive intact. The funding A signature can be reused when the order of the two dependencies changes. The verifier moves from 1 to 0 with a different transaction hash. The manifest, deployment and fresh bundle need review for the new transaction. Both modes reject a stale raw commitment and an incorrect Lock projection. The [checks](research/mixed-bundle/check.mjs) also exercise dynamic EXEC selection under schema 80.
+
+Preserve each signing domain explicitly and verify the actual external program. The digest of one raw slot cannot certify the remaining transaction. Automatic construction of a valid signature and general inference of its covered fields remain open. Retain the transaction ordering control for #144 and #145.
+
 ## Evidence boundary · High · Open
 
-Run `./scripts/check.sh` for [12 funding](docs/funding.json) and [40 commitment](docs/commitments.json) comparisons plus the [eight framing checks](docs/measurements.json). The [pinned signed trial](docs/SIGNED_NODE.md) covers opening, joint commitments, split payout and revocation. Developer and Architect assurance products, live HTLC and token transitions and off-chain integration remain open.
+Run `./scripts/check.sh` for [12 funding](docs/funding.json) and [40 commitment](docs/commitments.json) comparisons plus the [eight framing checks](docs/measurements.json). The [pinned signed trial](docs/SIGNED_NODE.md) covers opening, joint commitments, split payout and revocation. Developer and Architect reproduce the six selected transactions on the separate pin above. Live HTLC and token transitions and off-chain integration remain open.
 
 Track these as integration gaps. No compiler defect is inferred from an unfinished protocol. Resolve them with generic role and witness bindings and compare against actual reference executions. Record each compiler change separately from the protocol revision.
 
