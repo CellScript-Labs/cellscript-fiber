@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+[Native reimplementation and interoperability](docs/NATIVE.md) · New deployments prioritize equivalent authority, business outcomes and asset flows. Existing clients and Cells retain their protocol-specific requirements.
+
 **Experimental research at the original compiler pin.** The native funding and commitment Locks match all 52 paired verdicts. **26 rejection codes differ.** Only 7 of 19 unmodified upstream tests pass with the native Locks. Do not use these artifacts to control funds.
 
 | Reference | Identity |
