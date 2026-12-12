@@ -370,7 +370,7 @@ fn compare_commitment_programs() {
         let translated_exit = if matches!(case, WrongKey | WrongRevokeKey) { 1 } else { exit };
         let d = measure(&diagnostic, &auth, case, exit == 0);
         assert_eq!(d["exit"], translated_exit);
-        assert_eq!(b["exit"], if translated_exit <= 1 { translated_exit } else { 5 });
+        assert_eq!(b["exit"], translated_exit);
         assert_eq!(a["tx_bytes"], d["tx_bytes"]);
         assert_eq!(a["tx_bytes"], b["tx_bytes"]);
         let same = matches!(case, Subsequent | Saturating | Revoke | EqualVersion | OlderVersion | WrongRevokeKey);

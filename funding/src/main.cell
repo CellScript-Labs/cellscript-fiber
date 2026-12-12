@@ -1,13 +1,21 @@
 module fiber::funding;
 
+error FundingError {
+    MultipleInputs = 5,
+    WitnessLenError = 6,
+    EmptyWitnessArgsError = 7,
+    AuthError = 8,
+    MalformedArgs = -1,
+}
+
 private fn validate() -> u64 {
     let input = source::group_input(0);
-    if ckb::cell_count(input) != 1 { return 5; }
-    if witness::size(input) != 112 { return 6; }
+    require !(ckb::cell_count(input) != 1) else FundingError::MultipleInputs;
+    require !(witness::size(input) != 112) else FundingError::WitnessLenError;
     for i in 0..4 {
-        if witness::u32_le(input, i * 4) != 16 { return 7; }
+        require !(witness::u32_le(input, i * 4) != 16) else FundingError::EmptyWitnessArgsError;
     }
-    if ckb::cell_lock_size(input) < 73 { return 255; }
+    require !(ckb::cell_lock_size(input) < 73) else FundingError::MalformedArgs;
 
     let auth = Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72");
     let deps = ckb::cell_count(source::cell_dep(0));
@@ -18,7 +26,7 @@ private fn validate() -> u64 {
             break;
         }
     }
-    if selected == deps { return 8; }
+    require !(selected == deps) else FundingError::AuthError;
 
     let mut args: Vec<u8> = Vec::new();
     args.push(7 as u8);

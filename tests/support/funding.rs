@@ -155,7 +155,7 @@ fn compare_funding_programs() {
         let b = measure(translated, &auth, case, exit == 0);
         let d = measure(&diagnostic, &auth, case, exit == 0);
         assert_eq!(d["exit"], exit);
-        let native_exit = if matches!(exit, 6..=8) { 5 } else { exit };
+        let native_exit = exit;
         assert_eq!(b["exit"], native_exit);
         assert_eq!(a["tx_bytes"], d["tx_bytes"]);
         if case != WrongDomain {
