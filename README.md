@@ -22,6 +22,8 @@ Until such an arrangement is established, this repository remains an independent
 
 ## What runs today
 
+[Witness handling and review](docs/WITNESS.md) · [Recorded layouts](docs/witness.json)
+
 [Funding](funding/src/main.cell) validates the raw envelope, computes the channel signing digest and replaces its VM with the pinned Schnorr verifier. [Commitment](commitment/src/main.cell) handles partial settlement, both payment hash layouts, expiry, typed amounts and revocation. It spawns and waits for the original auth verifier. A [local node trial](docs/SIGNED_NODE.md) exercises a two-party opening, two jointly signed commitments per implementation, a split payout and a revocation on each side.
 
 The native Locks return booleans. The [upstream suite](scripts/upstream.sh) checks specific error numbers, including inside successful lifecycle tests. A separate numeric diagnostic entry for each program passes 19 of 19 tests when substituted in that harness. It has Type-group metadata and is excluded from the signed node trial. [Review the distinction](docs/COMMITMENT.md) before interpreting those results.

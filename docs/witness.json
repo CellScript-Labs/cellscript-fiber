@@ -1,0 +1,176 @@
+{
+  "upstream": "6bfcebfb62f2eee2af2cec881eaa795595268c58",
+  "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+  "files": {
+    "signed.json": {
+      "/cellscript/close": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 157
+          }
+        ],
+        "sha256": "076a557b9d0a3d1b6dd6a21b3341633261cd67293565b8d0128defeb22469051"
+      },
+      "/cellscript/funded": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 112
+          }
+        ],
+        "sha256": "03a6069b12fc59d6532cb53afc4a21cf051613df1cfbf0bf84b53f8f92b8d79e"
+      },
+      "/cellscript/partial": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 157
+          }
+        ],
+        "sha256": "91242522c8f1bdc73c61874a790bdfee122a8b37a2fa98b2637c0234df717dcd"
+      },
+      "/cellscript/revoked": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 121
+          }
+        ],
+        "sha256": "533c57deabfc1157901ae29792609b645b49e40b5c16b2ce9bb3106f1f9c4f1e"
+      },
+      "/cellscript/second": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 112
+          }
+        ],
+        "sha256": "2807f1258f7d2f3092f7676171e785f6dfdc40cc64abd35be19c2afc07581b5a"
+      },
+      "/deployment": {
+        "input_count": 168,
+        "setup": true,
+        "sha256": "f24e353dabb34470c7ae6d275a3b87ec27621bfe1e4f59df3eef4d5aeacf1599"
+      },
+      "/opening": {
+        "input_count": 2,
+        "lock_group_first": [
+          0,
+          1
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "WitnessArgs",
+            "lock": 65,
+            "input_type": null,
+            "output_type": null
+          },
+          {
+            "kind": "WitnessArgs",
+            "lock": 65,
+            "input_type": null,
+            "output_type": null
+          }
+        ],
+        "sha256": "77f43ef4dcbd29a9d6c080c514efcc1b224e5c91824c30523f2ff17d970031aa"
+      },
+      "/original/close": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 157
+          }
+        ],
+        "sha256": "5f212b61dd6e6997a44f52cd69f7256f2c023ed4ed53e6937f82e639287f06d2"
+      },
+      "/original/funded": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 112
+          }
+        ],
+        "sha256": "720a7f9bd8cd1a010c18c7d6b1a2795b952045353c072eeeb09ad0367e7c3930"
+      },
+      "/original/partial": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 157
+          }
+        ],
+        "sha256": "f9ce205e151ef41e160e4cefdbe6e7d386b077f6e57d7a9a098d60abce256e7f"
+      },
+      "/original/revoked": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 121
+          }
+        ],
+        "sha256": "a2aa9237a09201365b469f3827c17818cc91b45340b5dced571acb32c13c441a"
+      },
+      "/original/second": {
+        "input_count": 1,
+        "lock_group_first": [
+          0
+        ],
+        "type_groups": [],
+        "slots": [
+          {
+            "kind": "opaque",
+            "bytes": 112
+          }
+        ],
+        "sha256": "0bdedc9c203746b25dd44c692b79f7e08ec671f2ba930aac312557f6651edc8d"
+      }
+    }
+  }
+}
