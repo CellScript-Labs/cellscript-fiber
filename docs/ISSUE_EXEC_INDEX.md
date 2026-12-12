@@ -31,3 +31,7 @@ The [funding fixtures](../tests/support/funding.rs) select auth by hash. Run `./
 ## Expected result and acceptance
 
 Render the binding when the structured index is dynamic. Use a literal position only for a statically resolved index. Exercise a literal zero and both dynamic adapters, check consistency of summaries and references, and retain independent artifact validation. If a stable claim identifier includes this text, account for the versioned identity change. The evidence concerns presentation. Runtime hash checking and execution selected the intended verifier in these cases.
+
+## Resolution check · 2026-12-12
+
+Local change `79b5b531c` passed the dynamic and literal index checks in the compiler and editor. A VM-only downstream consumer exercised the eleven selected Locks across these four projects. The renderings now use `CellDep#$selected` or `CellDep#$position`. The eleven executables matched their pinned builds byte for byte. Recreate proof summaries and any metadata-bound bundle identities after upgrading. The research repositories retain their original compiler pin. Keep this candidate unfiled while the development fix awaits publication.

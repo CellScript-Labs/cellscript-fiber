@@ -20,6 +20,9 @@ A downstream Rust consumer enabling only `vm-runner` with default features disab
 
 See the [unfiled issue candidate and minimal reproducer](https://github.com/CellScript-Labs/cellscript-ickb/blob/main/docs/ISSUE_NATIVE_FEATURES.md). Test the supported library feature combinations in isolation and gate CLI-only imports consistently. The same build configuration is used by all ten initial projects.
 
+### Compiler follow-up · 2026-12-12
+
+The failure remains reproducible on this repository's compiler pin. Local compiler change `af72b53ec` separates the CLI from the native library and adds a standalone VM feature check. A separate Rust consumer with default features disabled compiled with `vm-runner` alone and could reference the compiled ProtocolBundle checker. The native feature matrix and the host build of the WASM feature passed. Recheck at a published revision before retiring the compatibility entry.
 
 ## Lock error compatibility · High · Open
 
@@ -36,3 +39,7 @@ On 1f465296 replace `records = records - 1;` in [the validator](commitment/src/m
 ## Parent stack growth · Medium · Measurement
 
 On 1f465296 run `./scripts/check.sh` and inspect [the revocation comparison](docs/commitments.json) and [funding](docs/funding.json). Maximum observed parent stack displacement grows from 3,776 to 17,472 bytes on commitment and from 2,576 to 5,072 on funding. The maxima include all recorded cases. The native validator should avoid retaining unnecessary scratch storage across helpers. Evaluate generic frame lifetime analysis against identical fixtures and separately measure the external child. This comparison with Rust does not establish a regression from an earlier compiler.
+
+## Dynamic EXEC follow-up · 2026-12-12
+
+Local compiler change `79b5b531c` renders `CellDep#$selected` in the obligation and ProofPlan. The legacy numeric projection stays zero. A separate VM-only consumer compiled `funding` with fail-closed code generation denied, validated each result and checked the strict proof report. All selected ELF bytes matched the pinned compiler. The change affects review metadata and can change verification identities. The issue remains open on the public pin.
