@@ -1,0 +1,18 @@
+--- a/tests/support/commitment.rs
++++ b/tests/support/commitment.rs
+@@ -298,4 +298,6 @@
+         assert_eq!(vm.generation, 0);
+         generations.push(json!({"id":vm.vm_id,"vm_version":vm.vm_version,"isa":vm.isa,"generation":vm.generation,"sha256":vm.program_sha256,"bytes":program.len(),
++            "instructions":vm.pcs.values().map(|pc|pc.instruction_cycles).sum::<u64>(),
++            "syscall_cycles":vm.pcs.values().map(|pc|pc.synchronous_syscall_cycles).sum::<u64>(),
+             "stack_bytes":vm.observed_stack_bytes,"touched_bytes":vm.touched_guest_page_bytes}));
+     }
+--- a/tests/support/funding.rs
++++ b/tests/support/funding.rs
+@@ -96,4 +96,6 @@
+         assert_eq!(vm.generation, id as u64);
+         generations.push(json!({"generation":id,"sha256":vm.program_sha256,"bytes":program.len(),
++            "instructions":vm.pcs.values().map(|pc|pc.instruction_cycles).sum::<u64>(),
++            "syscall_cycles":vm.pcs.values().map(|pc|pc.synchronous_syscall_cycles).sum::<u64>(),
+             "stack_bytes":vm.observed_stack_bytes,"touched_bytes":vm.touched_guest_page_bytes}));
+     }

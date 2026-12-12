@@ -4,6 +4,8 @@
 
 **[Existing channel witnesses and external verification](research/mixed-bundle/)** · The two ProtocolBundle modes reproduce five signed spends and one valid dependency reorder. The original `ckb-auth` verifies the signatures. The [mapped Lock study](research/failure-abi/) passes 19/19 upstream tests on its separate development pin.
 
+**[Frame allocation and verifier costs](research/function-frames/)** · All 52 exits hold across two compiler builds. Seven group cycle increases are split by VM generation.
+
 **Experimental research at the original compiler pin.** The native funding and commitment Locks match all 52 paired verdicts. **26 rejection codes differ.** Only 7 of 19 unmodified upstream tests pass with the native Locks. Do not use these artifacts to control funds.
 
 | Reference | Identity |
