@@ -1,0 +1,3492 @@
+[
+  {
+    "case": "First",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1494575,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "fce0e9a41c8787bce2961d4ec74d4a171bf7659aa777fa8d80021d9ab88fcdd9"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1487051,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "5b8055c8a6fdf9721f89edb05b97cebad664a7a47eeabd041f2c6bf845db2599"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1544701,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "7430af35927751718f96cf02d021896f47ea207652cf021ff7f9fa0c93e6f343"
+    }
+  },
+  {
+    "case": "Subsequent",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 9184,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1445280,
+      "script_hash": "41587b36ac978200ea6cc1673ef079afb6b88eb191ca6f78600afc1070888283",
+      "signing_digest": "da95b2808e927fcd31576e9b7b7dcab0a52f041f0c08027e3b1faaff4a54e2be",
+      "tx_bytes": 440,
+      "witness_digest": "a6ff772c4ab40e29b52be3e5a0446c5c5d522afd2fb37f7502cdf9d057423679"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 9184,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1445259,
+      "script_hash": "4abe8b2e104831645f4d9ae6f200e2d8eabd20f9ba372b825c2fdecdcb73ff48",
+      "signing_digest": "da95b2808e927fcd31576e9b7b7dcab0a52f041f0c08027e3b1faaff4a54e2be",
+      "tx_bytes": 440,
+      "witness_digest": "a6ff772c4ab40e29b52be3e5a0446c5c5d522afd2fb37f7502cdf9d057423679"
+    },
+    "same_signing_digest": true,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1502667,
+      "script_hash": "0d49cfa8386fb597456604389f561efe26c4fd10835e828506886f43f222debe",
+      "signing_digest": "da95b2808e927fcd31576e9b7b7dcab0a52f041f0c08027e3b1faaff4a54e2be",
+      "tx_bytes": 440,
+      "witness_digest": "a6ff772c4ab40e29b52be3e5a0446c5c5d522afd2fb37f7502cdf9d057423679"
+    }
+  },
+  {
+    "case": "Remote",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1461197,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "e8f8db78ad60b8d965365120bd5f3af2d0728255689c82c1bb5a9e790b07ff45",
+      "tx_bytes": 498,
+      "witness_digest": "bef32e042b424c7fdfc85b0b0fd3b25219258e145a1e81c5c959968870983775"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1498900,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "198c77052f0baa2b4d547672f285cb4f265af63889577be820182e60a4713c12",
+      "tx_bytes": 498,
+      "witness_digest": "edc82ab926d122558f031a534afef3322ce96c7010b84e6cf38317e531a19c5d"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1516373,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "4d647ed20a233475c9d39c4001a78b302c5362407924723ae7d7e1c7fa454914",
+      "tx_bytes": 498,
+      "witness_digest": "fca3d15454aad9b9186ca2be369540d430308605f52f521ab96108154eb1c9d1"
+    }
+  },
+  {
+    "case": "HighToken",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1485130,
+      "script_hash": "7890d05879ae61ff0b864620900e78433b4112349226bc28cb3029a40b3bdfb5",
+      "signing_digest": "9494c426b43def7c9d2643a805317019c3d825ab97f9bfa1238b955bd91fcfd1",
+      "tx_bytes": 604,
+      "witness_digest": "2ba883672dafe2b6f436ca4e4ad320766180a593d07a9adbf2d40d14bb39d44d"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1494664,
+      "script_hash": "ad8d8e76d11e2f9426b84651a3e54529ad3ac54cc2d2133ee38823c6c6ef179e",
+      "signing_digest": "4e06cbd644075294100e3be52406f93d96a4921c21519433c24d5fd3a3daca86",
+      "tx_bytes": 604,
+      "witness_digest": "31b16c49aea01e1ddfe162172b1bd5588689d2cda0e549773b3fd0a8ac57f436"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1529693,
+      "script_hash": "03bf853de48f20adda238414d759e4a73b1f0dcd77e87259823d1d55bee38104",
+      "signing_digest": "8bfe36efe49f868df15fa045511f70aaea21f12d05a02ff3d1d871eb47017b22",
+      "tx_bytes": 604,
+      "witness_digest": "85f0ef62f236ae9df1f56c49269b133e5a9a347fddbe8f737ecd095eeb24f534"
+    }
+  },
+  {
+    "case": "BadToken",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 21,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 82493,
+      "script_hash": "7890d05879ae61ff0b864620900e78433b4112349226bc28cb3029a40b3bdfb5",
+      "signing_digest": "a11797297c8635970390941bc3c5c38dcd13a91c0e0a596b1375b7db6e2b9c4a",
+      "tx_bytes": 604,
+      "witness_digest": "e626e10b618b9eefd2699ac80acc0cdb190dfa11686619e1e172845df98334a3"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 21,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 82483,
+      "script_hash": "ad8d8e76d11e2f9426b84651a3e54529ad3ac54cc2d2133ee38823c6c6ef179e",
+      "signing_digest": "d1da59fd5d8ffbb262f9ba9da4d854e39725951dda853fd3f620bf801f52bd16",
+      "tx_bytes": 604,
+      "witness_digest": "66c26522dab8e838ead8bafee2e651676a3c4dfb1cf9764d845b3460a4b6d7b9"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 21,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 135151,
+      "script_hash": "03bf853de48f20adda238414d759e4a73b1f0dcd77e87259823d1d55bee38104",
+      "signing_digest": "80992f59995b6f5eee734aca34a418616f57e993ab4ac765fa988021c73f7713",
+      "tx_bytes": 604,
+      "witness_digest": "f41adbb4ee7d2f1f3f4caf98a78744c863493c113b36dff0b9c8da0e20a2a719"
+    }
+  },
+  {
+    "case": "Saturating",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 9184,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1455690,
+      "script_hash": "e10121769d5e200a4ce29c8e64c47a1dd2869c3d163ebff020a4ef0ae4ab7a08",
+      "signing_digest": "4c8eb2cff712c5114baac8b2bcebb45262ef5da83e77f876839586e0a84aa41b",
+      "tx_bytes": 440,
+      "witness_digest": "ed2c5c09c6e9f0e251ff86bccecbe636f44186205e06980492052a6f67bb1fa7"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 9184,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1455669,
+      "script_hash": "396a150c8f6e3933eadeeaf88e13c3ea8bf105aa98f820a645c7eec7db73c5a6",
+      "signing_digest": "4c8eb2cff712c5114baac8b2bcebb45262ef5da83e77f876839586e0a84aa41b",
+      "tx_bytes": 440,
+      "witness_digest": "ed2c5c09c6e9f0e251ff86bccecbe636f44186205e06980492052a6f67bb1fa7"
+    },
+    "same_signing_digest": true,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1508177,
+      "script_hash": "96e53063362488fa8a59c372d2547f9af1ec58e2f3d0358474a5909f08d72d45",
+      "signing_digest": "4c8eb2cff712c5114baac8b2bcebb45262ef5da83e77f876839586e0a84aa41b",
+      "tx_bytes": 440,
+      "witness_digest": "ed2c5c09c6e9f0e251ff86bccecbe636f44186205e06980492052a6f67bb1fa7"
+    }
+  },
+  {
+    "case": "WrongType",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 20,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 74401,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "630afc171f566faf1ddd50696c03d3420c0d29ebb4ceb1ac98add9272a78a1e3",
+      "tx_bytes": 588,
+      "witness_digest": "a7974b732606a790e3ff27083220117952a7cc9931e235869bac9366fdcc7f78"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 20,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 74391,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "217d40558e03622ed35ff20a762d1ed8f319b8c55a4429a8cb9c25d68b41465d",
+      "tx_bytes": 588,
+      "witness_digest": "ba308825fe940d693c5a1ecad903169f9761c9fc9b1e431a415eed0bd9bef69d"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 20,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 129288,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "a0df7f02641c2b3e3f9739295fc1d1a84d325eaaf06c2a987bb5f5fffdf03219",
+      "tx_bytes": 588,
+      "witness_digest": "92bf40cae4bb8a62ca76b589472a01d7bd9ed0c5dcd9aee5e44359631cd4f8f0"
+    }
+  },
+  {
+    "case": "BadCapacity",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 18,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 75047,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "831cb487330c6f912b8c50a029cc43a7930d774dfb899da86a27071ac1e735b8",
+      "tx_bytes": 498,
+      "witness_digest": "88215fc379200f737970a898f67f02eb77fa325a64c3b78afd52bafc8b9759c2"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 18,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 75037,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "a483243b4ec10c13036e28ee25201cb8157320ec6b8453cac7785bdfd50166a0",
+      "tx_bytes": 498,
+      "witness_digest": "30b45b81a96b38104bb19a92ed0c672b845e7457ca96fa9816426fbdd5ef0050"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 18,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 120580,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "e3f8b0cb09f5f6dfd5b275996e29ab4c2f8dffceecbde84efcf00c22c0beebb8",
+      "tx_bytes": 498,
+      "witness_digest": "eca006f1fadff0b0351c0f26c845acdc910cefdee6e5b7ca6864135e7c2fddf3"
+    }
+  },
+  {
+    "case": "BadSuccessor",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 19,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 70773,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "e23e88c8d3a213b3d16075eb16da3946f2e023eafdc8b9fb197e3bc830aa7ec8",
+      "tx_bytes": 498,
+      "witness_digest": "57598b7fc4c1863713b82766ad5049289d6a997cf3e02ce0485936a844e0cf01"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 19,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 70763,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "bdeaed66410e4b27f57ec98087c7517edbe074f211a660c7287c18c5e64391ee",
+      "tx_bytes": 498,
+      "witness_digest": "04da6055c30d94af399caefe8c4933e13aeca582d3773c100f817ec95e9447cf"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 19,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 118852,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "2642fa600bf2d8bc75f4dcfbe5f1eb69ef144768cc52975a7176c3c558dda706",
+      "tx_bytes": 498,
+      "witness_digest": "fa72075ec92123cdb99e6fdd1b1fb6b6850c49e24297eb0faa42527fdb51f36d"
+    }
+  },
+  {
+    "case": "BadMarker",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 14,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 6880,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 17724,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "4697c98ba40a25c3ae8ef675a8322c927e863c7c0af114f9ce8d803625b131bc"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 14,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 6880,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 17714,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "f47d3aaa52f8fcb9017b9bedf663cd9282b29f3ca7120f9c6c8dbce5a1e05e74"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 14,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 2688,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 40623,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "ba93d5e1af6a54cdc9a95c4017b44f749011697107e29813c4acc90ed4005dd5"
+    }
+  },
+  {
+    "case": "NoRecord",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 9,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 25179,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 431,
+      "witness_digest": "b624a1cae5d1d97c4923e482f87c81546ae746cc7899487215c838a501d0ff42"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 9,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 25169,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 431,
+      "witness_digest": "b624a1cae5d1d97c4923e482f87c81546ae746cc7899487215c838a501d0ff42"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 9,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 50898,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 431,
+      "witness_digest": "b624a1cae5d1d97c4923e482f87c81546ae746cc7899487215c838a501d0ff42"
+    }
+  },
+  {
+    "case": "BadIndex",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 7,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 25403,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "94e274779f6c39ec295c6bde62fdeb59006b9b7c406ae3fb18cd016820a67969"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 7,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 25393,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "93a32a1ebebc0f9afab13dd076e8cb4a939c72acb9ef1d522f8204c521c547f9"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 7,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 51662,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "7cd750f986eb4b1133ee2568940f0c8653740cff2dadc0ee3669a6dd79345f91"
+    }
+  },
+  {
+    "case": "BadFlag",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 8,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 25482,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "97ea7a108552bbac77ab85e5570787dcc198d12abe2d45475f70a00cf58c5046"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 8,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 25472,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "12d2a8adddb0f3043fda67352c561d08817436bbc43324020047a34537eae780"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 8,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 51680,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "c750992f984defbccc9d5aa2701d3d9a11275dc85a2a37b9992a6e85e7cb33b4"
+    }
+  },
+  {
+    "case": "BadState",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 15,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 22889,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "7c4bdb780cf970a99dbcf8caa4c092bd7bf5b20f72298c8ff6b094ad28460c8e"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 15,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 22879,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "7968972354bbcdb19b4aa84bd8e14a200d722cc808e495b7fe01ce1e0364a463"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 15,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 51271,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "6604f7bbc5daa7262f720f127c738bf7537b18eaf65de35394d8be06285426f8"
+    }
+  },
+  {
+    "case": "UnsupportedFeature",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 12,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 6880,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 16360,
+      "script_hash": "609cefb9f72f3c70be521351862fc5ed801236202032022f7da858ba658dc8b9",
+      "signing_digest": "2d8e5a8fed1b393fef68b4447e42d7972ce0ce953347b246c8d5ec87ada54002",
+      "tx_bytes": 498,
+      "witness_digest": "4be032d5181eaf3276ebf21a86caad20711e2f83cd63a8844ca75d2083b523c8"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 12,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 6880,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 16350,
+      "script_hash": "451f01ad7353380ea63aa348d177ca0711a9d50e3098e917901749acbe9235fe",
+      "signing_digest": "b4bc7a53cb2511b28cbcadcc97db8c0c15de88748e92d848552ea69703444b61",
+      "tx_bytes": 498,
+      "witness_digest": "baf4a1dd398cd29ec6c3078760888795e33ef616a3dc0d26f8b3db6ec80d51d7"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 12,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 2688,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 37544,
+      "script_hash": "8a292d6aa26ed01abe8a81aeb627513b603d03d63b14b779e162855c56fa683e",
+      "signing_digest": "0c0613d749b431c6004b8ab8afcd63e286ce027051f642535c54f2defb887d1a",
+      "tx_bytes": 498,
+      "witness_digest": "9891892b5e792465c383af813970010a179d8d7da112a376b2a4d8b63fc25cc1"
+    }
+  },
+  {
+    "case": "Early",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 36104,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "3547d382a4a0e406afddd0542e81c6933cab4da6b1129adfbbd3a39e63f8f68c",
+      "tx_bytes": 498,
+      "witness_digest": "1f6b9b37f9310976117be4a732ad7a8c7e7e2853e063e745840a56ec038ff930"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 36094,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "a6852852813dea5050f4eeac1a8ecc47095e22d0642e9256c5fb885875eb846e",
+      "tx_bytes": 498,
+      "witness_digest": "e38076b3f75e788c42f9ad22984ad942d234b5e92510ee168585507c87856c36"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 95784,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "fac9b1ceb61f50b76bcd60a66b4d2a6efb01a1ff8955f41f0e1e357b809be3fb",
+      "tx_bytes": 498,
+      "witness_digest": "4ebddea9df80c4bf1d4ccf23295189d6b23d580a59697867da49c528da4ff9f5"
+    }
+  },
+  {
+    "case": "Absolute",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 35985,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "e317d8b1386b8094b8dfdda4e7d0e84d47e9bb1dd6375f4d8a04343567ed3549",
+      "tx_bytes": 498,
+      "witness_digest": "39fa740f9e8b80edfb887ac8ee45974a0483b9b8d9bdfb49c0164abffc11170d"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 35975,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "539954044c34b6942d3c10def92fe44f1a42c3b815bf112cf0cc9c82068a570f",
+      "tx_bytes": 498,
+      "witness_digest": "acc25458a1b9ba2faafee91764cba9ee394fd8893931deaaf4fb1e0a960506f6"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 95706,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "ecf55d4776b670293d2ed7e1b6e28efb50268350503949981a6de7f705b65419",
+      "tx_bytes": 498,
+      "witness_digest": "c6d0a40261fd07a104a235fee46a0248bb986887156f1853c15fce079e4ea614"
+    }
+  },
+  {
+    "case": "AbsentAuth",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 78646,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 461,
+      "witness_digest": "fce0e9a41c8787bce2961d4ec74d4a171bf7659aa777fa8d80021d9ab88fcdd9"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 78636,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 461,
+      "witness_digest": "5b8055c8a6fdf9721f89edb05b97cebad664a7a47eeabd041f2c6bf845db2599"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 145547,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 461,
+      "witness_digest": "7430af35927751718f96cf02d021896f47ea207652cf021ff7f9fa0c93e6f343"
+    }
+  },
+  {
+    "case": "BadStateAndSignature",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 15,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 22889,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "2d9eafb02790c9ad0721aa815a4bf44556cbd6c0c45dbc0f33ec8d3c8949bc11"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 15,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 7312,
+          "touched_bytes": 69632,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 22879,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "3ac0e4e24f85658743b7755991e63c88e341a4bef783af9902c7aa568a2de4d5"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 15,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 51271,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "4a6c3cec5da4198bf7964a72af088347facd5c631b958f348066098025b43677"
+    }
+  },
+  {
+    "case": "LegacyBlake",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1449600,
+      "script_hash": "a293bdbe2eb824296a75a8cd5836a3a566b254b649247a15adb5f0da39a199b6",
+      "signing_digest": "c11ab595886b157095c2c5e4d24cc2d689c79383b433ce97e6a1f1bb723e3045",
+      "tx_bytes": 614,
+      "witness_digest": "1ebf494b6207b2a820698211b35f7b4aa964736962989f6b86a24fcc9f07d81b"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1504227,
+      "script_hash": "20feda051024a96ab45aa14de72c73ed758dff53acd7989465f9502c86509bb8",
+      "signing_digest": "7bbdf23752fdd7a374ecb89cf79aaa55cf91c48b3dc4ea89ee44c7fc92e25ef6",
+      "tx_bytes": 614,
+      "witness_digest": "b1c685b8884e78ba6f849f4004e362779cd98a9e1f702188301f96fbda4ee001"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1542230,
+      "script_hash": "ebf604904a4260e7c11acc154d1831a513e05d4ec1c49d5a285852d21564abda",
+      "signing_digest": "9966afa760450297dc00f4ae58a218c3f3ba1c8c250c9155d9e3074a67c4b0ca",
+      "tx_bytes": 614,
+      "witness_digest": "f1d24dc9c276fe1e59e525967e4794820f9fb316c1d779b6a6435189f7807e0f"
+    }
+  },
+  {
+    "case": "FullSha",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1532965,
+      "script_hash": "0a4511f3c686ec653d9ff27b0285d7fe773396104016b3f9d4ce69cdd0b359d4",
+      "signing_digest": "8bd46a26a6c5bff116ed7e24092825e010ac57a176bb0ed21b92e08afb799536",
+      "tx_bytes": 627,
+      "witness_digest": "fa48ef8383b06d177116d1e0c833815811a7283b9dac3a4b2b6d2a325dc21b23"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1528997,
+      "script_hash": "eb314ea9ac4b9e98ca77994c23c11059174a465653d22431887b67e0fe3acf80",
+      "signing_digest": "93b1db5b8793ab52723b664ffafc3b18088750c276e83877a06e9e1bcf654b06",
+      "tx_bytes": 627,
+      "witness_digest": "f8d0f0c34383fc0eb4e63938a3ae6d1681b8b0db4a20e4addb497891be79167b"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1527512,
+      "script_hash": "c0b1cf8b3cc603ad3dae177c155c1d2da474ec0aa9f2c70f6055c8545be11264",
+      "signing_digest": "5367595af68335916c7c11f462290f364265cfc0a9b9617b600c13a7dd623450",
+      "tx_bytes": 627,
+      "witness_digest": "aee7a19407b3684900dcb908e53b707a250cb9990ca3db767f4301c923ac7e59"
+    }
+  },
+  {
+    "case": "FullBlake",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1514872,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "8bd46a26a6c5bff116ed7e24092825e010ac57a176bb0ed21b92e08afb799536",
+      "tx_bytes": 627,
+      "witness_digest": "02e83e60b755c8d6d1e0fc7bc1771fdf8eb52ee0d93983f6c5451782f63a532e"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1527965,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "93b1db5b8793ab52723b664ffafc3b18088750c276e83877a06e9e1bcf654b06",
+      "tx_bytes": 627,
+      "witness_digest": "2e0a2065fec044e7fe5cf93b6d05a5599b357b313ce35c358bb27fa698ae222b"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1557793,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "5367595af68335916c7c11f462290f364265cfc0a9b9617b600c13a7dd623450",
+      "tx_bytes": 627,
+      "witness_digest": "1787ddbe7740c78c870cfaf4675bacf4c84c439d09c579cab556021a60a22047"
+    }
+  },
+  {
+    "case": "BadPreimage",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 22,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 45041,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "8bd46a26a6c5bff116ed7e24092825e010ac57a176bb0ed21b92e08afb799536",
+      "tx_bytes": 627,
+      "witness_digest": "a9d5bfcf7bb7a637b177727db03871081be5a6250fa95862e2fbfb834c8e0a90"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 22,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 45031,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "93b1db5b8793ab52723b664ffafc3b18088750c276e83877a06e9e1bcf654b06",
+      "tx_bytes": 627,
+      "witness_digest": "677d703bc1f57b3e27fd061acce45a34f53e320403d9978921a925461f6cd917"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 22,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 111040,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "5367595af68335916c7c11f462290f364265cfc0a9b9617b600c13a7dd623450",
+      "tx_bytes": 627,
+      "witness_digest": "2525d0a2d0c4f2accf61943004b983334a6ae2c9c138dae80fe8b68340630b84"
+    }
+  },
+  {
+    "case": "Expired",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1489090,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "10205dc3221df3176190875e5250ee651c27f2e0057881753de31d25cf687e6a",
+      "tx_bytes": 676,
+      "witness_digest": "49954ec1a8c1998329814dda466779f1643f46eefea55d339735f1648d973a00"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1502867,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "f9d76c454859c181db829fbbb01d2a8343c73ed0afff0a5f98a9d3dbabf5e852",
+      "tx_bytes": 676,
+      "witness_digest": "052434d7eb93e901dfcc7e8a95119fa7bfa0e5a549d120173990e1597d660c2a"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1525029,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "361cca62bf3b88e52707b4421d30b9858f53ab448989a9d0cf60fbcdbaca8f36",
+      "tx_bytes": 676,
+      "witness_digest": "75e14eb177dddb458bb1fc978a0486963b9117b7f541f0851f799389a712307c"
+    }
+  },
+  {
+    "case": "BeforeExpiry",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 11,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 41071,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "c37182b3957d16e3f7f72148c4304f37d5b5cf82a75a77d1679ff5ad2fd1f822",
+      "tx_bytes": 676,
+      "witness_digest": "a8bbbaa7c39234dd0e41d70ff2620d39944c214ac2bd0ed0c18ded658adeaecd"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 11,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 41061,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "34f802fcfe534e5fc73c8c390d62a318eb2c89b8301fe6b5653e9ec93936a9e0",
+      "tx_bytes": 676,
+      "witness_digest": "a1cf499e3bed81d4b26f4a3ec15086cf1e541fe8ddc6a953a85f575077709351"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 11,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 105971,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "48236b6ab011419b435b8f972f20836eb61208d06d15055e864ee6b941cf6295",
+      "tx_bytes": 676,
+      "witness_digest": "1ecad5818388b71369ae49ccd647ee0f51b6cf8a802ce10d9a4def908857b4f7"
+    }
+  },
+  {
+    "case": "FractionTooSoon",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 39029,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "5d23421d137acc9c486a0eaa017c33b789380e4df8b6d4cba5671f53ceb9d2b0",
+      "tx_bytes": 627,
+      "witness_digest": "66ef9e4e1129fc90c4d07fda8309bfa21a321001ec5eafa3237620e6a5ff6cfa"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 39019,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "a203a4d5ed4f8871c28f28858d3836f609c31b7ac8de934bfd786a5ee1e71af2",
+      "tx_bytes": 627,
+      "witness_digest": "153d0518bb112a684b27358881c5a72a47d2827f5649a824fe3ae8527e10711c"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 6,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 102257,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "a54d2afb790e1288568155b3f8b31e88cb0951dc11adc0d2524239a4875886a7",
+      "tx_bytes": 627,
+      "witness_digest": "ddf4e38d56c37bee03829d56c561f7ad527d945a8faa3a1ed6313c295be806c5"
+    }
+  },
+  {
+    "case": "BothHtlcs",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2910009,
+      "script_hash": "cd4b9d9ed9c3f1ce32904e20e7fbed168da3e43a7a89b977818450b080b64f76",
+      "signing_digest": "e450d1eaf8cbc08e4f352be53d795a437f6e59afe7c5d04e647410dd110e9fb3",
+      "tx_bytes": 823,
+      "witness_digest": "62e465e41a282211f8eb66e01cbc4c0c4e92706b1747d24a06afab4544cbacf1"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2929636,
+      "script_hash": "4ee206180e8cfa59337f26ded0cf4fcd565e92c8812e33b3eb490c3278a5a6bf",
+      "signing_digest": "0c5e0ac240b0d5a4fa65d03a3ccf15b1a5f99a334ac1353ada2e2cfd3d2df8fc",
+      "tx_bytes": 823,
+      "witness_digest": "15437b8926a2783aab9cc7c819d99ffc0f53e12c1d8f352523db3fdd0195d909"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2988866,
+      "script_hash": "2fd36daf58adc8c29d7ae0be4123245ca18448f7091da9abbd5a7a73f2b92b8b",
+      "signing_digest": "20f5eb2169d05e2041227ed4737d97e3500c89c326aa5d35785af08b4c8bbbfd",
+      "tx_bytes": 823,
+      "witness_digest": "c79fb044190b5fdf7aa190b5dbace8d60ccc7d15a4a2e470dcaa5c09a8406c47"
+    }
+  },
+  {
+    "case": "KeepFirst",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1498265,
+      "script_hash": "cd4b9d9ed9c3f1ce32904e20e7fbed168da3e43a7a89b977818450b080b64f76",
+      "signing_digest": "f5d07cb419cdb148d3edbb62fa68fba2f443b88cff5314de7b5b9fd866c81394",
+      "tx_bytes": 724,
+      "witness_digest": "e189ed5e926a555a2799cbb975e960af97043b5256b9c49968b75c5d151e1288"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1516877,
+      "script_hash": "4ee206180e8cfa59337f26ded0cf4fcd565e92c8812e33b3eb490c3278a5a6bf",
+      "signing_digest": "c713f61109066a9ee1bfcd32d2e276954afd026860af1e9661298217f372fc7a",
+      "tx_bytes": 724,
+      "witness_digest": "1a92e5583f0a30e75048e2c6f01baa2409b4c5f69547908e34532a8f943fcc79"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1529963,
+      "script_hash": "2fd36daf58adc8c29d7ae0be4123245ca18448f7091da9abbd5a7a73f2b92b8b",
+      "signing_digest": "eb9984c37807052691a9b797aa31404e76814d7850538d8d5db4b24b2ed8b439",
+      "tx_bytes": 724,
+      "witness_digest": "49a5d734e564bf8de6d201f07059d021f9d7079340c001d08b3a1c9033a124b4"
+    }
+  },
+  {
+    "case": "KeepLast",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1519984,
+      "script_hash": "cd4b9d9ed9c3f1ce32904e20e7fbed168da3e43a7a89b977818450b080b64f76",
+      "signing_digest": "8f654e63fdd451f7c9627ca9a6293def05cae9c3e0ed99b6ad3adb862765babd",
+      "tx_bytes": 724,
+      "witness_digest": "cb2ede0667a9d21b6224f203034690e6f4e1c65cf950641c8ec12ff688925998"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1546300,
+      "script_hash": "4ee206180e8cfa59337f26ded0cf4fcd565e92c8812e33b3eb490c3278a5a6bf",
+      "signing_digest": "e05308637fb22af5d51a7c397d56f7cddd891289fdfd3853fce2697a4a60b831",
+      "tx_bytes": 724,
+      "witness_digest": "f8ab01ee02ebdb5d9fd47421ca9d67e918f5194b7e28f4ed8f27f81ff3635613"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1570509,
+      "script_hash": "2fd36daf58adc8c29d7ae0be4123245ca18448f7091da9abbd5a7a73f2b92b8b",
+      "signing_digest": "9002cadd4cbe6dd7e21655167c3ed3e219a50e1e636b2c963fa37651cb9820f4",
+      "tx_bytes": 724,
+      "witness_digest": "0643f803e8d500cfc9a1e9347cee7b1a3d09badc2a9064fde2c18632cb7bca1b"
+    }
+  },
+  {
+    "case": "KeepMiddle",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2935739,
+      "script_hash": "d4c54e1c318eb9384bae619a18cea9a7c59d2bcd6996f7eb18de9a0ea977174f",
+      "signing_digest": "b88730a7b11a8a5eb8130374d6bc74a58d6c9574afaad64250467184fd3f38e8",
+      "tx_bytes": 920,
+      "witness_digest": "a6bcbf16c7b0dfee7d58f0a3b039cf9cfadae9d2486891905117113410f20cde"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2905180,
+      "script_hash": "95f32e19115e319b3318ed60e37d8e501b311a91523ed3f29336992ede7d43e0",
+      "signing_digest": "61bfe7f04f5c331c07555a407d3d2c9bfec2434db588da9ecc5f1ef929c055ac",
+      "tx_bytes": 920,
+      "witness_digest": "9cc808a2ce20dc4ebb8815dba564c0fbace89312121b92f9ce4940ee245b1947"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2924561,
+      "script_hash": "352feed43baabf2bee3ecd27fb0bb0acac365de373016dce12bd7898483f263e",
+      "signing_digest": "7dbda28187f9b430d4888a38b91115b4fe4762901e96b39760d8e459e3bada5e",
+      "tx_bytes": 920,
+      "witness_digest": "ff2c39acd13b1f12d7eea54ec64760d03ab34fddef97f52077f2f28ca705cdbf"
+    }
+  },
+  {
+    "case": "ReceivedExpiry",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1531421,
+      "script_hash": "c0b49fddca9dd4909a35d74eee8737ec5151459f5b360e14731f092e78406f4c",
+      "signing_digest": "10205dc3221df3176190875e5250ee651c27f2e0057881753de31d25cf687e6a",
+      "tx_bytes": 676,
+      "witness_digest": "305026e0cbc4ec5b8d7b46c521e83ba74c56fd177260a0f9e046e0758154a573"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1521812,
+      "script_hash": "570290956fbfb56e2ed4dc82c981d55c39d5a7a4554d4ae8a72a62c421970a02",
+      "signing_digest": "f9d76c454859c181db829fbbb01d2a8343c73ed0afff0a5f98a9d3dbabf5e852",
+      "tx_bytes": 676,
+      "witness_digest": "29a296296310a80605e5b52e917d51c6d63e0a278a70fad2f8f44abe975b5ffd"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1539420,
+      "script_hash": "a90e45baf08bb8fcdcb2c49768ceb9e90724d72cf61612b2283474e0f4bf6847",
+      "signing_digest": "361cca62bf3b88e52707b4421d30b9858f53ab448989a9d0cf60fbcdbaca8f36",
+      "tx_bytes": 676,
+      "witness_digest": "cd895a422b96753ae57def2aa0aaa636093cf4d8f0a5fa143affdb96c135bc9c"
+    }
+  },
+  {
+    "case": "TruncatedFullHash",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 22,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 48792,
+      "script_hash": "91029466586925e8c252c7f761423e040763093c67b9e65065c9fcf35504093e",
+      "signing_digest": "8bd46a26a6c5bff116ed7e24092825e010ac57a176bb0ed21b92e08afb799536",
+      "tx_bytes": 627,
+      "witness_digest": "36ed85bbfe726b03b60ac5c1c1e0a07e86f556f0183a2b87a49b1e9feeeb6550"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 22,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 8496,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 48782,
+      "script_hash": "47cb84e070329a214d385866a621ea14edd867fc771f47e0a3294768a6f1029c",
+      "signing_digest": "93b1db5b8793ab52723b664ffafc3b18088750c276e83877a06e9e1bcf654b06",
+      "tx_bytes": 627,
+      "witness_digest": "09e2416a3bbd599b70d7eee9d7738834773444651ca2dda065b4ede2d3193f1e"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 22,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 111505,
+      "script_hash": "c62944494bd7d64e89a53e6714f1e98405ca248e8d5ebb76bd34f26f13b6cb91",
+      "signing_digest": "5367595af68335916c7c11f462290f364265cfc0a9b9617b600c13a7dd623450",
+      "tx_bytes": 627,
+      "witness_digest": "d1a85501bd1512d245f774ff9efba69687eed5615f72ce5160cea0b83c0fa92f"
+    }
+  },
+  {
+    "case": "HtlcAndParty",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2915464,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 694,
+      "witness_digest": "999181bd7de0ef6bde09d7abf1694c60df1802e1bc74514b223dd2a0984f0afe"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2928432,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 694,
+      "witness_digest": "962a2bb09b58af7bd529cffcc2e4ff7dd261afb205f9a04ec47525f8da29e9fa"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 2,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 2998313,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 694,
+      "witness_digest": "4c5479532c3d305c1e84c6c598cf2254a8d90968261b9634318c24804e8610af"
+    }
+  },
+  {
+    "case": "HtlcToken",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1527468,
+      "script_hash": "e698ee4a9096d9cb03f1de70a680292899f20ad29016066231f0b3b0dd811f63",
+      "signing_digest": "ec7403d2e3e3826e41e710b9289fff66ddbe4f2397914e42483c7f08c6bb189c",
+      "tx_bytes": 733,
+      "witness_digest": "37d130497323c2ecf15560d0e9e6c28bd06c1e01b6a2f9a47547bfcc62aa413c"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1508033,
+      "script_hash": "ba84cc8ea5697aed75776ddec1bf55f67f3bd5a7cb4f60da55fac80c1b90b474",
+      "signing_digest": "b139b3f580a209c300185504a71d7a0740275b8ce5fbd940d6ccbcbd57e93f3b",
+      "tx_bytes": 733,
+      "witness_digest": "e9dea9813fbae26be66fb26ee67aae100446505a4186129f4fd1606e2b1fd0bf"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1563545,
+      "script_hash": "34188e2dcf5ae0ad912996629e43efa9d9fc6191aaeaae3fd04385f3fd3b5fad",
+      "signing_digest": "a1b4e909cae15b21f24140ccf4a416d7dc84ea6afbfc62d518a6dff7ae7283a4",
+      "tx_bytes": 733,
+      "witness_digest": "94271fbc76a7b3eb2e143ca09d28d7edfd4ac0277bcd54a06e1784d34600cc76"
+    }
+  },
+  {
+    "case": "DropFeature",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 19,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 66059,
+      "script_hash": "36e0b656247bb3db4c7a0ef69cfa4eb4732099dfb43776b94d707c1d97dd4aaa",
+      "signing_digest": "c11ab595886b157095c2c5e4d24cc2d689c79383b433ce97e6a1f1bb723e3045",
+      "tx_bytes": 626,
+      "witness_digest": "4c0dcc0b453ebaf50b3602cb508cc6f2f17deaea9def04fc61bd9aa33c0066d3"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 19,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 66049,
+      "script_hash": "11845e359be4e7847c6f0218669d8d9aa25e852675b19a38d98056b9faf72447",
+      "signing_digest": "7bbdf23752fdd7a374ecb89cf79aaa55cf91c48b3dc4ea89ee44c7fc92e25ef6",
+      "tx_bytes": 626,
+      "witness_digest": "ea9cf1e9f441dc18cc0f2863844e13aca8f515b32aa7cc2fa620ef260b9eece9"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 19,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3776,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 133055,
+      "script_hash": "5a2d84055ca6a1e49d223831255388f56ee74f215fe8aa06756ac3dfe0e48864",
+      "signing_digest": "9966afa760450297dc00f4ae58a218c3f3ba1c8c250c9155d9e3074a67c4b0ca",
+      "tx_bytes": 626,
+      "witness_digest": "da8194cc69adcac3915aaec584b2a38d6684cc2a83f0f73974a79b418a949f40"
+    }
+  },
+  {
+    "case": "Revoke",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 16832,
+          "touched_bytes": 81920,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1443575,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "11f72760445731e2775e9b2584573188da343fa8c56de0b938115b03852e0fb6",
+      "tx_bytes": 407,
+      "witness_digest": "c32949192f78c795f741868766134261fd0d2f8d98beee37936e2795c8cd04d2"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 16832,
+          "touched_bytes": 81920,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1443554,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "11f72760445731e2775e9b2584573188da343fa8c56de0b938115b03852e0fb6",
+      "tx_bytes": 407,
+      "witness_digest": "c32949192f78c795f741868766134261fd0d2f8d98beee37936e2795c8cd04d2"
+    },
+    "same_signing_digest": true,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1467439,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "11f72760445731e2775e9b2584573188da343fa8c56de0b938115b03852e0fb6",
+      "tx_bytes": 407,
+      "witness_digest": "c32949192f78c795f741868766134261fd0d2f8d98beee37936e2795c8cd04d2"
+    }
+  },
+  {
+    "case": "EqualVersion",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 16832,
+          "touched_bytes": 81920,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1429715,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "b7adfaf9683a01229d7983971fad07812e96b39e55c53a91e9229b9bad2bae01",
+      "tx_bytes": 407,
+      "witness_digest": "a6008501a903e086d2643e770977e72f4914255cd8b1c304c2e124ad0ad1d729"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 16832,
+          "touched_bytes": 81920,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1429694,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "b7adfaf9683a01229d7983971fad07812e96b39e55c53a91e9229b9bad2bae01",
+      "tx_bytes": 407,
+      "witness_digest": "a6008501a903e086d2643e770977e72f4914255cd8b1c304c2e124ad0ad1d729"
+    },
+    "same_signing_digest": true,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 0,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1453550,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "b7adfaf9683a01229d7983971fad07812e96b39e55c53a91e9229b9bad2bae01",
+      "tx_bytes": 407,
+      "witness_digest": "a6008501a903e086d2643e770977e72f4914255cd8b1c304c2e124ad0ad1d729"
+    }
+  },
+  {
+    "case": "OlderVersion",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 17,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 10048,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 21580,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "dc2bc86e776e2f9e58850c798155296e02f1eba8405bfec513d978363cabad63",
+      "tx_bytes": 407,
+      "witness_digest": "4025381cbb6c9da0cda1fd91731942dca837a475dc5aed828f852b02b4189ffc"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 17,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 10048,
+          "touched_bytes": 73728,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 21570,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "dc2bc86e776e2f9e58850c798155296e02f1eba8405bfec513d978363cabad63",
+      "tx_bytes": 407,
+      "witness_digest": "4025381cbb6c9da0cda1fd91731942dca837a475dc5aed828f852b02b4189ffc"
+    },
+    "same_signing_digest": true,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 17,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 2688,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 42597,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "dc2bc86e776e2f9e58850c798155296e02f1eba8405bfec513d978363cabad63",
+      "tx_bytes": 407,
+      "witness_digest": "4025381cbb6c9da0cda1fd91731942dca837a475dc5aed828f852b02b4189ffc"
+    }
+  },
+  {
+    "case": "WrongKey",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1500473,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "936e7ac65c05e7efa8528a0c083cdb31fa10e4a3958819b6b058dd45209b86b5",
+      "tx_bytes": 498,
+      "witness_digest": "89b71daf2284d46c862798f58b356c62a172ee519c80727b53ab992d7851377d"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 13616,
+          "touched_bytes": 77824,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1520955,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "c9ef0ca1c034edcb091eb17bea3b6e6dee6d6065f741fee4501de4ddbd038e64",
+      "tx_bytes": 498,
+      "witness_digest": "bd3ead46e8818a7a01c7a93a82f867a0797b045ffde8294ca83bf078689d49dc"
+    },
+    "same_signing_digest": false,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1562574,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "95605fd997c9343b9a659415a935bd8264f3dd6f59f3a6f43b0677250cbac93e",
+      "tx_bytes": 498,
+      "witness_digest": "3b7dc3061fdf6ed3e45719ade6d650ddb806a5c8b07e2f22de204840817a1e36"
+    }
+  },
+  {
+    "case": "WrongRevokeKey",
+    "cellscript": {
+      "code_cell_shannons": 5389300000000,
+      "elf_bytes": 53832,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 53832,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+          "stack_bytes": 16832,
+          "touched_bytes": 81920,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1434160,
+      "script_hash": "14c0f4d7e3cc7136637c5484ad96be9b7843dae7482fdb87a92113a4c318e1fa",
+      "signing_digest": "11f72760445731e2775e9b2584573188da343fa8c56de0b938115b03852e0fb6",
+      "tx_bytes": 407,
+      "witness_digest": "8fca2efcffdeb126f3da8e8a0dd36d7d6c025b07fd801a84b8e9e96258054cf5"
+    },
+    "diagnostic": {
+      "code_cell_shannons": 5385300000000,
+      "elf_bytes": 53792,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 53792,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "1b82eedce9c73a301f2fb28ac010f8020e2f36fcbdd19dc9cb97fba4fcbe3249",
+          "stack_bytes": 16832,
+          "touched_bytes": 81920,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1434150,
+      "script_hash": "d4c072364518073fc2b4652140365a4245599c70880a40e9aa6c85b47764397e",
+      "signing_digest": "11f72760445731e2775e9b2584573188da343fa8c56de0b938115b03852e0fb6",
+      "tx_bytes": 407,
+      "witness_digest": "8fca2efcffdeb126f3da8e8a0dd36d7d6c025b07fd801a84b8e9e96258054cf5"
+    },
+    "same_signing_digest": true,
+    "upstream": {
+      "code_cell_shannons": 10753300000000,
+      "elf_bytes": 107472,
+      "exit": 23,
+      "generations": [
+        {
+          "bytes": 107472,
+          "generation": 0,
+          "id": 0,
+          "isa": 3,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "touched_bytes": 655360,
+          "vm_version": 2
+        },
+        {
+          "bytes": 150904,
+          "generation": 0,
+          "id": 1,
+          "isa": 3,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "touched_bytes": 163840,
+          "vm_version": 2
+        }
+      ],
+      "group_cycles": 1458118,
+      "script_hash": "a038f2c2fc480f2d1c852e557bd55f1324279464fbd0e04133ba9241c1fb452f",
+      "signing_digest": "11f72760445731e2775e9b2584573188da343fa8c56de0b938115b03852e0fb6",
+      "tx_bytes": 407,
+      "witness_digest": "8fca2efcffdeb126f3da8e8a0dd36d7d6c025b07fd801a84b8e9e96258054cf5"
+    }
+  }
+]

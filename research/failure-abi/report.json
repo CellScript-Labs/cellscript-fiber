@@ -1,0 +1,612 @@
+{
+  "schema": "grand-translation-failure-abi-pilot-v1",
+  "baseline": "c52dc1c0bf416352dd7e3c1aa9eae87583743e41",
+  "upstream": "6bfcebfb62f2eee2af2cec881eaa795595268c58",
+  "historical_compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+  "control_compiler": "72c1bc7fa3f55c1218201bde1395682c7289fad6",
+  "compiler": "9cd120e5875083fdd4e9daf3d6c2de7211df37bd",
+  "equivalence_proven": false,
+  "entries": {
+    "funding": {
+      "source": "funding/src/main.cell",
+      "control_source": {
+        "sha256": "9d1813c467908dde4a2e516fa4397ba558fb6a8b3cbc186712554b7bfb7cf267",
+        "physical_lines": 47,
+        "source_bytes": 1609
+      },
+      "mapped_source": {
+        "sha256": "8a36b9146c0df4f812a9e48a5cda6a6b4ddbe20dcdd41851e7281c40a042ab86",
+        "physical_lines": 55,
+        "source_bytes": 1887
+      },
+      "control_effects": {
+        "context_reads": [
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "lock-script"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "witness"
+          },
+          {
+            "source": {
+              "kind": "transaction"
+            },
+            "access": "transaction"
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": [
+          "exec"
+        ]
+      },
+      "mapped_effects": {
+        "context_reads": [
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "lock-script"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "witness"
+          },
+          {
+            "source": {
+              "kind": "transaction"
+            },
+            "access": "transaction"
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": [
+          "exec"
+        ]
+      },
+      "control_proof_records": 24,
+      "mapped_proof_records": 29,
+      "mapped_failure_proofs": 5,
+      "failure_abi": {
+        "schema": "cellscript-failure-abi-v1",
+        "assignments": [
+          {
+            "module": "fiber::funding",
+            "declaration": "FundingError",
+            "variant": "AuthError",
+            "exit": 8
+          },
+          {
+            "module": "fiber::funding",
+            "declaration": "FundingError",
+            "variant": "EmptyWitnessArgsError",
+            "exit": 7
+          },
+          {
+            "module": "fiber::funding",
+            "declaration": "FundingError",
+            "variant": "MalformedArgs",
+            "exit": -1
+          },
+          {
+            "module": "fiber::funding",
+            "declaration": "FundingError",
+            "variant": "MultipleInputs",
+            "exit": 5
+          },
+          {
+            "module": "fiber::funding",
+            "declaration": "FundingError",
+            "variant": "WitnessLenError",
+            "exit": 6
+          }
+        ]
+      },
+      "checker_accepted": true,
+      "strict_issues": 0
+    },
+    "commitment": {
+      "source": "commitment/src/main.cell",
+      "control_source": {
+        "sha256": "ea85be0d69545afbb4f255b3fcc423164ba1e919223a43650c6a6b1a132f8711",
+        "physical_lines": 313,
+        "source_bytes": 12469
+      },
+      "mapped_source": {
+        "sha256": "f9121f5dfd27bc0d781d4ed1b12408cb1439207839324e0fb2a7c54ff07f87d1",
+        "physical_lines": 333,
+        "source_bytes": 14215
+      },
+      "control_effects": {
+        "context_reads": [
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "capacity"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "lock-script"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "since"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "type-script"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "witness"
+          },
+          {
+            "source": {
+              "kind": "input"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "input"
+            },
+            "access": "since"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "capacity"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "lock-script"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "type-script"
+          },
+          {
+            "source": {
+              "kind": "transaction"
+            },
+            "access": "transaction"
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": [
+          "spawn",
+          "wait"
+        ]
+      },
+      "mapped_effects": {
+        "context_reads": [
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "cell-dep"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "capacity"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "lock-script"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "since"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "type-script"
+          },
+          {
+            "source": {
+              "kind": "group-input"
+            },
+            "access": "witness"
+          },
+          {
+            "source": {
+              "kind": "input"
+            },
+            "access": "cardinality"
+          },
+          {
+            "source": {
+              "kind": "input"
+            },
+            "access": "since"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "capacity"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "cell-data"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "lock-script"
+          },
+          {
+            "source": {
+              "kind": "output"
+            },
+            "access": "type-script"
+          },
+          {
+            "source": {
+              "kind": "transaction"
+            },
+            "access": "transaction"
+          }
+        ],
+        "lifecycle_ops": [],
+        "process_ops": [
+          "spawn",
+          "wait"
+        ]
+      },
+      "control_proof_records": 99,
+      "mapped_proof_records": 140,
+      "mapped_failure_proofs": 41,
+      "failure_abi": {
+        "schema": "cellscript-failure-abi-v1",
+        "assignments": [
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "ArgsLenError",
+            "exit": 12
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "AuthError",
+            "exit": 23
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "EmptyWitnessArgsError",
+            "exit": 14
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "InvalidExpiry",
+            "exit": 11
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "InvalidRevocationVersion",
+            "exit": 17
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "InvalidSettlementCount",
+            "exit": 9
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "InvalidSince",
+            "exit": 6
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "InvalidUnlockType",
+            "exit": 7
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "InvalidWithPreimageFlag",
+            "exit": 8
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "MultipleInputs",
+            "exit": 5
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "OutputCapacityError",
+            "exit": 18
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "OutputLockError",
+            "exit": 19
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "OutputTypeError",
+            "exit": 20
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "OutputUdtAmountError",
+            "exit": 21
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "PreimageError",
+            "exit": 22
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "WitnessHashError",
+            "exit": 15
+          },
+          {
+            "module": "fiber::commitment",
+            "declaration": "CommitmentError",
+            "variant": "WitnessLenError",
+            "exit": 13
+          }
+        ]
+      },
+      "checker_accepted": true,
+      "strict_issues": 0
+    }
+  },
+  "samples": [
+    {
+      "name": "funding",
+      "entry": "funding",
+      "additional": false,
+      "pairs": 12,
+      "accepted": 5,
+      "rejected": 7,
+      "before_exit_differences": 4,
+      "after_exit_differences": 0,
+      "unannotated_replay_sha256": "e7b4bab2f59b4327076aead6b6d9804785b72c547089cbf1295c676598e600e0",
+      "candidate_replay_sha256": "a5453305bd168717460e8157df302a3b14c53adb7ceaad046c9ed594e8188832",
+      "upstream": {
+        "elf_bytes": 74280,
+        "elf_sha256": "ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966",
+        "code_cell_shannons": 7434100000000,
+        "accepted_cycles": 7274693,
+        "rejected_cycles": 3067938,
+        "peak_stack_bytes": 2576,
+        "max_touched_bytes": 618496
+      },
+      "historical": {
+        "elf_bytes": 14512,
+        "elf_sha256": "f6d68940e94f4d5cd4bb56dfe66cb209ca3d3e0b9fee7a6c15fc7687234c2664",
+        "code_cell_shannons": 1457300000000,
+        "accepted_cycles": 7023997,
+        "rejected_cycles": 2805269,
+        "peak_stack_bytes": 5072,
+        "max_touched_bytes": 28672
+      },
+      "control": {
+        "elf_bytes": 14512,
+        "elf_sha256": "f6d68940e94f4d5cd4bb56dfe66cb209ca3d3e0b9fee7a6c15fc7687234c2664",
+        "code_cell_shannons": 1457300000000,
+        "accepted_cycles": 7023997,
+        "rejected_cycles": 2805269,
+        "peak_stack_bytes": 5072,
+        "max_touched_bytes": 28672
+      },
+      "mapped": {
+        "elf_bytes": 14528,
+        "elf_sha256": "e405488bcfd81514a671e950bf0d1c7794e6d1bf00ce306946fe5877ba686e53",
+        "code_cell_shannons": 1458900000000,
+        "accepted_cycles": 7024167,
+        "rejected_cycles": 2801442,
+        "peak_stack_bytes": 5072,
+        "max_touched_bytes": 28672
+      },
+      "negated_guards": {
+        "elf_bytes": 14640,
+        "elf_sha256": "f2b894bbb0793f94122f73f46f76d43f6fce4a676880eac25ff11439f7bf3a77",
+        "code_cell_shannons": 1470100000000,
+        "accepted_cycles": 7024592,
+        "rejected_cycles": 2819349,
+        "peak_stack_bytes": 5104,
+        "max_touched_bytes": 28672
+      }
+    },
+    {
+      "name": "commitments",
+      "entry": "commitment",
+      "additional": false,
+      "pairs": 40,
+      "accepted": 18,
+      "rejected": 22,
+      "before_exit_differences": 22,
+      "after_exit_differences": 0,
+      "unannotated_replay_sha256": "4f5c5c76b7780767de437cbd94dba69b4100730cc12735737de1f54f0481fafc",
+      "candidate_replay_sha256": "e0ff2b98d9bf276ed0388ee021776d686e7e1907d0c7d5b3495ed00404f9b198",
+      "upstream": {
+        "elf_bytes": 107472,
+        "elf_sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+        "code_cell_shannons": 10753300000000,
+        "accepted_cycles": 31790341,
+        "rejected_cycles": 4802974,
+        "peak_stack_bytes": 3776,
+        "max_touched_bytes": 655360
+      },
+      "historical": {
+        "elf_bytes": 55520,
+        "elf_sha256": "c9bd728af6fad9fc2c9e5c6e403b78f308e60d12524d2a6b4b8e09a2a5e63a3a",
+        "code_cell_shannons": 5558100000000,
+        "accepted_cycles": 31209444,
+        "rejected_cycles": 3802777,
+        "peak_stack_bytes": 17472,
+        "max_touched_bytes": 77824
+      },
+      "control": {
+        "elf_bytes": 53760,
+        "elf_sha256": "6921c9f1fe54b2d9dbc2554c7ea990af30a73edeb45307df4d53e2428c6cdb3d",
+        "code_cell_shannons": 5382100000000,
+        "accepted_cycles": 31195965,
+        "rejected_cycles": 3811099,
+        "peak_stack_bytes": 16832,
+        "max_touched_bytes": 81920
+      },
+      "mapped": {
+        "elf_bytes": 53832,
+        "elf_sha256": "eca8e2d722a902e6db96b09d786c7aeb347fa4c6b719fa9b87a162dca19fd3cd",
+        "code_cell_shannons": 5389300000000,
+        "accepted_cycles": 31040039,
+        "rejected_cycles": 3805580,
+        "peak_stack_bytes": 16832,
+        "max_touched_bytes": 81920
+      },
+      "guard_only": {
+        "elf_bytes": 55240,
+        "elf_sha256": "fcfe5bb2b1eb3d53e846e21bc907e5896a388d21b808b2b90218de5f0504c0a4",
+        "code_cell_shannons": 5530100000000,
+        "accepted_cycles": 31133398,
+        "rejected_cycles": 3813795,
+        "peak_stack_bytes": 17008,
+        "max_touched_bytes": 81920
+      },
+      "negated_guards": {
+        "elf_bytes": 55248,
+        "elf_sha256": "4902d5efdb9666b2297c4fe263373f4d1563b6cb1921560be6b7d9aa6ce836de",
+        "code_cell_shannons": 5530900000000,
+        "accepted_cycles": 31175986,
+        "rejected_cycles": 3810415,
+        "peak_stack_bytes": 17008,
+        "max_touched_bytes": 81920
+      }
+    }
+  ]
+}

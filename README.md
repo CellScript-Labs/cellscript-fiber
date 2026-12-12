@@ -1,6 +1,6 @@
 # Fiber Scripts in CellScript
 
-**Experimental research.** The native funding and commitment Locks match all 52 paired verdicts. **26 rejection codes differ.** Only 7 of 19 unmodified upstream tests pass with the native Locks. Do not use these artifacts to control funds.
+**Experimental research at the original compiler pin.** The native funding and commitment Locks match all 52 paired verdicts. **26 rejection codes differ.** Only 7 of 19 unmodified upstream tests pass with the native Locks. Do not use these artifacts to control funds.
 
 | Reference | Identity |
 | --- | --- |
@@ -19,6 +19,10 @@ We warmly invite the original authors and maintainers to claim this implementati
 We would also be happy to continue supporting the implementation through improvements to CellScript, its compiler and associated developer tools.
 
 Until such an arrangement is established, this repository remains an independent research implementation. It does not imply endorsement by or affiliation with the original protocol team.
+
+## 0.40 Failure ABI trial
+
+The mapped Fiber native Locks matched **52/52 verdicts and numeric exits** in the original paired corpus. All 29 rejections agreed, up from 3/29 on the historical translation. See the [separate source, signed node trials, costs and replay instructions](research/failure-abi/README.md). The default build and the results below retain the original compiler pin.
 
 ## What runs today
 

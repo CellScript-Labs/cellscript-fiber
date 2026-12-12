@@ -1,0 +1,16 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 2ec7dce..0084413 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -302,0 +303 @@ dependencies = [
++ "base64 0.22.1",
+diff --git a/src/main.rs b/src/main.rs
+index 8faae8d..178b22b 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -39 +39 @@ fn main() {
+-                (json!(["exec"]), 6, 22, vec!["helper:validate"])
++                (json!(["exec"]), 6, 24, vec!["helper:validate"])
+@@ -41 +41 @@ fn main() {
+-                (json!(["spawn", "wait"]), 16, 85, vec!["helper:authenticate", "helper:revoke"])
++                (json!(["spawn", "wait"]), 16, 99, vec!["helper:authenticate", "helper:revoke"])
