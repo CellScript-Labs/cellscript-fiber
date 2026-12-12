@@ -12,7 +12,7 @@ Following [ba2c0e3](https://github.com/nervosnetwork/fiber-scripts/commit/ba2c0e
 
 ## Reproduction
 
-Run `./scripts/check.sh` on Linux x86-64. The [reference builder](../scripts/reference.sh) uses the upstream Makefile, lockfile, Rust 1.85.1 and release profile with debug assertions. The Cargo source prefix is normalized. The measured funding ELF has SHA-256 `6089baf1cc0de6e66b36803b242b3ff5a3bac5e79b98ec3df65acb5e76fe4ca6`. It differs from [upstream distribution checksums](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/checksums.txt). The four original funding tests pass on that build. The upstream two-party MuSig2 success test also passes using the translated Lock. It runs separately from the cost comparison.
+Run `./scripts/check.sh` on Linux x86-64. The [reference builder](../scripts/reference.sh) uses the upstream Makefile, lockfile, Rust 1.85.1 and release profile with debug assertions. The Cargo source prefix is normalized. Host C compilers produced different binaries on Linux and CI. The reference now pins Zig 0.14.1 for target C and Rust 1.85.1 llvm-tools-preview for archive and strip operations. The measured funding ELF has SHA-256 `ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966`. It differs from [upstream distribution checksums](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/checksums.txt). The four original funding tests pass on that build. The upstream two-party MuSig2 success test also passes using the translated Lock. It runs separately from the cost comparison.
 
 The [paired fixtures](../tests/support/funding.rs) use deterministic local Schnorr vectors, fixed synthetic input OutPoints and the [host VM versions](EQUIVALENCE.md) with a 10 million cycle ceiling. The two ELFs have distinct Script identities. Except for the intentional wrong-domain case, both sides sign the same digest and use the same witness bytes. Wrong-domain signatures use the respective unmodified raw transaction. The evidence compares scheduler cycles with a separate instrumented execution and checks the program digest at each EXEC generation.
 
@@ -22,9 +22,9 @@ All 12 verdicts agreed. The five successful rows cover standard signing, reverse
 
 | Funding implementation | Parent ELF bytes | Parent code Cell CKB | Accept group cycles, sum | Reject group cycles, sum | Parent peak stack bytes | Parent peak touched bytes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Rust | 74192 | 74253 | 7271862 | 3079487 | 2576 | 618496 |
+| Rust | 74280 | 74341 | 7274693 | 3067938 | 2576 | 618496 |
 | CellScript | 14872 | 14933 | 7025057 | 2804127 | 3872 | 24576 |
 
-A standard funding spend used 1,457,076 versus 1,407,400 cycles. Group costs include the actual auth execution whenever reached. The parent stack peak increased. The separate 150,904-byte auth ELF has an observed 9,616-byte stack peak and 163,840 touched page bytes on both sides. With a 20-byte Lock and no Type, its code Cell would cost another 150,965 CKB if deployed separately. EXEC replaces the parent. Generation peaks are reported separately.
+A standard funding spend used 1,457,644 versus 1,407,400 cycles. Group costs include the actual auth execution whenever reached. The parent stack peak increased. The separate 150,904-byte auth ELF has an observed 9,616-byte stack peak and 163,840 touched page bytes on both sides. With a 20-byte Lock and no Type, its code Cell would cost another 150,965 CKB if deployed separately. EXEC replaces the parent. Generation peaks are reported separately.
 
 The fixture is local CKB-VM evidence. A real channel lifecycle, commitment Lock, HTLCs, node inclusion and both composition assurance modes remain open.

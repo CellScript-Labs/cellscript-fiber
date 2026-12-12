@@ -34,7 +34,7 @@ On Linux x86-64, install Git, Bash, Rust via rustup, Clang 16+ and LLVM tools an
 
 ```bash
 rustup toolchain install 1.97.1 --profile minimal
-rustup toolchain install 1.85.1 --profile minimal --target riscv64imac-unknown-none-elf
+rustup toolchain install 1.85.1 --profile minimal --component llvm-tools-preview --target riscv64imac-unknown-none-elf
 ./scripts/check.sh
 ```
 
