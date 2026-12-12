@@ -42,4 +42,6 @@ On 1f465296 run `./scripts/check.sh` and inspect [the revocation comparison](doc
 
 ## Dynamic EXEC follow-up · 2026-12-12
 
-Local compiler change `79b5b531c` renders `CellDep#$selected` in the obligation and ProofPlan. The legacy numeric projection stays zero. A separate VM-only consumer compiled `funding` with fail-closed code generation denied, validated each result and checked the strict proof report. All selected ELF bytes matched the pinned compiler. The change affects review metadata and can change verification identities. The issue remains open on the public pin.
+Local compiler change `79b5b531c` renders `CellDep#$selected` in the obligation and ProofPlan. That intermediate build still emitted zero in the numeric projection. A separate VM-only consumer compiled `funding` with fail-closed code generation denied, validated each result and checked the strict proof report. All selected ELF bytes matched the pinned compiler. The change affects review metadata and can change verification identities. The issue remains open on the public pin.
+
+Local compiler `5ee88b677` removes that projection. Metadata schema 80 requires `provenance.index` in every runtime access and uses provenance v2. The independent checker rejects schema 79, a missing selector and a reintroduced top-level `index`. Rebuild proof records and metadata-bound bundles on upgrade. The same VM-only checks passed again with byte-identical ELF output. The public compiler pin and archived evidence remain unchanged.

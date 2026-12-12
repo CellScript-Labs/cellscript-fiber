@@ -35,3 +35,7 @@ Render the binding when the structured index is dynamic. Use a literal position 
 ## Resolution check · 2026-12-12
 
 Local change `79b5b531c` passed the dynamic and literal index checks in the compiler and editor. A VM-only downstream consumer exercised the eleven selected Locks across these four projects. The renderings now use `CellDep#$selected` or `CellDep#$position`. The eleven executables matched their pinned builds byte for byte. Recreate proof summaries and any metadata-bound bundle identities after upgrading. The research repositories retain their original compiler pin. Keep this candidate unfiled while the development fix awaits publication.
+
+## Current development contract
+
+Local compiler `5ee88b677` requires metadata schema 80. Read the selector from `provenance.index`. A static selector has a value, while a dynamic selector names its binding. The runtime access has no separate numeric index. The independent checker rejects a schema 79 record, a missing selector and a mixed record with an extra top-level numeric field. The VM-only consumer repeated the eleven strict checks and ELF comparisons on schema 80. All passed. Rebuild metadata, proof records and ProtocolBundle identities when moving to this compiler.
