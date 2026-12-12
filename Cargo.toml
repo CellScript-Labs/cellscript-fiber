@@ -18,3 +18,4 @@ cellscript-artifact-checker = { path = ".deps/cellscript/crates/cellscript-artif
 [dev-dependencies]
 ckb-testtool = "=1.1.1"
 ckb-vm = "=0.24.14"
+secp256k1 = "=0.30.0"

@@ -10,7 +10,11 @@ A funding spend uses a single group input and 112 raw witness bytes. The Type te
 
 The original funding Lock delegates Schnorr authentication to ckb-auth. The Rust commitment Lock and the external verifier require separate cycle budgets and code identities.
 
-## Experiment
+## Paired funding Lock
+
+See [the separate authentication experiment](FUNDING.md) for signed funding, per-generation CKB-VM costs and verifier identity checks. The following evidence covers the earlier framing test only.
+
+## Earlier Type-group experiment
 
 Run `./scripts/check.sh` on Linux x86-64. The pinned compiler is `1f465296`, Rust is 1.97.1. Cargo.lock selects ckb-testtool 1.1.1, ckb-script 1.1.0 and ckb-vm 0.24.14. [The fixture](../tests/replay.rs) constructs deterministic cells, code dependencies and witnesses. It checks whole-transaction Script verification and independently replays the selected Type group. Reports require equal scheduler and traced cycles and exits, and verify the exact executing ELF by SHA-256. Each group has one VM and a 100,000,000-cycle measurement ceiling.
 

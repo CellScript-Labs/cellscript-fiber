@@ -17,3 +17,4 @@ checkout() {
 }
 mkdir -p .deps
 checkout .deps/cellscript https://github.com/CellScript-Labs/CellScript.git "$(cat compiler.rev)"
+checkout .deps/fiber https://github.com/nervosnetwork/fiber-scripts.git "$(cat upstream.rev)"

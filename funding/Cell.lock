@@ -1,0 +1,16 @@
+version = 5
+schema = "cellscript-lock-v0.30-single-package-coordinate-v1"
+resolver_model = "single-package-coordinate-v1"
+
+[package]
+edition = "2027"
+name = "fiber-funding"
+version = "0.1.0"
+source_hash = "d60714cf6348c3f49d6caeb264be91ec07ce11521542194749f7d59a96906624"
+compiler_requirement = "=0.33.0-alpha.2"
+resolver_compiler_version = "0.33.0-alpha.2"
+
+[root]
+manifest_digest = "sha256:5758dc2dffe3e6abb1a74bc69694d3211e0226197d3cb77fab7c865a92c1b7fd"
+
+[dependencies]

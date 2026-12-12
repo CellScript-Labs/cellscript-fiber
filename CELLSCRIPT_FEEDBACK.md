@@ -2,9 +2,13 @@
 
 ## Evidence boundary · High · Open
 
-Run `./scripts/check.sh` and examine the [8 selected cases](docs/measurements.json). The independent checker accepts this artifact. The acceptance target also requires the complete original ABI, paired transactions, both assurance modes and a signed node replay. The test stops before authentication. It does not compute the funding digest, bind the 20-byte Lock argument, run Schnorr verification, execute commitment paths or infer a live channel state. Synthetic signature bytes only exercise framing.
+Run `./scripts/check.sh` to reproduce the [12 signed funding pairs](docs/funding.json) and [8 earlier envelope checks](docs/measurements.json). The commitment Lock, full lifecycle, both assurance modes and pinned node execution remain open.
 
 Track these as integration gaps. No compiler defect is inferred from an unfinished protocol. Resolve them with generic role and witness bindings and compare against actual reference executions. Record each compiler change separately from the protocol revision.
+
+## Dynamic EXEC index display · Medium · Diagnostic candidate
+
+On compiler 1f465296 inspect `target/artifacts/funding.elf.meta.json` after running `./scripts/check.sh`. The claim text says `exec-process-replacement:CellDep#0`. Its structured index provenance correctly says `kind = dynamic` and `binding = selected`. The [funding tests](tests/support/funding.rs) select the same verifier at indexes 0, 1 and 2. The string can mislead reviewers who read it as a fixed dependency. A generic renderer should display the dynamic binding and reserve literal positions for statically known indexes. The structured record and real EXEC results agree.
 
 ## Native library feature selection · High · Open
 

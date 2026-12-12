@@ -1,6 +1,6 @@
 # Fiber Scripts in CellScript
 
-**Experimental research.** A partial translation with 8 CellScript CKB-VM scenarios. Paired original-binary replay is outstanding. Do not use these artifacts to control funds.
+**Experimental research.** The funding Lock matches 12 paired CKB-VM verdicts and passes the upstream MuSig2 success case. Do not use these artifacts to control funds.
 
 | Reference | Identity |
 | --- | --- |
@@ -22,19 +22,20 @@ Until such an arrangement is established, this repository remains an independent
 
 ## What runs today
 
-A funding spend uses a single group input and 112 raw witness bytes. The Type test mirrors this cardinality and reads all four little-endian words of the empty WitnessArgs prefix before the 32-byte public key and 64-byte signature.
+The funding Lock checks the raw 112-byte witness, computes the signing message with cleared CellDeps and calls the hash-bound upstream ckb-auth Schnorr verifier. The first eight-case [envelope probe](src/main.cell) is retained separately.
 
-[CellScript source](src/main.cell) · [Original entry](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs) · [Evidence and limits](docs/EQUIVALENCE.md) · [CellScript feedback](CELLSCRIPT_FEEDBACK.md)
+[Funding Lock](funding/src/main.cell) · [Signed replay](docs/FUNDING.md) · [Original entry](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs) · [Evidence and limits](docs/EQUIVALENCE.md) · [CellScript feedback](CELLSCRIPT_FEEDBACK.md)
 
-The test stops before authentication. It does not compute the funding digest, bind the 20-byte Lock argument, run Schnorr verification, execute commitment paths or infer a live channel state. Synthetic signature bytes only exercise framing.
+Commitment scripts, HTLCs, signed node inclusion and complete channel transitions remain open. This project depends on the pinned upstream auth binary.
 
 ## Reproduce
 
-On Linux x86-64, install Git, Bash, Rust via rustup, a C toolchain and standard build tools. The first run needs network access.
+On Linux x86-64, install Git, Bash, Rust via rustup, Clang 16+ and LLVM tools and standard build tools. The first run needs network access.
 
 ```bash
 rustup toolchain install 1.97.1 --profile minimal
+rustup toolchain install 1.85.1 --profile minimal --target riscv64imac-unknown-none-elf
 ./scripts/check.sh
 ```
 
-The script prepares pinned source dependencies locally and runs locked Cargo builds and tests. No sibling CellScript checkout is required. The build writes RISC-V ELF, metadata, lowering records and source maps to `target/artifacts` and passes all four to the independent checker. The replay writes `target/measurements.json` and checks it against the [recorded rows](docs/measurements.json). See [handover notes](docs/HANDOVER.md) before changing a pin.
+The script prepares pinned source dependencies locally and runs locked Cargo builds and tests. No sibling CellScript checkout is required. The build writes RISC-V ELF, metadata, lowering records and source maps to `target/artifacts` and passes all four to the independent checker. The funding replay compares `target/funding.json` with [paired results](docs/funding.json). The earlier probe writes `target/measurements.json` and checks it against the [recorded rows](docs/measurements.json). See [handover notes](docs/HANDOVER.md) before changing a pin.

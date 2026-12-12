@@ -1,0 +1,38 @@
+module fiber::funding;
+
+public lock unlock() {
+    let input = source::group_input(0);
+    require ckb::cell_count(input) == 1;
+    require witness::size(input) == 112;
+    for i in 0..4 {
+        require witness::u32_le(input, i * 4) == 16;
+    }
+    require ckb::cell_lock_size(input) >= 73;
+
+    let auth = Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72");
+    let deps = ckb::cell_count(source::cell_dep(0));
+    let mut selected = deps;
+    for index in 0..deps {
+        if ckb::cell_data_hash_field(source::cell_dep(index)) == auth {
+            selected = index;
+            break;
+        }
+    }
+    require selected < deps;
+
+    let mut args: Vec<u8> = Vec::new();
+    args.push(7 as u8);
+    for i in 0..96 {
+        args.push(witness::byte(input, 16 + i) as u8);
+    }
+    let digest = ckb::raw_transaction_hash_without_cell_deps().0;
+    for i in 0..32 {
+        args.push(digest[i]);
+    }
+    for i in 0..20 {
+        args.push(ckb::cell_lock_u8(input, 53 + i) as u8);
+    }
+    ckb::trusted_exec_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), args, 1, 96, 32, 20);
+    require false;
+    true
+}

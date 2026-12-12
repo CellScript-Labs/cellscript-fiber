@@ -5,12 +5,21 @@ use sha2::{Digest, Sha256};
 use std::fs;
 
 fn main() {
-    for name in ["main"] {
+    for name in ["main", "funding"] {
         let src = format!("src/{name}.cell");
         let file = Utf8Path::new("target/artifacts").join(format!("{name}.elf"));
         let opts = CompileOptions { target: Some("riscv64-elf".into()), target_profile: Some("ckb".into()), ..Default::default() };
-        let program =
-            cellscript::compile_file_with_entry_action(src.as_str(), opts, "verify").unwrap_or_else(|e| panic!("{src}: {e}"));
+        let program = if name == "funding" {
+            cellscript::compile_path_with_executable_surface_policy(
+                "funding",
+                opts,
+                Some(cellscript::CompileEntryScope::Lock("unlock".into())),
+                cellscript::ExecutableSurfacePolicy::DenyFailClosed,
+            )
+        } else {
+            cellscript::compile_file_with_entry_action(src.as_str(), opts, "verify")
+        }
+        .unwrap_or_else(|e| panic!("{src}: {e:?}"));
         program.write_to_path(&file).unwrap();
         let meta = program.default_metadata_path(&file);
         program.write_metadata_to_path(&meta).unwrap();
