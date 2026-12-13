@@ -115,3 +115,20 @@ Two signed node runs include four dependency reorder dry runs and
 four revocations. Keep independent coverage descriptors even when
 wallets sign equal digests. The application must still check actual
 dependency, verifier and signer identities before submission.
+
+## Select distinct message operations in the same channel Lock
+
+**High, checked at [e4e1b0984](research/typed-signing/compiler.rev).**
+At [3ad953ee9](research/wallet-coverage/compiler.rev) the SDK could replay
+the explicit field projection. The commitment artifact exposed its
+revocation gather but omitted the raw operation used by settlement.
+Taking the only advertised site for a partial settlement gives the
+wrong digest. A wallet needs the operation identity and the actual
+channel branch before signing.
+
+Run [the typed replay](research/typed-signing/) to compare both generated
+builders with the signed receipts. The new list preserves both operations
+and rejects wrong-kind calls. Twenty projections and four revocations
+match on the two chains. The application still authenticates the
+transition, excluded dependencies and dynamic operands. The ledger
+keeps original and translated code identities separate.

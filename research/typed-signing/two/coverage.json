@@ -1,0 +1,342 @@
+[
+  {
+    "step": "opening",
+    "group": 0,
+    "descriptor": "4c0bf1622ce581802bf18472507441ed7ebb6ba6639bb50246a0dbf3adc76028",
+    "digest": "0x3628f2e34fcbc3b8b447836a9ba68526b3bf532c85bfdec57c94973925256eea",
+    "packed": "0x36ea75a32ff29b981e6f8e409380f63e143be2bfefe3e6a62ea2b7068e2ecba8",
+    "updates": [
+      {
+        "source": {
+          "kind": "transaction-hash"
+        },
+        "frame": "none",
+        "bytes": 32,
+        "payload_hash": "e278b56bc3a63507ce2e71b1318b5b11f580153729a05c70da32d43119dfe835"
+      },
+      {
+        "source": {
+          "kind": "group-head",
+          "slot": 0,
+          "zero_offset": 20,
+          "zero_bytes": 65
+        },
+        "frame": "u64-le",
+        "bytes": 85,
+        "payload_hash": "0528f29e7de5e5e7378a3217848f4c24f7b5fa7705e26897578d9ebaa4d42d2c"
+      }
+    ]
+  },
+  {
+    "step": "opening",
+    "group": 1,
+    "descriptor": "c5f1d68ea59f709aa4f999581aa1fd533bd68fd4d2db125ebb0129dc9d042d18",
+    "digest": "0x3628f2e34fcbc3b8b447836a9ba68526b3bf532c85bfdec57c94973925256eea",
+    "packed": "0x36ea75a32ff29b981e6f8e409380f63e143be2bfefe3e6a62ea2b7068e2ecba8",
+    "updates": [
+      {
+        "source": {
+          "kind": "transaction-hash"
+        },
+        "frame": "none",
+        "bytes": 32,
+        "payload_hash": "e278b56bc3a63507ce2e71b1318b5b11f580153729a05c70da32d43119dfe835"
+      },
+      {
+        "source": {
+          "kind": "group-head",
+          "slot": 1,
+          "zero_offset": 20,
+          "zero_bytes": 65
+        },
+        "frame": "u64-le",
+        "bytes": 85,
+        "payload_hash": "0528f29e7de5e5e7378a3217848f4c24f7b5fa7705e26897578d9ebaa4d42d2c"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "funded",
+    "group": 0,
+    "descriptor": "979f6f4f24c5bc50072641f875b03d86dc58e73e9b5f6ad9277a73a400395a7a",
+    "digest": "0x233e84f9b08e151c0ef90c0887dc0b06a78b94fff12d0176d338542eb7af4df0",
+    "packed": "0x0bc6a1c401476b78ff95723aeeb9e0173e401963074307b685b0c3b269ecbead",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "233e84f9b08e151c0ef90c0887dc0b06a78b94fff12d0176d338542eb7af4df0"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "reordered",
+    "group": 0,
+    "descriptor": "979f6f4f24c5bc50072641f875b03d86dc58e73e9b5f6ad9277a73a400395a7a",
+    "digest": "0x233e84f9b08e151c0ef90c0887dc0b06a78b94fff12d0176d338542eb7af4df0",
+    "packed": "0x8c833889581d1a1ecf161ef27198d672917fb9f0f6a74dcd4e4f1d196d5f02e1",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "233e84f9b08e151c0ef90c0887dc0b06a78b94fff12d0176d338542eb7af4df0"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "second",
+    "group": 0,
+    "descriptor": "644f4f74df9294cd097cee8c891ec9635aef8b1e82b667ebe04a9e0447991fb6",
+    "digest": "0xd21a660b32ea37ee6c83405b86cc778c860e602ccc14448689c4d49c5d448358",
+    "packed": "0x1147e14258c46d1e5746f433fdf9d6f1756b83df85c321f88d88346783754dea",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "d21a660b32ea37ee6c83405b86cc778c860e602ccc14448689c4d49c5d448358"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "partial",
+    "group": 0,
+    "descriptor": "dafbed83b2f137107b61d841cbf79f4d53b8e88e58b0a9dc99ea5d0e6e984632",
+    "digest": "0xf259f772085fbcd5988b3c0f41d511bdfdbfb934a91442a78ab761c8b75a9ab4",
+    "packed": "0xff5e93d92934920e4b8b108d31ec33a35aadfd55489df9934903dde048e6e485",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 352,
+        "payload_hash": "f259f772085fbcd5988b3c0f41d511bdfdbfb934a91442a78ab761c8b75a9ab4"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "close",
+    "group": 0,
+    "descriptor": "35ef0cad0e19d5d09122530b3769db1ca3b3f4e14560fd57e53c9b4a0c947528",
+    "digest": "0xf7d287c648e20d2528c78c62d64e089ad625b3074d701ddfca16fddbee8b1a6d",
+    "packed": "0x8d787581ec838362d01ff6b6402af8fc96a80a07017ca23d5759935a61f09c46",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 205,
+        "payload_hash": "f7d287c648e20d2528c78c62d64e089ad625b3074d701ddfca16fddbee8b1a6d"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "revoked",
+    "group": 0,
+    "descriptor": "f76c55b2b65f6eb81791cf95e8fd83afe7cafa14698d9f38f531d080edef0751",
+    "digest": "0xf18f364b56b2bd2546ee060a1af598ded1a0d3eee012faae3c9f147dcc07f54f",
+    "packed": "0x36f19af516e6a23640d9a40545e2c9514f4390409afd41c58889c3ec07a5b415",
+    "updates": [
+      {
+        "source": {
+          "kind": "output",
+          "index": 0
+        },
+        "frame": "none",
+        "bytes": 97,
+        "payload_hash": "07d7649c1199945819bf747c7bc858674a85382624d5c093160c42629d91a328"
+      },
+      {
+        "source": {
+          "kind": "output-data",
+          "index": 0
+        },
+        "frame": "u32-le",
+        "bytes": 7,
+        "payload_hash": "03e7ca7bd04c56df90c1085d64e087cac0d0540cb065350df9de7a3f88f3a950"
+      },
+      {
+        "source": {
+          "kind": "lock-args",
+          "index": 0,
+          "offset": 0,
+          "length": 28
+        },
+        "frame": "none",
+        "bytes": 28,
+        "payload_hash": "fec9f0a189e2a28c43867086b8e3fb5ea875f4ccbfeab63086f774825ac8d1e4"
+      },
+      {
+        "source": {
+          "kind": "witness-range",
+          "range": {
+            "slot": 0,
+            "offset": 17,
+            "length": 8
+          }
+        },
+        "frame": "none",
+        "bytes": 8,
+        "payload_hash": "75cc08f2f557eb0c391efacd6424be2733c995c9d636c26eb0a2c6e209e77a38"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "funded",
+    "group": 0,
+    "descriptor": "94783d526afdd3707314f60d0963e45f976e99658d8364b641ae16d5d9b7aa85",
+    "digest": "0xb6029fc8ed8f417fa2c946df0292cea197c8cf10d98cd565123b4135fe70c650",
+    "packed": "0x2a767f0cbf8afc13ff9f3c5572c8ffc23d09d330f89f4208d7470549a9dca0eb",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "b6029fc8ed8f417fa2c946df0292cea197c8cf10d98cd565123b4135fe70c650"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "reordered",
+    "group": 0,
+    "descriptor": "94783d526afdd3707314f60d0963e45f976e99658d8364b641ae16d5d9b7aa85",
+    "digest": "0xb6029fc8ed8f417fa2c946df0292cea197c8cf10d98cd565123b4135fe70c650",
+    "packed": "0x5c55cfd7256dbc90cc1a77328e94887013e8217c789954004daa49bbc97be0ce",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "b6029fc8ed8f417fa2c946df0292cea197c8cf10d98cd565123b4135fe70c650"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "second",
+    "group": 0,
+    "descriptor": "c25440e60659dd2f39801bfd101278895c1e3520df7a41a5c80315b1b6f6dba7",
+    "digest": "0xdc6510cb0960997f3b5f18289a46283d4b0647e4d538697a16beb5570cbc83ae",
+    "packed": "0x9923ed09bd1362e252ebf4375e982434af0d9141c05e759043b73c58159f1442",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "dc6510cb0960997f3b5f18289a46283d4b0647e4d538697a16beb5570cbc83ae"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "partial",
+    "group": 0,
+    "descriptor": "e75fccec377798d1ff29ebe48107586fb8e078872cef1c3065fb3a4a088b8a33",
+    "digest": "0x899952ee3051295a14a2f0504390591e9bad42a2a91f3fe7711093adb7a6e7ca",
+    "packed": "0xcde9f43005f45e4f09d882cbf4c61681db98953c5eb438c8829dd9350cbf6f14",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 352,
+        "payload_hash": "899952ee3051295a14a2f0504390591e9bad42a2a91f3fe7711093adb7a6e7ca"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "close",
+    "group": 0,
+    "descriptor": "032ba29cde88381351c9d4ca148f92c772380b59662e86caba252884498a312d",
+    "digest": "0x38eba042a8cb6ec653538efa7bfd5274c66debe8b8456419130f30927662201b",
+    "packed": "0x76c4dada8a58788457b907e5cb00d8506c77688d695cd33dd07207413a50daf1",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 205,
+        "payload_hash": "38eba042a8cb6ec653538efa7bfd5274c66debe8b8456419130f30927662201b"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "revoked",
+    "group": 0,
+    "descriptor": "2190bea304e07c0de7929e625dc66c5926bbfe76c71dd1c9219af936f2c8c453",
+    "digest": "0xf18f364b56b2bd2546ee060a1af598ded1a0d3eee012faae3c9f147dcc07f54f",
+    "packed": "0x861953cfae5db97806949e125691a4ff9d1102c649c2b5ecde5556fea1e01313",
+    "updates": [
+      {
+        "source": {
+          "kind": "output",
+          "index": 0
+        },
+        "frame": "none",
+        "bytes": 97,
+        "payload_hash": "07d7649c1199945819bf747c7bc858674a85382624d5c093160c42629d91a328"
+      },
+      {
+        "source": {
+          "kind": "output-data",
+          "index": 0
+        },
+        "frame": "u32-le",
+        "bytes": 7,
+        "payload_hash": "03e7ca7bd04c56df90c1085d64e087cac0d0540cb065350df9de7a3f88f3a950"
+      },
+      {
+        "source": {
+          "kind": "lock-args",
+          "index": 0,
+          "offset": 0,
+          "length": 28
+        },
+        "frame": "none",
+        "bytes": 28,
+        "payload_hash": "fec9f0a189e2a28c43867086b8e3fb5ea875f4ccbfeab63086f774825ac8d1e4"
+      },
+      {
+        "source": {
+          "kind": "witness-range",
+          "range": {
+            "slot": 0,
+            "offset": 17,
+            "length": 8
+          }
+        },
+        "frame": "none",
+        "bytes": 8,
+        "payload_hash": "75cc08f2f557eb0c391efacd6424be2733c995c9d636c26eb0a2c6e209e77a38"
+      }
+    ]
+  }
+]
