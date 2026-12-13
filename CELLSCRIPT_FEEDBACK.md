@@ -155,3 +155,16 @@ checks the selected site against the authenticated manifest and the
 actual resolved input. Revocation requires byte equality across different
 read boundaries. Recompute the binding for each admitted bundle. A
 typed operation must retain its declared serialization order.
+
+## Select the active branch before signing
+
+**High, tested at [97d7eacd5](research/signer-preflight/compiler.rev).**
+A commitment Lock has both a packed and a raw signing operation. The
+manifest alone cannot tell a wallet which one it will execute. In the
+[preflight trials](research/signer-preflight/) the driver ran each
+translated Lock with a blank signature before requesting the real one.
+Ten executed digests and sites matched the final transactions. Each
+bad header stopped before the digest. This costs an additional 225,400
+to 1,196,496 simulated cycles per spend. Keep final verification separate
+and recheck authorization when a protocol uses signature-dependent
+branches. The driver establishes these paths only.

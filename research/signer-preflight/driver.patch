@@ -1,0 +1,49 @@
+--- a/node/src/main.rs
++++ b/node/src/main.rs
+@@ -120,2 +120,2 @@
+-    let rust = lifecycle::run(&net, deployed, &opening, &codes, &keys, false)?;
+-    let translated = lifecycle::run(&net, deployed, &opening, &codes, &keys, true)?;
++    let rust = lifecycle::run(&net, &deployment, deployed, &opening, &codes, &keys, false)?;
++    let translated = lifecycle::run(&net, &deployment, deployed, &opening, &codes, &keys, true)?;
+--- a/node/src/lifecycle.rs
++++ b/node/src/lifecycle.rs
+@@ -47,0 +48 @@
++    deployment: &Value,
+@@ -84 +85,12 @@
+-        let sig = musig(keys, digest(&t)?)?;
++        let hash = digest(&t)?;
++        if translated {
++            set_witness(&mut t, &[&aggregate, &[0; 64]]);
++            crate::receipts::preflight::before(
++                deployment,
++                opening,
++                &t,
++                if index == start as u64 { "funded" } else { "second" },
++                hash,
++            )?;
++        }
++        let sig = musig(keys, hash)?;
+@@ -104,0 +117,4 @@
++    if translated {
++        set_witness(&mut split, &[&[1], &initial, &[255, 0], &[0; 65]]);
++        crate::receipts::preflight::before(deployment, &funded, &split, "partial", digest(&split)?)?;
++    }
+@@ -120,0 +137,4 @@
++    if translated {
++        set_witness(&mut finish, &[&[1], &pending, &[254, 0], &[0; 65]]);
++        crate::receipts::preflight::before(deployment, &partial, &finish, "close", digest(&finish)?)?;
++    }
+@@ -137,0 +158,4 @@
++    if translated {
++        set_witness(&mut revoke, &[&[0], &version, &aggregate, &[0; 64]]);
++        crate::receipts::preflight::before(deployment, &second, &revoke, "revoked", msg)?;
++    }
+--- a/node/src/receipts.rs
++++ b/node/src/receipts.rs
+@@ -354,0 +355 @@
++pub(crate) mod preflight;
+--- a/node/src/receipts/executed.rs
++++ b/node/src/receipts/executed.rs
+@@ -19 +19 @@
+-fn check_packed(tx: &packed::Transaction, lock: &packed::Script, call: &Value) -> Result<()> {
++pub(super) fn check_packed(tx: &packed::Transaction, lock: &packed::Script, call: &Value) -> Result<()> {
