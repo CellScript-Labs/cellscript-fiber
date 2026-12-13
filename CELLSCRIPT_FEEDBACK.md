@@ -93,3 +93,11 @@ Run the [frame comparison](research/function-frames/) with compiler commits `62a
 Run [the current study](research/current/) with the unchanged upstream tests and signed controls. All 26 historical numeric mismatches are resolved in this corpus. The two signed multi-failure cases return 6 and 19 before launching the external verifier. A wrong participant alone and a damaged revocation seal each reach the child and return 23. Preserve these priorities in future optimizations. The original funding EXEC still delegates its exit to the verifier.
 
 Against the same compiler's boolean control, mapped funding adds 16 ELF bytes and 144 parent cycles across 12 cases. Commitment adds 72 bytes and 8,260 parent cycles across 40. Neither peak parent stack changes. Keep the per-generation comparison when reducing guard and mapping costs. Child work changes with the signing digest. General multi-verifier policies and transport-fault coverage remain separate acceptance work.
+
+## Dual-mode admission · compiler 48f9aa41b
+
+The [paired SDK replay](research/dual-sdk/) checks the same frozen
+transactions against compiled-source and independent admission. Earlier
+driver assumptions must follow the measured entry and receipt pin.
+The new replay checks both complete proof and effect digests and
+preserves the native and external witness boundaries.

@@ -1,0 +1,7 @@
+--- a/research/mixed-bundle/check.mjs
++++ b/research/mixed-bundle/check.mjs
+@@ -57,2 +57,2 @@
+-  assert.equal(meta.runtime.proof_plan.length, code === 3 ? 29 : 140)
+-  assert.equal(meta.metadata_schema_version, 80)
++  assert.equal(meta.runtime.proof_plan.length, code === 3 ? 24 : 100)
++  assert.equal(meta.metadata_schema_version, 81)
