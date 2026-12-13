@@ -1,0 +1,98 @@
+--- a/node/Cargo.toml
++++ b/node/Cargo.toml
+@@ -28,0 +29,3 @@
++camino = "1.1"
++cellscript = { path = "../sdktools", default-features = false, features = ["cli", "vm-runner"] }
++cellscript-ckb-adapter = { path = "../sdktools/crates/cellscript-ckb-adapter" }
+--- a/node/src/receipts.rs
++++ b/node/src/receipts.rs
+@@ -355,0 +356,2 @@
++mod bundle;
++pub(crate) mod session;
+--- a/node/src/receipts/preflight.rs
++++ b/node/src/receipts/preflight.rs
+@@ -7 +7 @@
+-mod checked;
++pub(super) mod checked;
+@@ -13 +13 @@
+-fn observe_hash(ctx: &Vm, tx: &Value, name: &str, expected: [u8; 32], sealed: bool) -> Result<Value> {
++pub(super) fn observe_hash(ctx: &Vm, tx: &Value, name: &str, expected: [u8; 32], sealed: bool) -> Result<Value> {
+@@ -31,3 +31 @@
+-            trace.status == "measured"
+-                && trace.authoritative_cycles.is_some()
+-                && trace.authoritative_cycles == trace.stepped_cycles
++            trace.status == "measured" && trace.authoritative_cycles.is_some() && trace.authoritative_cycles == trace.stepped_cycles
+@@ -97,0 +96 @@
++    std::env::set_current_dir(root())?;
+@@ -103,0 +103,8 @@
++    let mut deploy = saved["deployment"].clone();
++    for (i, file) in load_files(root())?.iter().enumerate() {
++        deploy["tx"]["outputs_data"][i] = json!(hex0x(file));
++    }
++    let participant = |index: usize| -> Result<PublicKey> {
++        Ok(PublicKey::from_slice(&decode_hex(saved["participants"][index].as_str().context("key")?)?)?)
++    };
++    let parties = [participant(0)?, participant(1)?];
+@@ -108,0 +116,15 @@
++        let parent = match name {
++            "funded" | "second" => &saved["opening"],
++            "partial" => &saved["cellscript"]["funded"],
++            "close" => &saved["cellscript"]["partial"],
++            "revoked" => &saved["cellscript"]["second"],
++            _ => unreachable!(),
++        };
++        let mut copy = blank(tx, name)?;
++        let bytes = signed(tx, 0)?;
++        let width = if matches!(name, "partial" | "close") { 65 } else { 64 };
++        super::session::sign(&deploy, parent, &mut copy, name, parties, "replay", |actual| {
++            ensure!(actual == digest);
++            Ok(bytes[bytes.len() - width..].to_vec())
++        })?;
++        ensure!(copy == *tx);
+--- a/node/src/receipts/checked.rs
++++ b/node/src/receipts/checked.rs
+@@ -16 +16 @@
+-fn revocation(tx: &packed::Transaction, lock: &packed::Script) -> Result<SigningTranscript> {
++pub(in crate::receipts) fn revocation(tx: &packed::Transaction, lock: &packed::Script) -> Result<SigningTranscript> {
+--- a/node/src/lifecycle.rs
++++ b/node/src/lifecycle.rs
+@@ -94,0 +95,15 @@
++            crate::receipts::session::sign(
++                deployment,
++                opening,
++                &mut t,
++                if index == start as u64 { "funded" } else { "second" },
++                parties,
++                "live",
++                |d| {
++                    ensure!(d == hash);
++                    Ok(musig(keys, d)?[32..].to_vec())
++                },
++            )?;
++        } else {
++            let sig = musig(keys, hash)?;
++            set_witness(&mut t, &[&sig]);
+@@ -96,2 +110,0 @@
+-        let sig = musig(keys, hash)?;
+-        set_witness(&mut t, &[&sig]);
+@@ -119,0 +133,3 @@
++        crate::receipts::session::sign(deployment, &funded, &mut split, "partial", parties, "live", |d| Ok(ecdsa(&keys[0], d)))?;
++    } else {
++        settle(&mut split, &keys[0], &initial, 255)?;
+@@ -121 +136,0 @@
+-    settle(&mut split, &keys[0], &initial, 255)?;
+@@ -139,0 +155,3 @@
++        crate::receipts::session::sign(deployment, &partial, &mut finish, "close", parties, "live", |d| Ok(ecdsa(&keys[1], d)))?;
++    } else {
++        settle(&mut finish, &keys[1], &pending, 254)?;
+@@ -141 +158,0 @@
+-    settle(&mut finish, &keys[1], &pending, 254)?;
+@@ -160,0 +178,6 @@
++        crate::receipts::session::sign(deployment, &second, &mut revoke, "revoked", parties, "live", |d| {
++            ensure!(d == msg);
++            Ok(musig(keys, d)?[32..].to_vec())
++        })?;
++    } else {
++        set_witness(&mut revoke, &[&[0], &version, &musig(keys, msg)?]);
+@@ -162 +184,0 @@
+-    set_witness(&mut revoke, &[&[0], &version, &musig(keys, msg)?]);

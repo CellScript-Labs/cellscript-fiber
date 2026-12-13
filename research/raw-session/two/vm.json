@@ -1,0 +1,112 @@
+{
+  "close-blank": {
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "cycles": 225580,
+    "descriptor": "90ba72875e537b4d86bc4b17b97600488ef3e56a704240389d5274a55b31b403",
+    "digest": "0x0cc51152ffd4fa1c55813050ab8f1412c49e18c9166e682dbf21506d35cded1e",
+    "entry": 83648,
+    "exit": 1,
+    "packed": "0x704e09d2568e523091383b8e67c4dbebcc7726e9bf48fc4c550154ff11d9c03e",
+    "resume": 79696,
+    "site": 1
+  },
+  "close-signed": {
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "cycles": 1456846,
+    "descriptor": "90ba72875e537b4d86bc4b17b97600488ef3e56a704240389d5274a55b31b403",
+    "digest": "0x0cc51152ffd4fa1c55813050ab8f1412c49e18c9166e682dbf21506d35cded1e",
+    "entry": 83648,
+    "exit": 0,
+    "packed": "0x445a81ae8fb99768c2f9ed0f76e6851fa53e9783338e65cea83ecf26cb4b4f90",
+    "resume": 79696,
+    "site": 1
+  },
+  "funded-blank": {
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "cycles": 1152598,
+    "descriptor": "fba17b2e7d8bc6e522d5c3b7eb82ce18434f50a3c23d17590ecb27af43b9c5c4",
+    "digest": "0xf309b993b4d907827677118f89c03b667b2df0a0b62664956a5ac521f94907ab",
+    "entry": 68828,
+    "exit": 110,
+    "packed": "0x4e9e4685890e05eec335cf764ab9bf512497b4edc1e616a8da45fcb13dacc884",
+    "resume": 66980,
+    "site": 0
+  },
+  "funded-signed": {
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "cycles": 1389189,
+    "descriptor": "fba17b2e7d8bc6e522d5c3b7eb82ce18434f50a3c23d17590ecb27af43b9c5c4",
+    "digest": "0xf309b993b4d907827677118f89c03b667b2df0a0b62664956a5ac521f94907ab",
+    "entry": 68828,
+    "exit": 0,
+    "packed": "0xb5d5d198757cd50de8c93c018a4439275acd747273094b773f88b9f278711533",
+    "resume": 66980,
+    "site": 0
+  },
+  "partial-blank": {
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "cycles": 269350,
+    "descriptor": "0e95ffeb84ad0e57c2e4ec8261cfd74376b10db41f680b6ff44ae89f9bd1d615",
+    "digest": "0xe4e0ea5a0e8353b28fefeecb6bbe420170c9627c0c8ce800d0bbc3aa28782ab4",
+    "entry": 83648,
+    "exit": 1,
+    "packed": "0x6942c0c8a226d8f5cb8e5761969ddde4b49e8590806c0c91e589cc82b445239a",
+    "resume": 79696,
+    "site": 1
+  },
+  "partial-signed": {
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "cycles": 1506467,
+    "descriptor": "0e95ffeb84ad0e57c2e4ec8261cfd74376b10db41f680b6ff44ae89f9bd1d615",
+    "digest": "0xe4e0ea5a0e8353b28fefeecb6bbe420170c9627c0c8ce800d0bbc3aa28782ab4",
+    "entry": 83648,
+    "exit": 0,
+    "packed": "0x94932dc9f3aa685daa1b773993c21438d7a8234d995bc44c2af1773fd50c5561",
+    "resume": 79696,
+    "site": 1
+  },
+  "revoked-blank": {
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "cycles": 1173299,
+    "descriptor": "3e05c72d166cf3f20ddf82e81c61123b332d9e8cd0085603026af4e28bc1dc6e",
+    "digest": "0x7472e2adcc3cb1af6d5b1a0e4cc883e05eef8376030f2e837042053626577289",
+    "entry": 80904,
+    "exit": 1,
+    "packed": "0x88c9eaf730f572cb30030cba45181187cda626dbe07c4e8fc30a3452af937623",
+    "resume": 68800,
+    "site": 0
+  },
+  "revoked-signed": {
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "cycles": 1445260,
+    "descriptor": "3e05c72d166cf3f20ddf82e81c61123b332d9e8cd0085603026af4e28bc1dc6e",
+    "digest": "0x7472e2adcc3cb1af6d5b1a0e4cc883e05eef8376030f2e837042053626577289",
+    "entry": 80904,
+    "exit": 0,
+    "packed": "0xcc9dd5fd876d73fab13b46f63ef78523911132bbd8ecb53ff8f906ad6e157d29",
+    "resume": 68800,
+    "site": 0
+  },
+  "second-blank": {
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "cycles": 1115322,
+    "descriptor": "12ae1f30c3d231af08d4a4a8b5aa9ac30eac8940c2fcd4b6f34d25e2afb296b0",
+    "digest": "0xa92f3ba0b53f9698a9e3d1082d93697909609fbcf058809314ad485419fa6a6e",
+    "entry": 68828,
+    "exit": 110,
+    "packed": "0x00006a33f8410cb950365d53184c10acfd9a9e613c194f479955ac768aebb24f",
+    "resume": 66980,
+    "site": 0
+  },
+  "second-signed": {
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "cycles": 1409931,
+    "descriptor": "12ae1f30c3d231af08d4a4a8b5aa9ac30eac8940c2fcd4b6f34d25e2afb296b0",
+    "digest": "0xa92f3ba0b53f9698a9e3d1082d93697909609fbcf058809314ad485419fa6a6e",
+    "entry": 68828,
+    "exit": 0,
+    "packed": "0xb716151c1a077e94c88970da61d5c0b46b232c67832ae6a3897cfe74777a4f05",
+    "resume": 66980,
+    "site": 0
+  }
+}

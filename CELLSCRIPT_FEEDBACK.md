@@ -1,5 +1,20 @@
 # CellScript feedback · Fiber Scripts
 
+## High · A zero range in a raw witness needs a trusted writer
+
+At 41fb19f8 the [channel probes](research/execution-review/) could
+observe the correct message but the application still assembled the
+entire witness externally. Moving the funding signature one byte earlier
+would change the aggregate key. Parsing the prefix as a WitnessArgs
+table would also select the wrong field.
+
+At CellScript [7ccba5e20](https://github.com/CellScript-Labs/CellScript/commit/7ccba5e205329d34b6e612d484cc3821e41f7c92),
+the [raw session replay](research/raw-session/) requires an exclusive
+Lock claim committing to a fixed reservation. Both SDKs recalculate the
+declared schema and the one-byte displacement control. The application
+still supplies the intended layout and checks each signature. Evidence
+covers the three channel layouts on two local deployments.
+
 ## Measured · One commitment Lock selects two signing operations
 
 At 4a38eb910 the [execution review](research/execution-review/) binds the

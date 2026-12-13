@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+[Reserved raw witness signatures](research/raw-session/) · Both signing sessions reconstruct five channel spends per development chain and preserve every byte before each signature.
+
 [Checked funding, settlement and revocation](research/execution-review/) · Both SDKs match three admitted call locations before and after signing.
 
 [Channel signer preflight](research/signer-preflight/) · Compare the Lock-selected digest before and after signing on two fresh chains.

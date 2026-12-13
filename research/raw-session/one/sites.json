@@ -1,0 +1,350 @@
+[
+  {
+    "arm": "original",
+    "step": "funded",
+    "group": 0,
+    "lock": "0xbc8171acf0f00bcb623e296376031b864c6438937721fb104f6c34ce264e9773",
+    "digest": "0x19b0efff46f93c556fb9775c183164e1e876b195b87f4fcf28faddf8c140d30e",
+    "packed": "0x59bba1ca1ba6b69c8b079f4af6a4562cd551a00357dc857bc14ea7ca85f35915",
+    "pkg": "funding",
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 28,
+      "operation": 0,
+      "digest": 36
+    },
+    "index": 0,
+    "descriptor": "2e531dd0cbe3fe68dac0d49e856f565a00a297d443296527ccb72db573e845f7"
+  },
+  {
+    "arm": "original",
+    "step": "reordered",
+    "group": 0,
+    "lock": "0xbc8171acf0f00bcb623e296376031b864c6438937721fb104f6c34ce264e9773",
+    "digest": "0x19b0efff46f93c556fb9775c183164e1e876b195b87f4fcf28faddf8c140d30e",
+    "packed": "0xc87bed1634a1d0adf8b565b645adeeba8322cf69c3800f3bb1282518ffbda90a",
+    "pkg": "funding",
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 28,
+      "operation": 0,
+      "digest": 36
+    },
+    "index": 0,
+    "descriptor": "2e531dd0cbe3fe68dac0d49e856f565a00a297d443296527ccb72db573e845f7"
+  },
+  {
+    "arm": "original",
+    "step": "second",
+    "group": 0,
+    "lock": "0xbc8171acf0f00bcb623e296376031b864c6438937721fb104f6c34ce264e9773",
+    "digest": "0x310945d0422b0c7982445bd52a47fae8f13b70eccbb1efe6dc80fda89ecc4b30",
+    "packed": "0x252f5e915842a5da8ef334d7d079c9dd74f722493ffa43ed9bf1792158a3d9f5",
+    "pkg": "funding",
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 28,
+      "operation": 0,
+      "digest": 36
+    },
+    "index": 0,
+    "descriptor": "1a1298f76ffa07c6bf673d72efef3c95857a1a5dde29ff9963c6e854d11fce54"
+  },
+  {
+    "arm": "original",
+    "step": "partial",
+    "group": 0,
+    "lock": "0xe68224fe41b2206f19613d6db99c0f82348502b4fed55ff5de1e01b2c444155b",
+    "digest": "0xf505c37b48a9fbdbeece86419b4c9f1bb5da102297bbb0622f86307bc206e638",
+    "packed": "0x0e02a52bc4ab918559414b199d43734f53dfd77dd76d9cc141973ff1db9d9fbb",
+    "pkg": "commitment",
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 168,
+      "operation": 0,
+      "digest": 208
+    },
+    "index": 1,
+    "descriptor": "b9caf856c1d436be22bbad23e724ac551ba2214e8a7d6e914c31bf00bd36bfe3"
+  },
+  {
+    "arm": "original",
+    "step": "close",
+    "group": 0,
+    "lock": "0xccdaec6963acc730b590f8d5a13595068a1848d97eeae9b2f33774b74f4f31a9",
+    "digest": "0xe78fc3aef5b1dda4a3f1cda9256fb02c8fab8a5eaf0df86404356b8881c6dd0f",
+    "packed": "0x862acba55ebea69e8d3150d02fba798939e2037cd78f5c766f9f73761843c729",
+    "pkg": "commitment",
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 168,
+      "operation": 0,
+      "digest": 208
+    },
+    "index": 1,
+    "descriptor": "442e4354e20e209403dc3b73c1f04f5b6a8f84a3b288010c9e40a1c765b4465f"
+  },
+  {
+    "arm": "original",
+    "step": "revoked",
+    "group": 0,
+    "lock": "0xe68224fe41b2206f19613d6db99c0f82348502b4fed55ff5de1e01b2c444155b",
+    "digest": "0x06bf9bbb2d2bcb4d937cc2c3e2cca8eb67362a104b370e619447f7b69591eb4e",
+    "packed": "0x68643850685fde6fa9454e5960f58117325ed2ad66fe47a0ee03e1411b7fc490",
+    "pkg": "commitment",
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "site": {
+      "kind": "packed",
+      "profile": "cellscript-packed-transaction-blake2b-256-v1",
+      "entry": "helper:revoke",
+      "block": 21,
+      "operation": 0,
+      "offsets": 26,
+      "lengths": 27,
+      "prefix": 31,
+      "suffix": 33,
+      "personalization": {
+        "kind": "ckb-default-hash"
+      },
+      "frames": [],
+      "constraints": {
+        "offsets": {
+          "kind": "dynamic"
+        },
+        "lengths": {
+          "kind": "dynamic"
+        },
+        "prefix": {
+          "kind": "dynamic"
+        },
+        "suffix": {
+          "kind": "dynamic"
+        },
+        "personalization": {
+          "kind": "literal",
+          "bytes": [
+            99,
+            107,
+            98,
+            45,
+            100,
+            101,
+            102,
+            97,
+            117,
+            108,
+            116,
+            45,
+            104,
+            97,
+            115,
+            104
+          ]
+        }
+      },
+      "digest": 50
+    },
+    "index": 0,
+    "descriptor": "c40dba9282556af72e2f7c94b470b2c76c9723e2800b1072e2ab977f3cca9a66",
+    "reads": [
+      {
+        "offset": 182,
+        "length": 97
+      },
+      {
+        "offset": 287,
+        "length": 11
+      }
+    ],
+    "suffix": "ef5a4c2b8c72dc164597981bc5cd45bb57cc344d0000000100e803a0000000000000002b"
+  },
+  {
+    "arm": "cellscript",
+    "step": "funded",
+    "group": 0,
+    "lock": "0x19373b8bec38fe090577d1a833def0ffbcfa8bc950e6db756028423ebf0516fd",
+    "digest": "0x6a616afd9e8f9c4d29c0a017c99ed745b51ee4b428368a61c502b64197e6460e",
+    "packed": "0xf83c666ca5d40e717d10d5e70d177f5c1b57b0d9a8a74cdc9244427715cfc306",
+    "pkg": "funding",
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 28,
+      "operation": 0,
+      "digest": 36
+    },
+    "index": 0,
+    "descriptor": "722e39d2cf32b5b625017e0b5a20ece18938d10f01766bebff60b236998c74e7"
+  },
+  {
+    "arm": "cellscript",
+    "step": "reordered",
+    "group": 0,
+    "lock": "0x19373b8bec38fe090577d1a833def0ffbcfa8bc950e6db756028423ebf0516fd",
+    "digest": "0x6a616afd9e8f9c4d29c0a017c99ed745b51ee4b428368a61c502b64197e6460e",
+    "packed": "0xdc0f1a4b63da5b0ae476483f181a219157c7cbbca11343fa4601895388e28279",
+    "pkg": "funding",
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 28,
+      "operation": 0,
+      "digest": 36
+    },
+    "index": 0,
+    "descriptor": "722e39d2cf32b5b625017e0b5a20ece18938d10f01766bebff60b236998c74e7"
+  },
+  {
+    "arm": "cellscript",
+    "step": "second",
+    "group": 0,
+    "lock": "0x19373b8bec38fe090577d1a833def0ffbcfa8bc950e6db756028423ebf0516fd",
+    "digest": "0x27ac3426fede8229d290453d792a8388dc7d27326fa9a9d245a8c154b4cffe67",
+    "packed": "0x8ee035120d908bbed138b08136c79aaaa719c57e1547f3688802e0f16506e752",
+    "pkg": "funding",
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 28,
+      "operation": 0,
+      "digest": 36
+    },
+    "index": 0,
+    "descriptor": "188fb44c02acc508212ab6e61b815a005ec99acc6acb4ea31a772cc7cbce6531"
+  },
+  {
+    "arm": "cellscript",
+    "step": "partial",
+    "group": 0,
+    "lock": "0xef3e6af608bb9790a752de2444241de457580102dec9ebdc2fb11e628a6ea437",
+    "digest": "0xf16adafa55a254b4d20a5e326aef0b3b09d316ebedcba25a85221dce54efce7f",
+    "packed": "0x35f03149d8490ecf1973e24985079793889d6b0b107dcb69b8e6c799b8120ce0",
+    "pkg": "commitment",
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 168,
+      "operation": 0,
+      "digest": 208
+    },
+    "index": 1,
+    "descriptor": "133dd70afb1356b7c2d2defdfb0e72cf419a97c60c26c3aa943a6c0c31d168bc"
+  },
+  {
+    "arm": "cellscript",
+    "step": "close",
+    "group": 0,
+    "lock": "0xbefececd9a20102c936b94b738a111a05dc8cff67a485bb67ae7dbc1b35f25c0",
+    "digest": "0x40c7fd279ea2e9d7c89728c681269dc6df242fd2757a7a9a494d193788b3f241",
+    "packed": "0x8b8d03fdf5cc6aaa1e47d8ab0aa260a908b17571cfdacd3d072d0acb384d1522",
+    "pkg": "commitment",
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "site": {
+      "kind": "raw-without-cell-deps",
+      "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+      "entry": "helper:validate",
+      "block": 168,
+      "operation": 0,
+      "digest": 208
+    },
+    "index": 1,
+    "descriptor": "30378ae76006327704bf57a7b2d03925e16cb3dd4672454e485f955a0a520e97"
+  },
+  {
+    "arm": "cellscript",
+    "step": "revoked",
+    "group": 0,
+    "lock": "0xef3e6af608bb9790a752de2444241de457580102dec9ebdc2fb11e628a6ea437",
+    "digest": "0x06bf9bbb2d2bcb4d937cc2c3e2cca8eb67362a104b370e619447f7b69591eb4e",
+    "packed": "0xc78ebafc6e24aea2131b352ca3edd8fa6eb8ffa7a310a69a60f657a6805320c0",
+    "pkg": "commitment",
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "site": {
+      "kind": "packed",
+      "profile": "cellscript-packed-transaction-blake2b-256-v1",
+      "entry": "helper:revoke",
+      "block": 21,
+      "operation": 0,
+      "offsets": 26,
+      "lengths": 27,
+      "prefix": 31,
+      "suffix": 33,
+      "personalization": {
+        "kind": "ckb-default-hash"
+      },
+      "frames": [],
+      "constraints": {
+        "offsets": {
+          "kind": "dynamic"
+        },
+        "lengths": {
+          "kind": "dynamic"
+        },
+        "prefix": {
+          "kind": "dynamic"
+        },
+        "suffix": {
+          "kind": "dynamic"
+        },
+        "personalization": {
+          "kind": "literal",
+          "bytes": [
+            99,
+            107,
+            98,
+            45,
+            100,
+            101,
+            102,
+            97,
+            117,
+            108,
+            116,
+            45,
+            104,
+            97,
+            115,
+            104
+          ]
+        }
+      },
+      "digest": 50
+    },
+    "index": 0,
+    "descriptor": "c40dba9282556af72e2f7c94b470b2c76c9723e2800b1072e2ab977f3cca9a66",
+    "reads": [
+      {
+        "offset": 182,
+        "length": 97
+      },
+      {
+        "offset": 287,
+        "length": 11
+      }
+    ],
+    "suffix": "ef5a4c2b8c72dc164597981bc5cd45bb57cc344d0000000100e803a0000000000000002b"
+  }
+]
