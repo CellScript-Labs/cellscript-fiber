@@ -1,0 +1,16 @@
+version = 5
+schema = "cellscript-lock-v0.30-single-package-coordinate-v1"
+resolver_model = "single-package-coordinate-v1"
+
+[package]
+edition = "2027"
+name = "fiber-commitment"
+version = "0.1.0"
+source_hash = "1220a32b6feaaa4b6686b695230b3dae2b28871d662ac91419dd10189379c378"
+compiler_requirement = "=0.33.0-alpha.2"
+resolver_compiler_version = "0.33.0-alpha.2"
+
+[root]
+manifest_digest = "sha256:0047fdddec6ad85da534ce2b3917eca6978e6ed6dc0481d78e959babe20ba2ad"
+
+[dependencies]

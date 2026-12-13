@@ -1,5 +1,9 @@
 # CellScript feedback · Fiber Scripts
 
+## Authoring v16 · Migration evidence
+
+All 5 selected entries retained their ELF and EffectFacts digests. Rebuild the package interface, typed evidence and scheduling sidecars together. See the [pinned comparison and reproduction](research/authoring-v16/README.md). The scheduler now requires instance binding. Preserve the historical compiler pin when replaying earlier evidence.
+
 ## Signing coverage differs from dependency binding · High · Verified interoperability boundary
 
 Run [the two-mode replay](research/mixed-bundle/) at `c4a998a86`. Both generated Lock encoders return zero entry bytes. The original 112, 157 and 121 byte records survive intact. The funding A signature can be reused when the order of the two dependencies changes. The verifier moves from 1 to 0 with a different transaction hash. The manifest, deployment and fresh bundle need review for the new transaction. Both modes reject a stale raw commitment and an incorrect Lock projection. The [checks](research/mixed-bundle/check.mjs) also exercise dynamic EXEC selection under schema 80.
