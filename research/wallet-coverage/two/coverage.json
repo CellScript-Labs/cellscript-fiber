@@ -1,0 +1,342 @@
+[
+  {
+    "step": "opening",
+    "group": 0,
+    "descriptor": "e21233c9a9209570650b982766c1d4aa068a03c3638e72cb48280f9ccdaea751",
+    "digest": "0xd39dff520e3e2d007cf2e5ee8ec8b2eb219e8fac176b250ba6fab3a31cca3afa",
+    "packed": "0x3fcc22b5f3df8017a334f107636eafd7d5e81bba2558c463437043982627e212",
+    "updates": [
+      {
+        "source": {
+          "kind": "transaction-hash"
+        },
+        "frame": "none",
+        "bytes": 32,
+        "payload_hash": "e12c2c8a86a30f921729d443027e63eb744c5a7c9803864281dbc0efa8505900"
+      },
+      {
+        "source": {
+          "kind": "group-head",
+          "slot": 0,
+          "zero_offset": 20,
+          "zero_bytes": 65
+        },
+        "frame": "u64-le",
+        "bytes": 85,
+        "payload_hash": "0528f29e7de5e5e7378a3217848f4c24f7b5fa7705e26897578d9ebaa4d42d2c"
+      }
+    ]
+  },
+  {
+    "step": "opening",
+    "group": 1,
+    "descriptor": "ebbde9489d1ae029f39596f5196aa7b6c814ce351359cc3c773b749c6c8ab0a0",
+    "digest": "0xd39dff520e3e2d007cf2e5ee8ec8b2eb219e8fac176b250ba6fab3a31cca3afa",
+    "packed": "0x3fcc22b5f3df8017a334f107636eafd7d5e81bba2558c463437043982627e212",
+    "updates": [
+      {
+        "source": {
+          "kind": "transaction-hash"
+        },
+        "frame": "none",
+        "bytes": 32,
+        "payload_hash": "e12c2c8a86a30f921729d443027e63eb744c5a7c9803864281dbc0efa8505900"
+      },
+      {
+        "source": {
+          "kind": "group-head",
+          "slot": 1,
+          "zero_offset": 20,
+          "zero_bytes": 65
+        },
+        "frame": "u64-le",
+        "bytes": 85,
+        "payload_hash": "0528f29e7de5e5e7378a3217848f4c24f7b5fa7705e26897578d9ebaa4d42d2c"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "funded",
+    "group": 0,
+    "descriptor": "19c2caececedc91ddfe9b9df9ba79759b64dca9de4c9d92443b06960472f8702",
+    "digest": "0xc21ceaf1b5f09f761e04e26dee597b6b355b921106990c3be378f9b9b42fb338",
+    "packed": "0x3fb09b4565977bf6eaa58887ff82c9d6c92d1ad01bf7956c41457219f88c16b2",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "c21ceaf1b5f09f761e04e26dee597b6b355b921106990c3be378f9b9b42fb338"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "reordered",
+    "group": 0,
+    "descriptor": "19c2caececedc91ddfe9b9df9ba79759b64dca9de4c9d92443b06960472f8702",
+    "digest": "0xc21ceaf1b5f09f761e04e26dee597b6b355b921106990c3be378f9b9b42fb338",
+    "packed": "0xb290e98e50ed07d1e84eaad50062f6969486b27d4a4a5bc18b96642ffa0f77a8",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "c21ceaf1b5f09f761e04e26dee597b6b355b921106990c3be378f9b9b42fb338"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "second",
+    "group": 0,
+    "descriptor": "fedd60ce4b6ee058300dacd2885feab4b0f3e64d27341eeac1ae45a3509176f9",
+    "digest": "0xcaae2fd184b3e21b7aedc1672ccb02ef22fd1a43d8db34950d3d5da99d5e4b92",
+    "packed": "0x83fed8d56c13cd95325464701bacdaefffdec66e7e11df6f2259a0ad07e8f2cd",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "caae2fd184b3e21b7aedc1672ccb02ef22fd1a43d8db34950d3d5da99d5e4b92"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "partial",
+    "group": 0,
+    "descriptor": "84820051e58e0a557f02ba67d92503d97da25b3eb8efd8e685c5c22368fb4d60",
+    "digest": "0xf00997ffe3bdfd244d936c16b0cd3c3c05ac335339de96742cce758e51249c03",
+    "packed": "0x8eba92c4284e9eb886b7a34f9ddf9174f9f1ef6b57d134eeefb85fe6fdb3a8a9",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 352,
+        "payload_hash": "f00997ffe3bdfd244d936c16b0cd3c3c05ac335339de96742cce758e51249c03"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "close",
+    "group": 0,
+    "descriptor": "5cf1a3939cd4c1d337b6adb60cd354454638ca6eef85855f9fd3941eb7dfc8a7",
+    "digest": "0x74dcc6f7b0f2f562d4cd7d1436a81fefcad23e177716faf10224731f6b869bb1",
+    "packed": "0x807dc463b976313738bf5f5633cd20e803a8cf95b4bd3d7252f49d8eaed39a42",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 205,
+        "payload_hash": "74dcc6f7b0f2f562d4cd7d1436a81fefcad23e177716faf10224731f6b869bb1"
+      }
+    ]
+  },
+  {
+    "arm": "original",
+    "step": "revoked",
+    "group": 0,
+    "descriptor": "639798765d806d0dec4f4f6dfc2506b2336e737ecb3918804f43f234b1c8fbf3",
+    "digest": "0x21dac6b79c91b8506f1338a520ab3fe5dde139b11e3ef2797d841530f4719594",
+    "packed": "0x00b13ebb20f33ce60f29a26e01970a0ff5a6b238d034b9436b97a0e23c67574b",
+    "updates": [
+      {
+        "source": {
+          "kind": "output",
+          "index": 0
+        },
+        "frame": "none",
+        "bytes": 97,
+        "payload_hash": "0a60720e13a068244a2bf22cf7a0a8953e53f5da319048da8cb33285f8318bb3"
+      },
+      {
+        "source": {
+          "kind": "output-data",
+          "index": 0
+        },
+        "frame": "u32-le",
+        "bytes": 7,
+        "payload_hash": "03e7ca7bd04c56df90c1085d64e087cac0d0540cb065350df9de7a3f88f3a950"
+      },
+      {
+        "source": {
+          "kind": "lock-args",
+          "index": 0,
+          "offset": 0,
+          "length": 28
+        },
+        "frame": "none",
+        "bytes": 28,
+        "payload_hash": "2406daafdb23ee4b5238a4473c12d8194d536d068b32898c21e735c551ed3f77"
+      },
+      {
+        "source": {
+          "kind": "witness-range",
+          "range": {
+            "slot": 0,
+            "offset": 17,
+            "length": 8
+          }
+        },
+        "frame": "none",
+        "bytes": 8,
+        "payload_hash": "75cc08f2f557eb0c391efacd6424be2733c995c9d636c26eb0a2c6e209e77a38"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "funded",
+    "group": 0,
+    "descriptor": "17d35a3028c3e0b26a4d70296a3d89e0a66e4a65432dac17a0c8af7c38da2544",
+    "digest": "0x6adcea24e2787a0ed858bac25b04a2dcce62569067548192ccb5c691ca237e0b",
+    "packed": "0xfb04abcdf0f839ea89556beff2ff6a0961b461d7bbafb79981239eb76104f07a",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "6adcea24e2787a0ed858bac25b04a2dcce62569067548192ccb5c691ca237e0b"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "reordered",
+    "group": 0,
+    "descriptor": "17d35a3028c3e0b26a4d70296a3d89e0a66e4a65432dac17a0c8af7c38da2544",
+    "digest": "0x6adcea24e2787a0ed858bac25b04a2dcce62569067548192ccb5c691ca237e0b",
+    "packed": "0x5e8bac86d2e23ae413bf9a0be6ffbac7e1e73c058dcb27ac46043639aec594b9",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "6adcea24e2787a0ed858bac25b04a2dcce62569067548192ccb5c691ca237e0b"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "second",
+    "group": 0,
+    "descriptor": "204f13aaf615f0afd992c21931c7265abc9316236d506d8772ba25042be19a09",
+    "digest": "0x466963395f55ee4a61bc3042c37b237105588cc606b17e80aca8fc8fa664fa25",
+    "packed": "0x4ab38a872ba3178f5fdf92a7b78fb893166f032800e58b4432b1f811572952c4",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 243,
+        "payload_hash": "466963395f55ee4a61bc3042c37b237105588cc606b17e80aca8fc8fa664fa25"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "partial",
+    "group": 0,
+    "descriptor": "1583ab54ff95919a1e60da0753c9acfcba52bae1863bdb2485b67028fd83bd2e",
+    "digest": "0x670d52575693abb463746d5911c15df7c4fa3b4921c06fdfa5b00cc687e95366",
+    "packed": "0xd283e8dd464685abc542bf0ae8c544904c87fce90c3c83bcab48248a246421f3",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 352,
+        "payload_hash": "670d52575693abb463746d5911c15df7c4fa3b4921c06fdfa5b00cc687e95366"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "close",
+    "group": 0,
+    "descriptor": "140a05eb18561601943e8b300fef154bc2806a1f7710ea2e4a15220bafde8806",
+    "digest": "0xbdebacaeeba4fc50b1e7482c0612d7a9f0bed5fe1dbb420d1f18b279fb4cdd0f",
+    "packed": "0x91f424df24b7c4e060263501d020535d4d6f80c8c2ee563b14d79dba102f8d16",
+    "updates": [
+      {
+        "source": {
+          "kind": "raw-without-cell-deps"
+        },
+        "frame": "none",
+        "bytes": 205,
+        "payload_hash": "bdebacaeeba4fc50b1e7482c0612d7a9f0bed5fe1dbb420d1f18b279fb4cdd0f"
+      }
+    ]
+  },
+  {
+    "arm": "cellscript",
+    "step": "revoked",
+    "group": 0,
+    "descriptor": "78de7ea878945f8e9921c7cfe405c47aff264ba951bb1d3c5c98e81d685be8d5",
+    "digest": "0x21dac6b79c91b8506f1338a520ab3fe5dde139b11e3ef2797d841530f4719594",
+    "packed": "0xfc7c4d8398323eff298df55d3dac0915afda0c99ab0282e8ada8962b11131936",
+    "updates": [
+      {
+        "source": {
+          "kind": "output",
+          "index": 0
+        },
+        "frame": "none",
+        "bytes": 97,
+        "payload_hash": "0a60720e13a068244a2bf22cf7a0a8953e53f5da319048da8cb33285f8318bb3"
+      },
+      {
+        "source": {
+          "kind": "output-data",
+          "index": 0
+        },
+        "frame": "u32-le",
+        "bytes": 7,
+        "payload_hash": "03e7ca7bd04c56df90c1085d64e087cac0d0540cb065350df9de7a3f88f3a950"
+      },
+      {
+        "source": {
+          "kind": "lock-args",
+          "index": 0,
+          "offset": 0,
+          "length": 28
+        },
+        "frame": "none",
+        "bytes": 28,
+        "payload_hash": "2406daafdb23ee4b5238a4473c12d8194d536d068b32898c21e735c551ed3f77"
+      },
+      {
+        "source": {
+          "kind": "witness-range",
+          "range": {
+            "slot": 0,
+            "offset": 17,
+            "length": 8
+          }
+        },
+        "frame": "none",
+        "bytes": 8,
+        "payload_hash": "75cc08f2f557eb0c391efacd6424be2733c995c9d636c26eb0a2c6e209e77a38"
+      }
+    ]
+  }
+]

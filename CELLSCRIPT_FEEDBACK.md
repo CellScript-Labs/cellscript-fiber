@@ -101,3 +101,17 @@ transactions against compiled-source and independent admission. Earlier
 driver assumptions must follow the measured entry and receipt pin.
 The new replay checks both complete proof and effect digests and
 preserves the native and external witness boundaries.
+
+## P2 · Wallet coverage for funding and revocation
+
+At compiler `758b09883`, generate a builder for either Lock. The
+external review profiles cannot remove CellDeps and recompute the
+RawTransaction header or stream an output with Lock args and a raw
+version. An application must assemble these messages separately.
+
+At `3ad953ee9`, run the [wallet checks](research/wallet-coverage/).
+The ordered fields API matches 28 reference requests in each mode.
+Two signed node runs include four dependency reorder dry runs and
+four revocations. Keep independent coverage descriptors even when
+wallets sign equal digests. The application must still check actual
+dependency, verifier and signer identities before submission.
