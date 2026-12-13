@@ -1,5 +1,14 @@
 # CellScript feedback · Fiber Scripts
 
+## Measured · One commitment Lock selects two signing operations
+
+At 4a38eb910 the [execution review](research/execution-review/) binds the
+message expected by the wallet to the actual entry and return addresses.
+Settlement uses raw site 1. Revocation uses packed site 0 in the same
+program. Malformed headers reach neither site. Both local chains agree
+with both generated SDKs on the five translated spends. The experiment
+requires a trusted, complete VM trace and repeated checks with real seals.
+
 ## Conditional signing paths · High · Measured
 
 At 4b653752c, replay [executed operations](research/executed-operations/).

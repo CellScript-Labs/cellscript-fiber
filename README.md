@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+[Checked funding, settlement and revocation](research/execution-review/) · Both SDKs match three admitted call locations before and after signing.
+
 [Channel signer preflight](research/signer-preflight/) · Compare the Lock-selected digest before and after signing on two fresh chains.
 
 **[Signed native Lock revalidation](research/current/)** · 19/19 upstream tests and 52/52 paired exits on the mapped Locks. Signed controls check failure order and external authorization on both implementations.

@@ -1,0 +1,59 @@
+--- a/node/Cargo.toml
++++ b/node/Cargo.toml
+@@ -11,5 +11,5 @@
+ [dependencies]
+ anyhow = "1"
+-cellscript-tools = { path = "../.deps/cellscript/crates/cellscript-tools" }
++cellscript-tools = { path = "../sdktools/crates/cellscript-tools" }
+ ckb-jsonrpc-types = "=1.1.1"
+ ckb-types = "=1.1.1"
+@@ -20,4 +20,5 @@
+
+ [dev-dependencies]
++cellscript-artifact-checker = { path = "../sdktools/crates/cellscript-artifact-checker" }
+ ckb-testtool = "=1.1.1"
+ ckb-system-scripts = "=0.5.4"
+--- a/node/Cargo.lock
++++ b/node/Cargo.lock
+@@ -299,4 +299,5 @@
+ version = "0.33.0-alpha.2"
+ dependencies = [
++ "base64 0.22.1",
+  "blake2b_simd",
+  "clap",
+@@ -1073,4 +1074,5 @@
+ dependencies = [
+  "anyhow",
++ "cellscript-artifact-checker",
+  "cellscript-tools",
+  "ckb-jsonrpc-types",
+--- a/node/src/receipts/preflight.rs
++++ b/node/src/receipts/preflight.rs
+@@ -4,4 +4,6 @@
+ use crate::{cost_trace, observe};
+ use ckb_testtool::ckb_script::ScriptGroupType;
++#[path = "checked.rs"]
++mod checked;
+
+ fn root() -> &'static Path {
+@@ -22,7 +24,7 @@
+     let calls = map["mapped"].as_array().context("map")?;
+     let files = load_files(root())?;
+-    let inspect = |tx: &Value| -> Result<_> {
++    let inspect = |tx: &Value, malformed: bool| -> Result<_> {
+         observe::begin(calls);
+-        let trace = cost_trace::measure(ctx, &packed_tx(tx)?.into_view(), &lock, ScriptGroupType::Lock, CEILING);
++        let trace = checked::measure(ctx, &packed_tx(tx)?, name, sealed, expected, &files, malformed)?;
+         let events = observe::finish();
+         ensure!(
+@@ -41,8 +43,8 @@
+     };
+     if !sealed {
+-        let (negative, none) = inspect(&flip(tx, 4)?)?;
++        let (negative, none) = inspect(&flip(tx, 4)?, true)?;
+         ensure!(none.is_empty() && negative.exit_code == Some(5) && negative.vms.len() == 1);
+     }
+-    let (trace, events) = inspect(tx)?;
++    let (trace, events) = inspect(tx, false)?;
+     ensure!(trace.vms.len() == 2 && sha256_hex(&files[0]) == format!("0x{}", trace.vms[1].program_sha256));
+     let exit = trace.exit_code.context("exit")?;

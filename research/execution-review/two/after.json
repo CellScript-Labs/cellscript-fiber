@@ -1,0 +1,87 @@
+[
+  {
+    "cycles": 1389542,
+    "exit": 0,
+    "hash": {
+      "digest": "0xd066dc993f8c43e6ac4ee76e2ab6c7e6d04a0c886813c68142e6501df7a95794",
+      "index": 0,
+      "kind": "raw-without-cell-deps",
+      "pc": 68828,
+      "return": 66980
+    },
+    "lock": "0x20a10acc5b29ef5d0588f368ce495864889ff88716845c5e35343bd29f8f6b5b",
+    "packed": "0x18a9725fee88b565b91a3aede57a1a5e4eb2a9422cbb4ec6f917f986372f4188",
+    "step": "funded",
+    "transaction": "0xefaf03616d26a2faee8dcc50af9f31df585d5884e6650f1428d156e445e7c53e"
+  },
+  {
+    "cycles": 1394692,
+    "exit": 0,
+    "hash": {
+      "digest": "0x70d7de5b571fedcc03456d28cfec392ae9294cbeaa1ecfa8f6146dab2735aa9d",
+      "index": 0,
+      "kind": "raw-without-cell-deps",
+      "pc": 68828,
+      "return": 66980
+    },
+    "lock": "0x20a10acc5b29ef5d0588f368ce495864889ff88716845c5e35343bd29f8f6b5b",
+    "packed": "0xf6e7448082afb6250f83d7049b2d0b734694e9b211972978ecaa014576c6445f",
+    "step": "second",
+    "transaction": "0xf27f082cda0d9670f9830bdde871fe704ae7b58992b96ab390baca1dfd233961"
+  },
+  {
+    "cycles": 1459747,
+    "exit": 0,
+    "hash": {
+      "digest": "0x9a2013dc55785398cd423e3c524694bbc109ef9bca9ddfd5cb2ef23fab668fa2",
+      "index": 1,
+      "kind": "raw-without-cell-deps",
+      "pc": 83648,
+      "return": 79696
+    },
+    "lock": "0x71f2e38fe27c497c31fb8819a01759142ccde7254647abd970378b10009bb4b0",
+    "packed": "0x82c0e26d8f0373d37e7219b4f4c4cb8a09bee6eccdc5707692ec116009bf5c33",
+    "step": "partial",
+    "transaction": "0xc505d78bf511f4b0676339fd09adb245ed4985d65332b89ce7e1d19996f2e7c7"
+  },
+  {
+    "cycles": 1450923,
+    "exit": 0,
+    "hash": {
+      "digest": "0x711d03a37898d82075f914eac20e13286b2d34df904e176547efa37c09dbee9a",
+      "index": 1,
+      "kind": "raw-without-cell-deps",
+      "pc": 83648,
+      "return": 79696
+    },
+    "lock": "0x69cb15ebf97aa2aab6dfaa4701de03f139b483d83f3173dca7cabefa9020ef7b",
+    "packed": "0x0dd0906f6bc47a575aa9966c83bda59088cb1f224dd0b05d4265e5f702380b5c",
+    "step": "close",
+    "transaction": "0x7f73c3bdf0568a16e0c42d49e7e9e3902634e0ca4959b997aca22bafc2a9e9ec"
+  },
+  {
+    "cycles": 1440322,
+    "exit": 0,
+    "hash": {
+      "digest": "0xea035cd0777a9a0a5ca7e9ec1294f8cb9489797778b509777ece742e9becc011",
+      "index": 0,
+      "kind": "packed",
+      "lengths": [
+        97,
+        11
+      ],
+      "offsets": [
+        182,
+        287
+      ],
+      "pc": 80904,
+      "prefix": "0x",
+      "return": 68800,
+      "suffix": "0x7425b3fbaa060ae92ac0b5f92464bdad9fa5655b0000000100e803a0000000000000002b"
+    },
+    "lock": "0x71f2e38fe27c497c31fb8819a01759142ccde7254647abd970378b10009bb4b0",
+    "packed": "0x54755230442e282d07a2c0f106543a5548775df815b62e8f0f011dbf17c4fdc8",
+    "step": "revoked",
+    "transaction": "0x668a6b5359cdf274859c2c6d3ce940f1f3a24f0e00eda50e162eab672dee554d"
+  }
+]
