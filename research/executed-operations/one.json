@@ -1,0 +1,380 @@
+[
+  {
+    "calls": [
+      {
+        "digest": "0x86eebd7634a7e409b5eb38079c0ffd603bd567d6bf1427c04ce193d4da6eed36",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68828,
+        "return": 66980
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1245834,
+    "cycles": 1400297,
+    "exit": 0,
+    "instructions": 17563,
+    "label": "funded",
+    "lock": "0x13f789ec551c401e5fceb623f2d7cb174d8ff84872fae93bb8b171ba566759b6",
+    "packed": "0x6e9f0e7f3a95038c2b39095611a87130413b0cd64b2a567652eb9f8c24ed87c7",
+    "parent_instruction_cycles": 39352,
+    "parent_stack_bytes": 3904,
+    "parent_sync_cycles": 127,
+    "program": "bf672c77153e6029a32c66f504a64349053be101755a60baa8dd4666f48f9d2d",
+    "scheduler_and_loading": 114984,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 2,
+      "2081": 10
+    },
+    "transaction": "0x5871d75e2dd374cbbc1af0373765a740dbd09d95fdc5d6349e3b76da907e4670"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0x99d02aafe028ba070d01ed4ec869f204bc49f89573501e3d1e763701cebec76e",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68828,
+        "return": 66980
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1222336,
+    "cycles": 1376799,
+    "exit": 0,
+    "instructions": 17563,
+    "label": "second",
+    "lock": "0x13f789ec551c401e5fceb623f2d7cb174d8ff84872fae93bb8b171ba566759b6",
+    "packed": "0x73d8e7db35078041c389a4e6e86d53aee440b241d3661ba71b9bd8d33242f985",
+    "parent_instruction_cycles": 39352,
+    "parent_stack_bytes": 3904,
+    "parent_sync_cycles": 127,
+    "program": "bf672c77153e6029a32c66f504a64349053be101755a60baa8dd4666f48f9d2d",
+    "scheduler_and_loading": 114984,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 2,
+      "2081": 10
+    },
+    "transaction": "0x34127bc7f2bc75442ec280592dafbd0d6d34bbbc9ed0a5a5e4276f1b979f3546"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0x86eebd7634a7e409b5eb38079c0ffd603bd567d6bf1427c04ce193d4da6eed36",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68828,
+        "return": 66980
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1245834,
+    "cycles": 1399006,
+    "exit": 0,
+    "instructions": 17130,
+    "label": "reordered",
+    "lock": "0x13f789ec551c401e5fceb623f2d7cb174d8ff84872fae93bb8b171ba566759b6",
+    "packed": "0x89c809fde98895d09e2c7626ffaa4e8d9fdcb870d101b95b7f8fdfe6cf595822",
+    "parent_instruction_cycles": 38069,
+    "parent_stack_bytes": 3904,
+    "parent_sync_cycles": 119,
+    "program": "bf672c77153e6029a32c66f504a64349053be101755a60baa8dd4666f48f9d2d",
+    "scheduler_and_loading": 114984,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 2,
+      "2081": 9
+    },
+    "transaction": "0x2003cceaaa17c17efa9b9b11b5d8b20d231f9f950762610b9e10f320ae394007"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xedc9f8db2169e39cb3419da56278023dd95370eefb95c6823a55b74869a47c12",
+        "index": 1,
+        "kind": "raw-without-cell-deps",
+        "pc": 83648,
+        "return": 79696
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1236076,
+    "cycles": 1483901,
+    "exit": 0,
+    "instructions": 39166,
+    "label": "partial",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0xb897b12b9cddf79ad80f284f72f640557a1a9dd51d82eba063ba33883bbb0454",
+    "parent_instruction_cycles": 96144,
+    "parent_stack_bytes": 11408,
+    "parent_sync_cycles": 101977,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 49704,
+    "syscalls": {
+      "2051": 4,
+      "2074": 7,
+      "2081": 33,
+      "2083": 2,
+      "2601": 1,
+      "2602": 1,
+      "93": 1
+    },
+    "transaction": "0x6ba7d88f3a40fe23df54c0edd4dd9ad00049717a3c881f0721c93f8be815b9c1"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xc64975d5fcdf3b711011e4ab3a09386254525a734594bfbc187a7cb9af5e0430",
+        "index": 1,
+        "kind": "raw-without-cell-deps",
+        "pc": 83648,
+        "return": 79696
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1215025,
+    "cycles": 1419134,
+    "exit": 0,
+    "instructions": 21608,
+    "label": "close",
+    "lock": "0xd314766515907d6cf5621fc6052320b62eda6a4aef02c716651a51dc7df45ba7",
+    "packed": "0x45cf0c2a4cb0be446b29b4e83c306d4eb923ccf07c2d0b3a3a5fabb644644904",
+    "parent_instruction_cycles": 52644,
+    "parent_stack_bytes": 6976,
+    "parent_sync_cycles": 101761,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 49704,
+    "syscalls": {
+      "2051": 3,
+      "2074": 4,
+      "2081": 18,
+      "2083": 1,
+      "2601": 1,
+      "2602": 1,
+      "93": 1
+    },
+    "transaction": "0xb4001c462beb494efbddf1255e488eaab1214f67b956432c987788c11f16366b"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xe71c11012b3f7a5f9e9bb077e6b87ff66bd92603c1389fbc3a4e369a30424702",
+        "index": 0,
+        "kind": "packed",
+        "lengths": [
+          97,
+          11
+        ],
+        "offsets": [
+          182,
+          287
+        ],
+        "pc": 80904,
+        "prefix": "0x",
+        "return": 68800,
+        "suffix": "0x581222f59ba3f1177b02e54b5fc102bb2a1dc80d0000000100e803a0000000000000002b"
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1244644,
+    "cycles": 1450666,
+    "exit": 0,
+    "instructions": 21320,
+    "label": "revoked",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0x025913622934c1a2cfdde9e1fd52308bbbb080f0f47a3ac4dd8fe220a7e6e598",
+    "parent_instruction_cycles": 54578,
+    "parent_stack_bytes": 14624,
+    "parent_sync_cycles": 101724,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 49720,
+    "syscalls": {
+      "2051": 10,
+      "2074": 3,
+      "2081": 15,
+      "2601": 1,
+      "2602": 1,
+      "93": 1
+    },
+    "transaction": "0x5a73754383c7daa89a884f7ea9ca27e0f1d78ef4a1b693a0ae0694b2688ce9fa"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 6663,
+    "exit": 5,
+    "instructions": 342,
+    "label": "funding header",
+    "lock": "0x13f789ec551c401e5fceb623f2d7cb174d8ff84872fae93bb8b171ba566759b6",
+    "packed": "0x17b3d684e850041ad9bf850cf9710f75b9fb80efa5c90633b2abf59e167c07f9",
+    "parent_instruction_cycles": 3115,
+    "parent_stack_bytes": 3376,
+    "parent_sync_cycles": 30,
+    "program": "bf672c77153e6029a32c66f504a64349053be101755a60baa8dd4666f48f9d2d",
+    "scheduler_and_loading": 3518,
+    "syscalls": {
+      "2074": 2,
+      "2081": 2,
+      "93": 1
+    },
+    "transaction": "0x5871d75e2dd374cbbc1af0373765a740dbd09d95fdc5d6349e3b76da907e4670"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0x86eebd7634a7e409b5eb38079c0ffd603bd567d6bf1427c04ce193d4da6eed36",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68828,
+        "return": 66980
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1249211,
+    "cycles": 1403674,
+    "exit": 110,
+    "instructions": 17563,
+    "label": "funding signature",
+    "lock": "0x13f789ec551c401e5fceb623f2d7cb174d8ff84872fae93bb8b171ba566759b6",
+    "packed": "0xf4ccdae3976d56071a50efecb98e01ff9398bbdbb1a3fcad7ae929a3dc07b457",
+    "parent_instruction_cycles": 39352,
+    "parent_stack_bytes": 3904,
+    "parent_sync_cycles": 127,
+    "program": "bf672c77153e6029a32c66f504a64349053be101755a60baa8dd4666f48f9d2d",
+    "scheduler_and_loading": 114984,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 2,
+      "2081": 10
+    },
+    "transaction": "0x5871d75e2dd374cbbc1af0373765a740dbd09d95fdc5d6349e3b76da907e4670"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 35778,
+    "exit": 5,
+    "instructions": 6017,
+    "label": "zero relative delay",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0x3d5d930208c2126f6fc6a69425ffa57c5c8bad3135dd5297e90f2d6574e00c2d",
+    "parent_instruction_cycles": 22376,
+    "parent_stack_bytes": 5120,
+    "parent_sync_cycles": 148,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 13254,
+    "syscalls": {
+      "2074": 4,
+      "2081": 17,
+      "2083": 2,
+      "93": 1
+    },
+    "transaction": "0x21f33261b0cb97883dcbe921059537ab0d42326f73394c65c5a10106a41c99a9"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 22751,
+    "exit": 5,
+    "instructions": 3034,
+    "label": "settlement hash",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0xea5e7c8165ce8c87d6c751ef671613f3a29e921aa226ac992590fb7f2d248cf8",
+    "parent_instruction_cycles": 9429,
+    "parent_stack_bytes": 5104,
+    "parent_sync_cycles": 68,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 13254,
+    "syscalls": {
+      "2074": 4,
+      "2081": 5,
+      "93": 1
+    },
+    "transaction": "0x6ba7d88f3a40fe23df54c0edd4dd9ad00049717a3c881f0721c93f8be815b9c1"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 69670,
+    "exit": 5,
+    "instructions": 21141,
+    "label": "stale successor",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0xb7c6807d5416b09eb6fc14abd54eae8604417d57098f1eb07e9d17b172e2ee85",
+    "parent_instruction_cycles": 56164,
+    "parent_stack_bytes": 11408,
+    "parent_sync_cycles": 252,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 13254,
+    "syscalls": {
+      "2074": 7,
+      "2081": 21,
+      "2083": 2,
+      "93": 1
+    },
+    "transaction": "0x118bc3c39ea9cee0c32634597528ce7ad24ac37f91de61fd3707193520fb3ef6"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 73878,
+    "exit": 5,
+    "instructions": 22493,
+    "label": "short successor",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0x6302e098035d97fd6ae3060cdaf876630dbd38a0b7f0f20619ecf8f530ab8f3e",
+    "parent_instruction_cycles": 60370,
+    "parent_stack_bytes": 11408,
+    "parent_sync_cycles": 254,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 13254,
+    "syscalls": {
+      "2074": 7,
+      "2081": 24,
+      "2083": 2,
+      "93": 1
+    },
+    "transaction": "0x8262969b7e47f39bb8bf309fe16700b514a4a2d982b44566e548604d3fcfef43"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 17970,
+    "exit": 5,
+    "instructions": 644,
+    "label": "final header",
+    "lock": "0xd314766515907d6cf5621fc6052320b62eda6a4aef02c716651a51dc7df45ba7",
+    "packed": "0xeaeb07feca5c5a40abe6be388f08a082bb44d7794c2830d9cdd6a3bda716b190",
+    "parent_instruction_cycles": 4673,
+    "parent_stack_bytes": 4672,
+    "parent_sync_cycles": 43,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 13254,
+    "syscalls": {
+      "2074": 2,
+      "2081": 4,
+      "93": 1
+    },
+    "transaction": "0xb4001c462beb494efbddf1255e488eaab1214f67b956432c987788c11f16366b"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 21445,
+    "exit": 5,
+    "instructions": 1826,
+    "label": "older version",
+    "lock": "0x406235559e434f400f09d9f1a995a3d626d0c49e782e47fed75063cbedc855f2",
+    "packed": "0x9add42af301696367a1dc2cdb19f3e82b11625651689579d05e24f4b530e01d3",
+    "parent_instruction_cycles": 8149,
+    "parent_stack_bytes": 7840,
+    "parent_sync_cycles": 42,
+    "program": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "scheduler_and_loading": 13254,
+    "syscalls": {
+      "2074": 3,
+      "2081": 5,
+      "93": 1
+    },
+    "transaction": "0x5a73754383c7daa89a884f7ea9ca27e0f1d78ef4a1b693a0ae0694b2688ce9fa"
+  }
+]

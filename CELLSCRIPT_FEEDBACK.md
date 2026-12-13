@@ -1,5 +1,16 @@
 # CellScript feedback · Fiber Scripts
 
+## Conditional signing paths · High · Measured
+
+At 4b653752c, replay [executed operations](research/executed-operations/).
+The commitment Lock has two signing sites. Using index zero for every
+request would select revocation for both settlements. The application
+chooses the transition before signing. All twelve signed candidates match
+the parent VM call and output, including two dry runs. Fourteen controls
+fail before hashing. Two compute the expected digest and fail externally.
+Wallet automation still needs an authenticated branch selection rule for
+unseen inputs. Keep the explicit choice until such a rule is checked.
+
 ## Authoring v16 · Migration evidence
 
 All 5 selected entries retained their ELF and EffectFacts digests. Rebuild the package interface, typed evidence and scheduling sidecars together. See the [pinned comparison and reproduction](research/authoring-v16/README.md). The scheduler now requires instance binding. Preserve the historical compiler pin when replaying earlier evidence.
