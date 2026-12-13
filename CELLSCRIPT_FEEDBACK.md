@@ -132,3 +132,15 @@ and rejects wrong-kind calls. Twenty projections and four revocations
 match on the two chains. The application still authenticates the
 transition, excluded dependencies and dynamic operands. The ledger
 keeps original and translated code identities separate.
+
+## Direct Lock materialization and signing evidence
+
+**High, checked at [4b653752c](research/lock-bindings/compiler.rev).**
+The prior builder lookup skipped direct Lock entries. A wallet could
+compare a site from metadata but lacked its binding to the materialized
+Lock group. Run [the operation replay](research/lock-bindings/) to
+reproduce twelve signed rows in both assurance modes. The new adapter
+checks the selected site against the authenticated manifest and the
+actual resolved input. Revocation requires byte equality across different
+read boundaries. Recompute the binding for each admitted bundle. A
+typed operation must retain its declared serialization order.

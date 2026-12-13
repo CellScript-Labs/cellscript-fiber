@@ -1,0 +1,17 @@
+--- a/research/mixed-bundle/src/main.rs
++++ b/research/mixed-bundle/src/main.rs
+@@ -53,0 +54 @@
++mod binding;
+@@ -252,0 +254 @@
++    let bindings = binding::check(work, stage, &parent_tx, index, &a, [("developer", &da, &developer.bundle_hash), ("architect", &db, &architect.bundle_hash)]);
+@@ -258 +260 @@
+-    json!({"step":stage,"transaction":id,"bytes":original.as_slice().len(),"sha256":hex::encode(Sha256::digest(original.as_slice())),
++    json!({"bindings":bindings,"step":stage,"transaction":id,"bytes":original.as_slice().len(),"sha256":hex::encode(Sha256::digest(original.as_slice())),
+--- a/research/mixed-bundle/Cargo.toml
++++ b/research/mixed-bundle/Cargo.toml
+@@ -14,0 +15 @@
++cellscript-artifact-checker = { path = "../../target/mixed-deps/cellscript/crates/cellscript-artifact-checker" }
+--- a/research/mixed-bundle/Cargo.lock
++++ b/research/mixed-bundle/Cargo.lock
+@@ -841,0 +842 @@
++ "cellscript-artifact-checker",
