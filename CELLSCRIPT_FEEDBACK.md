@@ -83,3 +83,9 @@ An invalid funding prefix returned 5 instead of 7. A stale commitment returned 5
 ## Helper scratch and per-case verifier cost · Medium · Measured, open
 
 Run the [frame comparison](research/function-frames/) with compiler commits `62a06efd5` and `7d1388acf`. The target is smaller frames with unchanged authorization and no systematic execution penalty. Both parent ELFs shrink by 72 bytes. Peak Lock stack falls by 1,168 and 2,208 bytes. All 52 exits stay fixed. Group cycles rise on seven transactions. In KeepMiddle, 53,416 of the 53,440 additional cycles occur inside two invocations of the unchanged verifier. Six cases also show small positive deltas in the parent trace. Track instruction, synchronous syscall and remaining cycles separately across actual signing inputs. Preserve these increases in future cost reviews and retain per-generation measurements for external calls.
+
+## Mapped Lock revalidation · Medium remaining cost · b52e7e278
+
+Run [the current study](research/current/) with the unchanged upstream tests and signed controls. All 26 historical numeric mismatches are resolved in this corpus. The two signed multi-failure cases return 6 and 19 before launching the external verifier. A wrong participant alone and a damaged revocation seal each reach the child and return 23. Preserve these priorities in future optimizations. The original funding EXEC still delegates its exit to the verifier.
+
+Against the same compiler's boolean control, mapped funding adds 16 ELF bytes and 144 parent cycles across 12 cases. Commitment adds 72 bytes and 8,260 parent cycles across 40. Neither peak parent stack changes. Keep the per-generation comparison when reducing guard and mapping costs. Child work changes with the signing digest. General multi-verifier policies and transport-fault coverage remain separate acceptance work.

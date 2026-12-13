@@ -1,0 +1,82 @@
+--- a/node/Cargo.toml
++++ b/node/Cargo.toml
+@@ -23,0 +24,4 @@
++serde = { version = "1", features = ["derive"] }
++sha2 = "0.10"
++hex = "0.4"
++ckb-vm = "=0.24.14"
+--- a/node/Cargo.lock
++++ b/node/Cargo.lock
+@@ -300,0 +301 @@
++ "base64 0.22.1",
+@@ -1079,0 +1081 @@
++ "ckb-vm",
+@@ -1080,0 +1083 @@
++ "hex",
+@@ -1082,0 +1086 @@
++ "serde",
+@@ -1083,0 +1088 @@
++ "sha2",
+--- a/node/src/main.rs
++++ b/node/src/main.rs
+@@ -9,0 +10,7 @@
++#[cfg(test)]
++#[allow(dead_code)]
++#[path = "../../.deps/cellscript/tests/support/cost_measurement.rs"]
++mod cost_measurement;
++#[cfg(test)]
++#[path = "../../.deps/cellscript/tests/support/cost_trace.rs"]
++mod cost_trace;
+--- a/node/src/lifecycle.rs
++++ b/node/src/lifecycle.rs
+@@ -111 +111 @@
+-    wrong["outputs"][0]["lock"] = channel;
++    wrong["outputs"][0]["lock"] = channel.clone();
+@@ -117,0 +118,10 @@
++    let mut other = split.clone();
++    settle(&mut other, &keys[1], &initial, 255)?;
++    reject("other participant signs local share", other.clone(), commitment, 23)?;
++    other["inputs"][0]["since"] = json!("0x0");
++    settle(&mut other, &keys[1], &initial, 255)?;
++    reject("zero delay before signer", other, commitment, 6)?;
++    let mut multiple = split.clone();
++    multiple["outputs"][0] = output(REMOTE - 1, &channel);
++    settle(&mut multiple, &keys[1], &initial, 255)?;
++    reject("stale lock before capacity and signer", multiple, commitment, 19)?;
+@@ -139,0 +150 @@
++    reject("invalid revocation seal", flip(&revoke, 80)?, commitment, 23)?;
+--- a/node/src/receipts.rs
++++ b/node/src/receipts.rs
+@@ -171,0 +172,3 @@
++        ("other participant signs local share", "partial", 23),
++        ("zero delay before signer", "partial", 6),
++        ("stale lock before capacity and signer", "partial", 19),
+@@ -173,0 +177 @@
++        ("invalid revocation seal", "revoked", 23),
+@@ -192,2 +196,6 @@
+-            6 => reference = flip(&reference, 12)?,
+-            7 => reference = flip_version(&reference)?,
++            6 => {}
++            7 => reference["inputs"][0]["since"] = json!("0x0"),
++            8 => reference["outputs"][0] = output(REMOTE - 1, &initial),
++            9 => reference = flip(&reference, 12)?,
++            10 => reference = flip_version(&reference)?,
++            11 => reference = flip(&reference, 80)?,
+@@ -196,2 +204,2 @@
+-        if matches!(i, 2 | 4 | 5) {
+-            check_settlement(tx, &first, 255, keys[0])?;
++        if matches!(i, 2 | 4..=8) {
++            check_settlement(tx, &first, 255, keys[usize::from(i >= 6)])?;
+@@ -211 +219 @@
+-fn replay(mut saved: Value) -> Result<()> {
++fn verified_context(mut saved: Value) -> Result<Vm> {
+@@ -247 +255,5 @@
+-    Ok(())
++    Ok(ctx)
++}
++
++fn replay(saved: Value) -> Result<()> {
++    verified_context(saved).map(drop)
+@@ -275,0 +288,2 @@
++
++mod trace;

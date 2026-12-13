@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+**[Signed native Lock revalidation](research/current/)** · 19/19 upstream tests and 52/52 paired exits on the mapped Locks. Signed controls check failure order and external authorization on both implementations.
+
 [Native reimplementation and interoperability](docs/NATIVE.md) · New deployments prioritize equivalent authority, business outcomes and asset flows. Existing clients and Cells retain their protocol-specific requirements.
 
 **[Existing channel witnesses and external verification](research/mixed-bundle/)** · The two ProtocolBundle modes reproduce five signed spends and one valid dependency reorder. The original `ckb-auth` verifies the signatures. The [mapped Lock study](research/failure-abi/) passes 19/19 upstream tests on its separate development pin.

@@ -1,0 +1,1233 @@
+{
+  "cellscript": [
+    {
+      "exit": 0,
+      "group_cycles": 1377773,
+      "label": "funded",
+      "scheduler_and_loading_cycles": 115012,
+      "tx_hash": "0xf178dbc7aa846020e95218bf6d49b93beb1d08c8d835885b8cf4287420ee2b9c",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 40855,
+          "sha256": "d7bf2bed377534b796ecb168a0be3e9381c0439baca46bafff043da7c837aff0",
+          "stack_bytes": 3904,
+          "synchronous_syscall_cycles": 127,
+          "syscalls": {
+            "2043": 1,
+            "2051": 3,
+            "2074": 2,
+            "2081": 10
+          },
+          "touched_bytes": 24576,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1221779,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x694880c6625f677b3bc0444dc2f52cdc1a181ac678610fe315729b222fd6f5af"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1418368,
+      "label": "second",
+      "scheduler_and_loading_cycles": 115012,
+      "tx_hash": "0x1014a97f1a0bf7cb28a25e94ada42d5bbae536996a84d1121fa885945f59758a",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 40864,
+          "sha256": "d7bf2bed377534b796ecb168a0be3e9381c0439baca46bafff043da7c837aff0",
+          "stack_bytes": 3904,
+          "synchronous_syscall_cycles": 127,
+          "syscalls": {
+            "2043": 1,
+            "2051": 3,
+            "2074": 2,
+            "2081": 10
+          },
+          "touched_bytes": 24576,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1262365,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x2e80bd1b2b61e860a66af7c52251bf9e4b7dd7b26d3dc53ed40314023765247e"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1376482,
+      "label": "reordered",
+      "scheduler_and_loading_cycles": 115012,
+      "tx_hash": "0x7aa4e8260d77b4befee73f89599c5b87eb045e7b1f496432181c80bf90a01138",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 39572,
+          "sha256": "d7bf2bed377534b796ecb168a0be3e9381c0439baca46bafff043da7c837aff0",
+          "stack_bytes": 3904,
+          "synchronous_syscall_cycles": 119,
+          "syscalls": {
+            "2043": 1,
+            "2051": 3,
+            "2074": 2,
+            "2081": 9
+          },
+          "touched_bytes": 24576,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1221779,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x694880c6625f677b3bc0444dc2f52cdc1a181ac678610fe315729b222fd6f5af"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1509544,
+      "label": "partial",
+      "scheduler_and_loading_cycles": 49822,
+      "tx_hash": "0xf5c3942eeb3ad8c5ab91812200ea311dc89af3be51244a041159d8f0f4c642c2",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 98436,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 11408,
+          "synchronous_syscall_cycles": 101977,
+          "syscalls": {
+            "2051": 4,
+            "2074": 7,
+            "2081": 33,
+            "2083": 2,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 73728,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1259309,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x455b642ce9eefceb66b6ceb92d63c40cc639e2db93657a48fac91f0a3eebe775"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1444555,
+      "label": "close",
+      "scheduler_and_loading_cycles": 49822,
+      "tx_hash": "0xaef95db697c893aa4bf74802ef0bea9f246e83adb9e0bec165e0d4d55724ab42",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 53951,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 6976,
+          "synchronous_syscall_cycles": 101761,
+          "syscalls": {
+            "2051": 3,
+            "2074": 4,
+            "2081": 18,
+            "2083": 1,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 69632,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1239021,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x55302fdded26738c9a7ac67c80c255b7b81e121f5af1746d91236bd5c754966d"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1454609,
+      "label": "revoked",
+      "scheduler_and_loading_cycles": 49838,
+      "tx_hash": "0x38f4e9e828cf9feca9b4ec204bf6fcebc4e5eae2fc03c32e5c68e89679c158b1",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 56530,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 14624,
+          "synchronous_syscall_cycles": 101724,
+          "syscalls": {
+            "2051": 10,
+            "2074": 3,
+            "2081": 15,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 77824,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1246517,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xc35b7d31fd6a05e650c7ce5478ff2e6cbebd146c182f0e0379665cf86ba41309"
+    },
+    {
+      "exit": 7,
+      "group_cycles": 6673,
+      "label": "funding header",
+      "scheduler_and_loading_cycles": 3546,
+      "tx_hash": "0xf178dbc7aa846020e95218bf6d49b93beb1d08c8d835885b8cf4287420ee2b9c",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 3097,
+          "sha256": "d7bf2bed377534b796ecb168a0be3e9381c0439baca46bafff043da7c837aff0",
+          "stack_bytes": 3376,
+          "synchronous_syscall_cycles": 30,
+          "syscalls": {
+            "2074": 2,
+            "2081": 2,
+            "93": 1
+          },
+          "touched_bytes": 24576,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x8508a797a370654ad533e4da7fc7b1067de3139d7104f27653a8193bd5326b5c"
+    },
+    {
+      "exit": 110,
+      "group_cycles": 1396639,
+      "label": "funding signature",
+      "scheduler_and_loading_cycles": 115012,
+      "tx_hash": "0xf178dbc7aa846020e95218bf6d49b93beb1d08c8d835885b8cf4287420ee2b9c",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 40855,
+          "sha256": "d7bf2bed377534b796ecb168a0be3e9381c0439baca46bafff043da7c837aff0",
+          "stack_bytes": 3904,
+          "synchronous_syscall_cycles": 127,
+          "syscalls": {
+            "2043": 1,
+            "2051": 3,
+            "2074": 2,
+            "2081": 10
+          },
+          "touched_bytes": 24576,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1240614,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 31,
+          "syscalls": {
+            "2177": 3,
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x5ed7d26f54920ae9eda885b920b9c7213157bb2d95c0286d53574ad687ce1468"
+    },
+    {
+      "exit": 6,
+      "group_cycles": 35957,
+      "label": "zero relative delay",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0x8a1fde61c4d29be534d5a856acfb3e554cbd2fe42bbad9e6b8e05277fff4d5dd",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 22437,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 5120,
+          "synchronous_syscall_cycles": 148,
+          "syscalls": {
+            "2074": 4,
+            "2081": 17,
+            "2083": 2,
+            "93": 1
+          },
+          "touched_bytes": 69632,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x3e42f6cc3aec10e767c21bef9b4cd35478035c2d989214d83e38959741f75e6b"
+    },
+    {
+      "exit": 15,
+      "group_cycles": 22861,
+      "label": "settlement hash",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0xf5c3942eeb3ad8c5ab91812200ea311dc89af3be51244a041159d8f0f4c642c2",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 9421,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 5104,
+          "synchronous_syscall_cycles": 68,
+          "syscalls": {
+            "2074": 4,
+            "2081": 5,
+            "93": 1
+          },
+          "touched_bytes": 69632,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xa74e7faf35a8ee5e74ede2ed255d511376ede1374b940c77acdc384d66b01d7e"
+    },
+    {
+      "exit": 19,
+      "group_cycles": 70745,
+      "label": "stale successor",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0x938a391065255ca9b38251010f90f39ba87f982d2464405858bf54b50155be5a",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 57121,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 11408,
+          "synchronous_syscall_cycles": 252,
+          "syscalls": {
+            "2074": 7,
+            "2081": 21,
+            "2083": 2,
+            "93": 1
+          },
+          "touched_bytes": 73728,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x7b466ba8ee60a6b2682536dd57a1a13885541674d59d230d727ead3e08538c68"
+    },
+    {
+      "exit": 18,
+      "group_cycles": 75019,
+      "label": "short successor",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0x3a0adbe39a11a1662f0d3a9e1bd85d2f84f92a28e27b2827a79e06ce74440753",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 61393,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 11408,
+          "synchronous_syscall_cycles": 254,
+          "syscalls": {
+            "2074": 7,
+            "2081": 24,
+            "2083": 2,
+            "93": 1
+          },
+          "touched_bytes": 73728,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xde67ae401650ec58a80f0622a082d915768532a51411b80882d43f9fca0849cd"
+    },
+    {
+      "exit": 23,
+      "group_cycles": 1517222,
+      "label": "other participant signs local share",
+      "scheduler_and_loading_cycles": 49822,
+      "tx_hash": "0xf5c3942eeb3ad8c5ab91812200ea311dc89af3be51244a041159d8f0f4c642c2",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 98285,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 11408,
+          "synchronous_syscall_cycles": 101977,
+          "syscalls": {
+            "2051": 4,
+            "2074": 7,
+            "2081": 33,
+            "2083": 2,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 73728,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1267107,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "synchronous_syscall_cycles": 31,
+          "syscalls": {
+            "2177": 3,
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x881c2e1cf1215d43acd03364ad69d7f903ae1a25e893238e637e280546f31ea8"
+    },
+    {
+      "exit": 6,
+      "group_cycles": 35957,
+      "label": "zero delay before signer",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0x8a1fde61c4d29be534d5a856acfb3e554cbd2fe42bbad9e6b8e05277fff4d5dd",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 22437,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 5120,
+          "synchronous_syscall_cycles": 148,
+          "syscalls": {
+            "2074": 4,
+            "2081": 17,
+            "2083": 2,
+            "93": 1
+          },
+          "touched_bytes": 69632,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x2fc4256f8f62075325479622238296f13bfcc323ac6c7b5cb64a4c17cc04c3cb"
+    },
+    {
+      "exit": 19,
+      "group_cycles": 70745,
+      "label": "stale lock before capacity and signer",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0x386d16d529b80fc780f21ace5d295f32e2678f602bce0a97145aab2184c37f01",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 57121,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 11408,
+          "synchronous_syscall_cycles": 252,
+          "syscalls": {
+            "2074": 7,
+            "2081": 21,
+            "2083": 2,
+            "93": 1
+          },
+          "touched_bytes": 73728,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xed5379f72bf9a7b8007207b6cf810c938088fb0f8bbfa62c440193ee210b8242"
+    },
+    {
+      "exit": 14,
+      "group_cycles": 18071,
+      "label": "final header",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0xaef95db697c893aa4bf74802ef0bea9f246e83adb9e0bec165e0d4d55724ab42",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 4656,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 4672,
+          "synchronous_syscall_cycles": 43,
+          "syscalls": {
+            "2074": 2,
+            "2081": 4,
+            "93": 1
+          },
+          "touched_bytes": 69632,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x3edc2a2f4d169f9084433b83438c54d1caa29f458eb879c37f242ab6608e7957"
+    },
+    {
+      "exit": 17,
+      "group_cycles": 21552,
+      "label": "older version",
+      "scheduler_and_loading_cycles": 13372,
+      "tx_hash": "0x38f4e9e828cf9feca9b4ec204bf6fcebc4e5eae2fc03c32e5c68e89679c158b1",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 8138,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 7840,
+          "synchronous_syscall_cycles": 42,
+          "syscalls": {
+            "2074": 3,
+            "2081": 5,
+            "93": 1
+          },
+          "touched_bytes": 69632,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xf56f1b2e863396ffc889e86129a6e5326ffef91a4e192bfd3e450ed93650ccfe"
+    },
+    {
+      "exit": 23,
+      "group_cycles": 1460835,
+      "label": "invalid revocation seal",
+      "scheduler_and_loading_cycles": 49838,
+      "tx_hash": "0x38f4e9e828cf9feca9b4ec204bf6fcebc4e5eae2fc03c32e5c68e89679c158b1",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 56465,
+          "sha256": "7d6c6ed747c3e68092950f3b6d52e0b5cb2a49c85fd0b49df828f699c58cd5cb",
+          "stack_bytes": 14624,
+          "synchronous_syscall_cycles": 101724,
+          "syscalls": {
+            "2051": 10,
+            "2074": 3,
+            "2081": 15,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 77824,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1252777,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 31,
+          "syscalls": {
+            "2177": 3,
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x107d0a8219bc0a1758dfe9248277e9e59d65d11ef75de109cc67f4e662aac59f"
+    }
+  ],
+  "original": [
+    {
+      "exit": 0,
+      "group_cycles": 1450949,
+      "label": "funded",
+      "scheduler_and_loading_cycles": 129816,
+      "tx_hash": "0x746c95946add95774d445e524616b8ad327679f12863eb0b953446934648b513",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 76689,
+          "sha256": "ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966",
+          "stack_bytes": 2576,
+          "synchronous_syscall_cycles": 177,
+          "syscalls": {
+            "2043": 1,
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 2,
+            "2083": 1
+          },
+          "touched_bytes": 618496,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1244267,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x0e4d10fc7036d940778735269d5aadfd2339ebc61baa389d85f7fadd77dfe614"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1444790,
+      "label": "second",
+      "scheduler_and_loading_cycles": 129816,
+      "tx_hash": "0x641974d879e4e10fb0db331e6e747a58800f3388eaef96ec227ad6ff49f10cf0",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 76689,
+          "sha256": "ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966",
+          "stack_bytes": 2576,
+          "synchronous_syscall_cycles": 177,
+          "syscalls": {
+            "2043": 1,
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 2,
+            "2083": 1
+          },
+          "touched_bytes": 618496,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1238108,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x596b8d31290b66806d7a563229c0f68ed03f3d4767098d1f536c2b0362d5e71e"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1450365,
+      "label": "reordered",
+      "scheduler_and_loading_cycles": 129816,
+      "tx_hash": "0xac7e8ddb60c5cbd6c3b54bbc1b8357462c49c5df0dfa2838a2f524f90f85358c",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 76113,
+          "sha256": "ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966",
+          "stack_bytes": 2576,
+          "synchronous_syscall_cycles": 169,
+          "syscalls": {
+            "2043": 1,
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 1,
+            "2083": 1
+          },
+          "touched_bytes": 618496,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1244267,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x0e4d10fc7036d940778735269d5aadfd2339ebc61baa389d85f7fadd77dfe614"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1535797,
+      "label": "partial",
+      "scheduler_and_loading_cycles": 63099,
+      "tx_hash": "0x38e2e575a9218ed67fb627b73479daef15dcaa4933c2d6c27d8515ea988b6aff",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 129807,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 101872,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 7,
+            "2083": 4,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1241019,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x873dfba208c91163c88fe135c0d693b8b0ce5ac50fba045947a7ea404125c476"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1523697,
+      "label": "close",
+      "scheduler_and_loading_cycles": 63099,
+      "tx_hash": "0x6975137d075bba9a0199f7ade6952fe6dbc425820a7f8cba07547c92725fa4bd",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 98213,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "synchronous_syscall_cycles": 101803,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 4,
+            "2083": 3,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1260582,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x27b0fac9a4aca987078970a3e975861fda93b8d0dede5d6f95bd3a9009a48629"
+    },
+    {
+      "exit": 0,
+      "group_cycles": 1456434,
+      "label": "revoked",
+      "scheduler_and_loading_cycles": 63115,
+      "tx_hash": "0x24da61f40140576d9571fe3da36bd0d2ac14885ba33897b1418523b10583fc95",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 68019,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 101702,
+          "syscalls": {
+            "2052": 1,
+            "2071": 1,
+            "2074": 1,
+            "2081": 3,
+            "2083": 1,
+            "2092": 1,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1223598,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 0,
+          "syscalls": {
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xbe4ebf3f8448829bdf0d93e00b2b839b32e3210018bb1ce4a41f80f6430ac669"
+    },
+    {
+      "exit": 7,
+      "group_cycles": 25951,
+      "label": "funding header",
+      "scheduler_and_loading_cycles": 18350,
+      "tx_hash": "0x746c95946add95774d445e524616b8ad327679f12863eb0b953446934648b513",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 7573,
+          "sha256": "ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966",
+          "stack_bytes": 1456,
+          "synchronous_syscall_cycles": 28,
+          "syscalls": {
+            "2074": 1,
+            "2083": 1,
+            "93": 1
+          },
+          "touched_bytes": 618496,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x0ba1cf3b630403f822859da80abc563663bdf7607220f16650527de141c1231f"
+    },
+    {
+      "exit": 110,
+      "group_cycles": 1487472,
+      "label": "funding signature",
+      "scheduler_and_loading_cycles": 129816,
+      "tx_hash": "0x746c95946add95774d445e524616b8ad327679f12863eb0b953446934648b513",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 76689,
+          "sha256": "ab4663cbccacfb68f2c2158180f9954d56d8c99b437632a3ade0268991d9c966",
+          "stack_bytes": 2576,
+          "synchronous_syscall_cycles": 177,
+          "syscalls": {
+            "2043": 1,
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 2,
+            "2083": 1
+          },
+          "touched_bytes": 618496,
+          "version": 2
+        },
+        {
+          "generation": 1,
+          "id": 0,
+          "instruction_cycles": 1280759,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 31,
+          "syscalls": {
+            "2177": 3,
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x2262a9c19ad3feee5f5e7f74c9d0e8f03f158263359f3c2f9d541dd039381c05"
+    },
+    {
+      "exit": 6,
+      "group_cycles": 104861,
+      "label": "zero relative delay",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x241aa8e07a9d3f886ba9de442d314c0b5e0c34b49c15b5facd754fdc469fa9d6",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 77986,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "synchronous_syscall_cycles": 226,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 2,
+            "2083": 4,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xd1b7a051ee3d90da330875352c4d6a0d1e914c96211e8d40a2ccb270a5bd5e29"
+    },
+    {
+      "exit": 15,
+      "group_cycles": 51271,
+      "label": "settlement hash",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x38e2e575a9218ed67fb627b73479daef15dcaa4933c2d6c27d8515ea988b6aff",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 24554,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "synchronous_syscall_cycles": 68,
+          "syscalls": {
+            "2052": 1,
+            "2074": 1,
+            "2081": 1,
+            "2083": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xbaa705c2dd3abe964bda06f6accd3f9648292db0817b772a7e4f91136fac5d89"
+    },
+    {
+      "exit": 19,
+      "group_cycles": 128019,
+      "label": "stale successor",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x59c646fd578cce2a7065c9128173b00fb468a9ea3d2e50340056701d6f9ec69b",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 101116,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 254,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 3,
+            "2083": 4,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x895cf343a97458c340573c27e34cfae5bef169f353ddbf2bf29f71df2cfff4b4"
+    },
+    {
+      "exit": 18,
+      "group_cycles": 129747,
+      "label": "short successor",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0xe2d996178b9f70dcc1522d06c28d215b453b1a09b5146d2b9240c06adfdac5fa",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 102842,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 256,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 5,
+            "2083": 4,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xaffb59d8e54bc436318aef65efd5c4e3fa6dcb382a143e4ebfd302f2cd2c8664"
+    },
+    {
+      "exit": 23,
+      "group_cycles": 1557274,
+      "label": "other participant signs local share",
+      "scheduler_and_loading_cycles": 63099,
+      "tx_hash": "0x38e2e575a9218ed67fb627b73479daef15dcaa4933c2d6c27d8515ea988b6aff",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 129798,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 101872,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 7,
+            "2083": 4,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1262474,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9712,
+          "synchronous_syscall_cycles": 31,
+          "syscalls": {
+            "2177": 3,
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xf56186aebd6f89f7678d2803888a0df2f381342b52d9cefc829cd22470518d10"
+    },
+    {
+      "exit": 6,
+      "group_cycles": 104861,
+      "label": "zero delay before signer",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x241aa8e07a9d3f886ba9de442d314c0b5e0c34b49c15b5facd754fdc469fa9d6",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 77986,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3632,
+          "synchronous_syscall_cycles": 226,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 2,
+            "2083": 4,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xd0a041c079f513e39ae20dd1e2312de876b0b0d73b4eb5164a0a27101ee5884f"
+    },
+    {
+      "exit": 19,
+      "group_cycles": 128019,
+      "label": "stale lock before capacity and signer",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x2ddfb3459bb84965c4c4741ea4d951e35847f7209b29878cfa9dba817f33a6d4",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 101116,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 254,
+          "syscalls": {
+            "2051": 2,
+            "2052": 1,
+            "2074": 1,
+            "2081": 3,
+            "2083": 4,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x92eea7e975fbaa9731660d24d162c4e1199a6ff81bdd102fec04fe456d3a7be2"
+    },
+    {
+      "exit": 14,
+      "group_cycles": 40803,
+      "label": "final header",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x6975137d075bba9a0199f7ade6952fe6dbc425820a7f8cba07547c92725fa4bd",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 14086,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 2688,
+          "synchronous_syscall_cycles": 68,
+          "syscalls": {
+            "2052": 1,
+            "2074": 1,
+            "2081": 1,
+            "2083": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x82f21a0e908ad7e6339386a2d5279d2bcff286352d5e4e73855cc60964782f77"
+    },
+    {
+      "exit": 17,
+      "group_cycles": 42597,
+      "label": "older version",
+      "scheduler_and_loading_cycles": 26649,
+      "tx_hash": "0x24da61f40140576d9571fe3da36bd0d2ac14885ba33897b1418523b10583fc95",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 15889,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 2688,
+          "synchronous_syscall_cycles": 59,
+          "syscalls": {
+            "2052": 1,
+            "2074": 1,
+            "2081": 1,
+            "2083": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0xe5034eeb41c51298929047c3e0b9689781adf45589b2dec0790364b0ac11df38"
+    },
+    {
+      "exit": 23,
+      "group_cycles": 1471947,
+      "label": "invalid revocation seal",
+      "scheduler_and_loading_cycles": 63115,
+      "tx_hash": "0x24da61f40140576d9571fe3da36bd0d2ac14885ba33897b1418523b10583fc95",
+      "vms": [
+        {
+          "generation": 0,
+          "id": 0,
+          "instruction_cycles": 68022,
+          "sha256": "b6f907bdc2d9393aafd2d15d3dccd1fdb7d8021c68ec6e9f7da21c1263f2d386",
+          "stack_bytes": 3648,
+          "synchronous_syscall_cycles": 101702,
+          "syscalls": {
+            "2052": 1,
+            "2071": 1,
+            "2074": 1,
+            "2081": 3,
+            "2083": 1,
+            "2092": 1,
+            "2601": 1,
+            "2602": 1,
+            "93": 1
+          },
+          "touched_bytes": 655360,
+          "version": 2
+        },
+        {
+          "generation": 0,
+          "id": 1,
+          "instruction_cycles": 1239077,
+          "sha256": "51d06e5c5b088424c51a6205eeede1a33054fd752a101cad0d545f32e01da33d",
+          "stack_bytes": 9616,
+          "synchronous_syscall_cycles": 31,
+          "syscalls": {
+            "2177": 3,
+            "93": 1
+          },
+          "touched_bytes": 163840,
+          "version": 2
+        }
+      ],
+      "witness_hash": "0x3487d006e82a62e487cdeaf75981be33252f3cb09725e39229a13e4242316bd6"
+    }
+  ]
+}
