@@ -1,0 +1,205 @@
+[
+  {
+    "entry": "commitment-unlock",
+    "sha256": "314814681cdc1626f5fcb1e9d2f3aeb62aba8e2b2d786607411207b335f193db",
+    "bytes": 53288,
+    "artifact": "00ee48d01b9ce2b2243a0d3e11688f2ee0ea072179fb02142bf352da1e3025ee",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 101,
+    "plan": "d36216be6b88da78654d7b631f6fb033a3173dd76aa5e1328018f5212f7cba3d",
+    "sites": [
+      {
+        "kind": "packed",
+        "profile": "cellscript-packed-transaction-blake2b-256-v1",
+        "entry": "helper:revoke",
+        "block": 21,
+        "operation": 0,
+        "offsets": 26,
+        "lengths": 27,
+        "prefix": 31,
+        "suffix": 33,
+        "personalization": {
+          "kind": "ckb-default-hash"
+        },
+        "frames": [],
+        "constraints": {
+          "offsets": {
+            "kind": "dynamic"
+          },
+          "lengths": {
+            "kind": "dynamic"
+          },
+          "prefix": {
+            "kind": "dynamic"
+          },
+          "suffix": {
+            "kind": "dynamic"
+          },
+          "personalization": {
+            "kind": "literal",
+            "bytes": [
+              99,
+              107,
+              98,
+              45,
+              100,
+              101,
+              102,
+              97,
+              117,
+              108,
+              116,
+              45,
+              104,
+              97,
+              115,
+              104
+            ]
+          }
+        },
+        "digest": 50
+      },
+      {
+        "kind": "raw-without-cell-deps",
+        "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+        "entry": "helper:validate",
+        "block": 168,
+        "operation": 0,
+        "digest": 208
+      }
+    ],
+    "passed": 3,
+    "skipped": 9
+  },
+  {
+    "entry": "commitment-diagnostic",
+    "sha256": "e7324b8cd8312fff2c4d9c2e35435222632a28237bfc0792aa242db424fe2d6d",
+    "bytes": 53248,
+    "artifact": "0bf5095fc0e3612c6fbadcf862ddb3dab735ebfb40be59af0cc6e09490ebb0f1",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 101,
+    "plan": "d36216be6b88da78654d7b631f6fb033a3173dd76aa5e1328018f5212f7cba3d",
+    "sites": [
+      {
+        "kind": "packed",
+        "profile": "cellscript-packed-transaction-blake2b-256-v1",
+        "entry": "helper:revoke",
+        "block": 21,
+        "operation": 0,
+        "offsets": 26,
+        "lengths": 27,
+        "prefix": 31,
+        "suffix": 33,
+        "personalization": {
+          "kind": "ckb-default-hash"
+        },
+        "frames": [],
+        "constraints": {
+          "offsets": {
+            "kind": "dynamic"
+          },
+          "lengths": {
+            "kind": "dynamic"
+          },
+          "prefix": {
+            "kind": "dynamic"
+          },
+          "suffix": {
+            "kind": "dynamic"
+          },
+          "personalization": {
+            "kind": "literal",
+            "bytes": [
+              99,
+              107,
+              98,
+              45,
+              100,
+              101,
+              102,
+              97,
+              117,
+              108,
+              116,
+              45,
+              104,
+              97,
+              115,
+              104
+            ]
+          }
+        },
+        "digest": 50
+      },
+      {
+        "kind": "raw-without-cell-deps",
+        "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+        "entry": "helper:validate",
+        "block": 168,
+        "operation": 0,
+        "digest": 208
+      }
+    ],
+    "passed": 10,
+    "skipped": 2
+  },
+  {
+    "entry": "funding-unlock",
+    "sha256": "bf672c77153e6029a32c66f504a64349053be101755a60baa8dd4666f48f9d2d",
+    "bytes": 14344,
+    "artifact": "4c6956d30b62ce97537e3664165e462495d6df4b170eb27c9e72adc00cad1022",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 25,
+    "plan": "5ded6613cebe79bffcdb25f21ea6c67c7dc183e005e79e5916113a8ac7e147fb",
+    "sites": [
+      {
+        "kind": "raw-without-cell-deps",
+        "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+        "entry": "helper:validate",
+        "block": 28,
+        "operation": 0,
+        "digest": 36
+      }
+    ],
+    "passed": 3,
+    "skipped": 9
+  },
+  {
+    "entry": "funding-diagnostic",
+    "sha256": "619e942ee260d64beac236ba34ea947510dac39ff8bdea4dca4a98949db8b318",
+    "bytes": 14304,
+    "artifact": "576e6b823841703d8a805bb11fa3a617c213ae629629bff1f79c70e4f36b5c41",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 25,
+    "plan": "5ded6613cebe79bffcdb25f21ea6c67c7dc183e005e79e5916113a8ac7e147fb",
+    "sites": [
+      {
+        "kind": "raw-without-cell-deps",
+        "profile": "cellscript-raw-without-cell-deps-blake2b-256-v1",
+        "entry": "helper:validate",
+        "block": 28,
+        "operation": 0,
+        "digest": 36
+      }
+    ],
+    "passed": 10,
+    "skipped": 2
+  },
+  {
+    "entry": "src_main.cell-verify",
+    "sha256": "efe7b6cb49dfc53417646728c980b56f7330bdeac1f3eb3642b22d4fa80fa4c5",
+    "bytes": 2256,
+    "artifact": "0c3ee3a90a8a4939a6fc6a3b9c639fab6668a815910480f79e0952a57214e48e",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 7,
+    "plan": "c52b52891110542735dd12dbfb062a29833d14e74268929e94aca2897fb537f1",
+    "sites": [],
+    "passed": 10,
+    "skipped": 2
+  }
+]
