@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+[Signing execution on 0.40](research/checked-signing-v17/) follows both generated wallets through the Funding and Commitment Lock calls, including revocation and reordered dependencies.
+
 [Signed replay on 0.40](research/checked-v17/) covers 5 entries and 351 proof records in each admission mode. Both modes passed 36 generated SDK tests. The report identifies the programs exercised on a fresh local chain.
 
 **[0.40 default build](docs/DEFAULT.md)** · 52 paired numeric exits match, including 29 rejections. [Signed SDK replay](research/mixed-bundle/)

@@ -1,0 +1,381 @@
+[
+  {
+    "architect": "independent",
+    "auth_dep_index": 1,
+    "bindings": [
+      {
+        "binding": "f95cd248376dcb5e8f9c6c3ac28178f5a4f163a70e0576b54b44f1dbb807c44d",
+        "bundle": "875dc18fb43207e13ff47a92ee06b870f3f112042c8528a0e992b230b61eae2f",
+        "coverage": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db",
+        "digest": "0x7ab94a22ee95bf4c368ae571df86036a543bbf27b3befd1cd4bfab2f2ef4cda0",
+        "mode": "developer",
+        "operation": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db"
+      },
+      {
+        "binding": "3512ad16eb627a4e580ea9d9024ed07bd56001ad8d40fb115929136acb36c8ba",
+        "bundle": "72d420044dec87b28b5794cb52b6d70389b2e77614e6b2a289c0a1461f8b6d80",
+        "coverage": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db",
+        "digest": "0x7ab94a22ee95bf4c368ae571df86036a543bbf27b3befd1cd4bfab2f2ef4cda0",
+        "mode": "architect",
+        "operation": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db"
+      }
+    ],
+    "bytes": 453,
+    "compiler_artifacts": 1,
+    "developer": "compiled-source",
+    "recipe": {
+      "actions": {
+        "funded": {
+          "entry": {
+            "entry": {
+              "kind": "lock",
+              "name": "unlock"
+            },
+            "location": "input",
+            "port": "channel",
+            "script": {
+              "args": "0x795d629c8b421ceb586a165474fc132e7b870231",
+              "code_hash": "0x01f281a73e33ba5aa8290c48bc55148c076a093dabc05a608525934c8b70e7f7",
+              "hash_type": "data2"
+            },
+            "script_role": "lock"
+          },
+          "inputs": [
+            "channel"
+          ],
+          "outputs": [
+            "destination"
+          ]
+        }
+      },
+      "roots": [
+        "funded"
+      ]
+    },
+    "sha256": "b2b23b9a7c11b699b297f039199be0777f2d4aa25a9a9fb637e93b3a1cbaf328",
+    "signing_domain": "funding-no-cell-deps",
+    "since": "0x0",
+    "stale_commitment_rejected": true,
+    "step": "funded",
+    "transaction": "0x0a6b6401bcd3fcc0c899e2fb3dabff7b6543da91b01eb5fd0a14b3fdb3d50286",
+    "witness_bytes": 112,
+    "witness_hash": "0xf5de1e0b2505029c65c27a3dff90aa1b91a8eb3eadb83a4f48a6897c7facd54f",
+    "wrong_script_rejected": true
+  },
+  {
+    "architect": "independent",
+    "auth_dep_index": 1,
+    "bindings": [
+      {
+        "binding": "bd7b4940da2d429abe3f5a8891d778d8448513a47b01178a072da7ef617ffedb",
+        "bundle": "083098a5c43b2cc0ae074c0a1fde54140a72177d9cbfde071f17ab939548e00a",
+        "coverage": "68eb4ee7fb68279a3ad2af66874eaa20f212fad5137b3c844820bc9d2ac23e6f",
+        "digest": "0x82c8f91d9d6445acbc0b4f129fa0c27ab6ab3f77c37c2aa24ee8fe0ace46c5a8",
+        "mode": "developer",
+        "operation": "68eb4ee7fb68279a3ad2af66874eaa20f212fad5137b3c844820bc9d2ac23e6f"
+      },
+      {
+        "binding": "1f028421f2190f76c18bb843454f23603cf3fff03dae63a476c2d8d843e431cf",
+        "bundle": "85ac98447ce6e89b797df015b163d96b396a3c3340050cd7d3370db4145b3ca7",
+        "coverage": "68eb4ee7fb68279a3ad2af66874eaa20f212fad5137b3c844820bc9d2ac23e6f",
+        "digest": "0x82c8f91d9d6445acbc0b4f129fa0c27ab6ab3f77c37c2aa24ee8fe0ace46c5a8",
+        "mode": "architect",
+        "operation": "68eb4ee7fb68279a3ad2af66874eaa20f212fad5137b3c844820bc9d2ac23e6f"
+      }
+    ],
+    "bytes": 453,
+    "compiler_artifacts": 1,
+    "developer": "compiled-source",
+    "recipe": {
+      "actions": {
+        "second": {
+          "entry": {
+            "entry": {
+              "kind": "lock",
+              "name": "unlock"
+            },
+            "location": "input",
+            "port": "channel",
+            "script": {
+              "args": "0x795d629c8b421ceb586a165474fc132e7b870231",
+              "code_hash": "0x01f281a73e33ba5aa8290c48bc55148c076a093dabc05a608525934c8b70e7f7",
+              "hash_type": "data2"
+            },
+            "script_role": "lock"
+          },
+          "inputs": [
+            "channel"
+          ],
+          "outputs": [
+            "destination"
+          ]
+        }
+      },
+      "roots": [
+        "second"
+      ]
+    },
+    "sha256": "aff879adc85fc8d7a55245904a54f5c3dc81e4ed65e9a1736ca9a52916eb988b",
+    "signing_domain": "funding-no-cell-deps",
+    "since": "0x0",
+    "stale_commitment_rejected": true,
+    "step": "second",
+    "transaction": "0xcde7ad7bec6855acb1b4fa96fbbdb1f2983bc57f584ae37738687052fe674b8d",
+    "witness_bytes": 112,
+    "witness_hash": "0x55e369168f7560f106e9473f6174aaa30bd0815828e121d89e22cc16f7148cc7",
+    "wrong_script_rejected": true
+  },
+  {
+    "architect": "independent",
+    "auth_dep_index": 0,
+    "bindings": [
+      {
+        "binding": "f9e5ccc8567db0b05b782a9fc9c40ec57f9639753eec3bd313ff700a127ac205",
+        "bundle": "57ec24e8e5332732a0a1293ad81029a17f2c804be3e320124ee6f7fb5e1bde3b",
+        "coverage": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db",
+        "digest": "0x7ab94a22ee95bf4c368ae571df86036a543bbf27b3befd1cd4bfab2f2ef4cda0",
+        "mode": "developer",
+        "operation": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db"
+      },
+      {
+        "binding": "8b681aab99bfc2fa50ff76bab0b661aa265d11e42e5ded906df121b5a34ddd75",
+        "bundle": "f8ace03943124bf6706f82e81156c5d17b5ea355fdd75b50ae6d42c5f2835a31",
+        "coverage": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db",
+        "digest": "0x7ab94a22ee95bf4c368ae571df86036a543bbf27b3befd1cd4bfab2f2ef4cda0",
+        "mode": "architect",
+        "operation": "c900d5640dadca52e31f1aa55ca0177f25930ce7db143e1a0e68230ed77a40db"
+      }
+    ],
+    "bytes": 453,
+    "compiler_artifacts": 1,
+    "developer": "compiled-source",
+    "recipe": {
+      "actions": {
+        "reordered": {
+          "entry": {
+            "entry": {
+              "kind": "lock",
+              "name": "unlock"
+            },
+            "location": "input",
+            "port": "channel",
+            "script": {
+              "args": "0x795d629c8b421ceb586a165474fc132e7b870231",
+              "code_hash": "0x01f281a73e33ba5aa8290c48bc55148c076a093dabc05a608525934c8b70e7f7",
+              "hash_type": "data2"
+            },
+            "script_role": "lock"
+          },
+          "inputs": [
+            "channel"
+          ],
+          "outputs": [
+            "destination"
+          ]
+        }
+      },
+      "roots": [
+        "reordered"
+      ]
+    },
+    "sha256": "3605b174d79b66c0e63ad9c247b1d0af69cbc76654c005ddbe336a18cf347fbe",
+    "signing_domain": "funding-no-cell-deps",
+    "since": "0x0",
+    "stale_commitment_rejected": true,
+    "step": "reordered",
+    "transaction": "0x23ac3e2a116b67f7aaf3f2275f614aae1366b013717029eeb33ea821e767eb8c",
+    "witness_bytes": 112,
+    "witness_hash": "0xf5de1e0b2505029c65c27a3dff90aa1b91a8eb3eadb83a4f48a6897c7facd54f",
+    "wrong_script_rejected": true
+  },
+  {
+    "architect": "independent",
+    "auth_dep_index": 1,
+    "bindings": [
+      {
+        "binding": "9cc178ad76e2ef3bf4349dd5cc7ebb30c76bbb5233a4614eb5d2169d2b768da6",
+        "bundle": "e35f20a25a2d06dd8ad4ffc8ac7ca08580eadee54f1b2ea501e95aab5dab38e4",
+        "coverage": "3f3cbcd6c7be527b1b1a0a10df995a5bf79f66517d2e1a2f62e9d3d65d68cecb",
+        "digest": "0xbdab56a317f373c746a3cd71be87225cb4528e5fb70c30f5e6d6ede1485a1fb1",
+        "mode": "developer",
+        "operation": "3f3cbcd6c7be527b1b1a0a10df995a5bf79f66517d2e1a2f62e9d3d65d68cecb"
+      },
+      {
+        "binding": "0f4f176ffc57f19ab215d3d33cfbc3d3eefe463959cf357a9b0a2fbc39de9227",
+        "bundle": "5ba6e277eee750c79133b7822a3adbe2fb2f10ebf9c71b19bd60f2276e357ad3",
+        "coverage": "3f3cbcd6c7be527b1b1a0a10df995a5bf79f66517d2e1a2f62e9d3d65d68cecb",
+        "digest": "0xbdab56a317f373c746a3cd71be87225cb4528e5fb70c30f5e6d6ede1485a1fb1",
+        "mode": "architect",
+        "operation": "3f3cbcd6c7be527b1b1a0a10df995a5bf79f66517d2e1a2f62e9d3d65d68cecb"
+      }
+    ],
+    "bytes": 607,
+    "compiler_artifacts": 1,
+    "developer": "compiled-source",
+    "recipe": {
+      "actions": {
+        "partial": {
+          "entry": {
+            "entry": {
+              "kind": "lock",
+              "name": "unlock"
+            },
+            "location": "input",
+            "port": "channel",
+            "script": {
+              "args": "0x795d629c8b421ceb586a165474fc132e7b8702310000000100e803a0000000000000002a5118c2742b661d5415d3b668052d1f36c1ec33250001",
+              "code_hash": "0x8b7da4244f6dc9dd458d890ef50ed4e6d42c89ab5c49b06629fd72bdf70b9938",
+              "hash_type": "data2"
+            },
+            "script_role": "lock"
+          },
+          "inputs": [
+            "channel"
+          ],
+          "outputs": [
+            "successor",
+            "payout"
+          ]
+        }
+      },
+      "roots": [
+        "partial"
+      ]
+    },
+    "sha256": "e4fdf4bcfa17d62c1f8775a77e732c9c54920666290f6e622468be6f4dc35e08",
+    "signing_domain": "settlement",
+    "since": "0xa003e80001000000",
+    "stale_commitment_rejected": true,
+    "step": "partial",
+    "transaction": "0xc54fc5ab8b60e3908187c2187f8aec00499d73a24c01df88de332d622593b1f2",
+    "witness_bytes": 157,
+    "witness_hash": "0xb05451e7106ca99c62ba8e73d234e262202c0708124a64502f5cd446d63bacd5",
+    "wrong_script_rejected": true
+  },
+  {
+    "architect": "independent",
+    "auth_dep_index": 1,
+    "bindings": [
+      {
+        "binding": "94804aafdee144f849d244acc8549e9cc71db15756051d15bb76f7467a22b345",
+        "bundle": "fb1cbcaad876218ed6084fddebd0bf3be31222bb60b0cb66eeb4ba4372c25251",
+        "coverage": "85d831f3af5ca01bb41a9756910df72f04261dab81489de20071fa6182a96f7f",
+        "digest": "0xebf26f4a08e9151fcf2d4376c2a78ef80f118b5ee37e553246b771079c6e6d0d",
+        "mode": "developer",
+        "operation": "85d831f3af5ca01bb41a9756910df72f04261dab81489de20071fa6182a96f7f"
+      },
+      {
+        "binding": "948f3ab7c8bae6d82ef67b2e72f8241eb9014bbd6db15a01b27c37a4edf7581c",
+        "bundle": "367bcd36edfe62fcf6b7e00ba22902e84c6eb474c6ced29277580c34fff6a172",
+        "coverage": "85d831f3af5ca01bb41a9756910df72f04261dab81489de20071fa6182a96f7f",
+        "digest": "0xebf26f4a08e9151fcf2d4376c2a78ef80f118b5ee37e553246b771079c6e6d0d",
+        "mode": "architect",
+        "operation": "85d831f3af5ca01bb41a9756910df72f04261dab81489de20071fa6182a96f7f"
+      }
+    ],
+    "bytes": 460,
+    "compiler_artifacts": 1,
+    "developer": "compiled-source",
+    "recipe": {
+      "actions": {
+        "close": {
+          "entry": {
+            "entry": {
+              "kind": "lock",
+              "name": "unlock"
+            },
+            "location": "input",
+            "port": "channel",
+            "script": {
+              "args": "0x795d629c8b421ceb586a165474fc132e7b8702310000000100e803a0000000000000002aa3586e5646bc80303b74dd3cca37323eaa4631b50101",
+              "code_hash": "0x8b7da4244f6dc9dd458d890ef50ed4e6d42c89ab5c49b06629fd72bdf70b9938",
+              "hash_type": "data2"
+            },
+            "script_role": "lock"
+          },
+          "inputs": [
+            "channel"
+          ],
+          "outputs": [
+            "destination"
+          ]
+        }
+      },
+      "roots": [
+        "close"
+      ]
+    },
+    "sha256": "f8a1645b3244caa58daf46d16d1f347573a26ee87db020600147cca8f55ae697",
+    "signing_domain": "settlement",
+    "since": "0x0",
+    "stale_commitment_rejected": true,
+    "step": "close",
+    "transaction": "0x83104442d36f8ff4d576a2bcbcefc08ce75894f6f30fafbab50a4d197cda61cf",
+    "witness_bytes": 157,
+    "witness_hash": "0xd4aba1159ad70c4775e83235e7c0c1b5e619a59ea7064f7acecac4fd0db1478b",
+    "wrong_script_rejected": true
+  },
+  {
+    "architect": "independent",
+    "auth_dep_index": 1,
+    "bindings": [
+      {
+        "binding": "79483089bee6e47b927fac8df35902174e17cfd786c800c79d94959cbcb9b86c",
+        "bundle": "2ec2231f45df0d007f29154594882ad121e66af65e9bfe2efbf0f3d051367a61",
+        "coverage": "de735f7e2b752ab69558860c1cfb30343c2c300a7c6de7e7f9f2e193992a1221",
+        "digest": "0x35d4afe2015593a39c9397aadbc7c6a6e9c4516ab536aa46421861811b9b7350",
+        "mode": "developer",
+        "operation": "814bdcaf3609cfa6000a6ee216cf344b25053e0561c5a855a944b0c1c4f92f82"
+      },
+      {
+        "binding": "4a41c6ca79946098ea09f045031f41158fbfbc1b5c561ff9f620a0783536afdf",
+        "bundle": "d3940de0e000c3a762094cb8f774c9282a43447d870bb438a00ded78472e08b9",
+        "coverage": "de735f7e2b752ab69558860c1cfb30343c2c300a7c6de7e7f9f2e193992a1221",
+        "digest": "0x35d4afe2015593a39c9397aadbc7c6a6e9c4516ab536aa46421861811b9b7350",
+        "mode": "architect",
+        "operation": "814bdcaf3609cfa6000a6ee216cf344b25053e0561c5a855a944b0c1c4f92f82"
+      }
+    ],
+    "bytes": 431,
+    "compiler_artifacts": 1,
+    "developer": "compiled-source",
+    "recipe": {
+      "actions": {
+        "revoked": {
+          "entry": {
+            "entry": {
+              "kind": "lock",
+              "name": "unlock"
+            },
+            "location": "input",
+            "port": "channel",
+            "script": {
+              "args": "0x795d629c8b421ceb586a165474fc132e7b8702310000000100e803a0000000000000002a5118c2742b661d5415d3b668052d1f36c1ec33250001",
+              "code_hash": "0x8b7da4244f6dc9dd458d890ef50ed4e6d42c89ab5c49b06629fd72bdf70b9938",
+              "hash_type": "data2"
+            },
+            "script_role": "lock"
+          },
+          "inputs": [
+            "channel"
+          ],
+          "outputs": [
+            "destination"
+          ]
+        }
+      },
+      "roots": [
+        "revoked"
+      ]
+    },
+    "sha256": "9087c1fe8a4cd4aa4bcf71cdfde4574b77ea9fb6c961036cf3af133a69bc8270",
+    "signing_domain": "revocation",
+    "since": "0x0",
+    "stale_commitment_rejected": true,
+    "step": "revoked",
+    "transaction": "0x2f46c56caba082433b9dc369a24a783714f9c6b458150904c29102dc20fab0b8",
+    "witness_bytes": 121,
+    "witness_hash": "0x91bebbf2fb8ecb39e97f48d50c9250af185a9bbe92b995cd943a0de50ad42a5d",
+    "wrong_script_rejected": true
+  }
+]

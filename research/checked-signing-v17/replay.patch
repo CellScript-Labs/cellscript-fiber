@@ -1,0 +1,77 @@
+--- a/node/Cargo.toml
++++ b/node/Cargo.toml
+@@ -21,0 +22 @@
++cellscript-artifact-checker = { path = "../.deps/cellscript/crates/cellscript-artifact-checker" }
+@@ -23,0 +25,4 @@
++serde = { version = "1", features = ["derive"] }
++sha2 = "0.10"
++hex = "0.4"
++ckb-vm = "=0.24.14"
+--- a/node/Cargo.lock
++++ b/node/Cargo.lock
+@@ -1075,0 +1076 @@
++ "cellscript-artifact-checker",
+@@ -1080,0 +1082 @@
++ "ckb-vm",
+@@ -1081,0 +1084 @@
++ "hex",
+@@ -1083,0 +1087,2 @@
++ "serde",
++ "sha2",
+--- a/node/src/main.rs
++++ b/node/src/main.rs
+@@ -12,0 +13,7 @@
++#[allow(dead_code)]
++mod cost_measurement;
++#[cfg(test)]
++mod cost_trace;
++#[cfg(test)]
++mod observe;
++#[cfg(test)]
+--- a/node/src/receipts.rs
++++ b/node/src/receipts.rs
+@@ -211 +211,4 @@
+-fn replay(mut saved: Value) -> Result<()> {
++fn replay(saved: Value) -> Result<()> {
++    verified_context(saved).map(|_| ())
++}
++fn verified_context(mut saved: Value) -> Result<Vm> {
+@@ -247 +250 @@
+-    Ok(())
++    Ok(ctx)
+@@ -275,0 +279,3 @@
++
++mod executed;
++mod observed;
+--- a/research/mixed-bundle/Cargo.toml
++++ b/research/mixed-bundle/Cargo.toml
+@@ -14,0 +15 @@
++cellscript-artifact-checker = { path = "../../.deps/cellscript/crates/cellscript-artifact-checker" }
+--- a/research/mixed-bundle/Cargo.lock
++++ b/research/mixed-bundle/Cargo.lock
+@@ -1132,0 +1133 @@
++ "cellscript-artifact-checker",
+--- a/research/mixed-bundle/src/main.rs
++++ b/research/mixed-bundle/src/main.rs
+@@ -53,0 +54 @@
++mod binding;
+@@ -253,0 +255 @@
++    let bindings = binding::check(work, stage, &parent_tx, index, &a, [("developer", &da, &developer.bundle_hash), ("architect", &db, &architect.bundle_hash)]);
+@@ -259 +261 @@
+-    json!({"step":stage,"transaction":id,"bytes":original.as_slice().len(),"sha256":hex::encode(Sha256::digest(original.as_slice())),
++    json!({"bindings":bindings,"step":stage,"transaction":id,"bytes":original.as_slice().len(),"sha256":hex::encode(Sha256::digest(original.as_slice())),
+--- a/node/src/receipts/executed.rs
++++ b/node/src/receipts/executed.rs
+@@ -55 +55,4 @@
+-            let trace = cost_trace::measure(&ctx, &tx.clone().into_view(), &lock, ScriptGroupType::Lock, CEILING);
++            let trace = cost_trace::with_root_observer(
++                Box::new(|machine, pc| observe::step(machine, pc).expect("VM call observation")),
++                || cost_trace::measure(&ctx, &tx.clone().into_view(), &lock, ScriptGroupType::Lock, CEILING),
++            );
+@@ -69,0 +73 @@
++            let mut observed = Value::Null;
+@@ -77,0 +82 @@
++                observed = super::observed::check(root, &ctx, label, raw, site, call, total)?;
+@@ -100 +105 @@
+-            rows.push(json!({"label":label,"lock":ckb_hash_hex(lock.as_slice()),"program":vm.program_sha256,
++            rows.push(json!({"label":label,"observed":observed,"lock":ckb_hash_hex(lock.as_slice()),"program":vm.program_sha256,

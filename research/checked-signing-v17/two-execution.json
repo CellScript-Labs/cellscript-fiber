@@ -1,0 +1,616 @@
+[
+  {
+    "calls": [
+      {
+        "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68800,
+        "return": 66996
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1250154,
+    "cycles": 1402241,
+    "exit": 0,
+    "instructions": 16269,
+    "label": "funded",
+    "lock": "0xf3f3b9ddc7ad8f31fddc35f61d27461a8018e213f6a0a7de72c2dfc0d607346b",
+    "observed": {
+      "blank": {
+        "attempts": 1,
+        "cycles": 1123291,
+        "exit": 110,
+        "packed": "0xbdb426fcb182214d011a657e6e03d040b395cb7377c62b1f7b9206a5982b813d",
+        "signing": {
+          "bytes": 255,
+          "descriptor": "944dcc4c42d2f637a331bdeff462ce5a83fc0fda530afc443ea34b4109dd1538",
+          "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+          "entry": 68800,
+          "reads": 3,
+          "resume": 66996,
+          "site": 0
+        }
+      },
+      "malformed": {
+        "attempts": 0,
+        "cycles": 6544,
+        "exit": 7,
+        "packed": "0x855dbd6688ffc1f1c87c6c1af48f6c1bb74c95263337c968b76a8bec41c95df4"
+      },
+      "signed": {
+        "attempts": 1,
+        "cycles": 1402241,
+        "exit": 0,
+        "packed": "0xb2b559fbbd5c4d3f9c38e37921e23726e556a6eed2dbac9ed2614718a5057897",
+        "signing": {
+          "bytes": 255,
+          "descriptor": "944dcc4c42d2f637a331bdeff462ce5a83fc0fda530afc443ea34b4109dd1538",
+          "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+          "entry": 68800,
+          "reads": 3,
+          "resume": 66996,
+          "site": 0
+        }
+      }
+    },
+    "packed": "0xb2b559fbbd5c4d3f9c38e37921e23726e556a6eed2dbac9ed2614718a5057897",
+    "parent_instruction_cycles": 37032,
+    "parent_stack_bytes": 3856,
+    "parent_sync_cycles": 165,
+    "program": "7fd1e8b9c6a482704790d289cf6e9d0f71c3564215725d3022b408b5b4e603df",
+    "scheduler_and_loading": 114890,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 3,
+      "2081": 9
+    },
+    "transaction": "0x3a512768ee1696953fa3601d9b9c83f416b14490704e736defbd6886a14df03b"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0x725207eb51abe56afb2b782f5e0c929fd777c1c2d00cb94b3e9ac8d1aade07f5",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68800,
+        "return": 66996
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1242697,
+    "cycles": 1394823,
+    "exit": 0,
+    "instructions": 16282,
+    "label": "second",
+    "lock": "0xf3f3b9ddc7ad8f31fddc35f61d27461a8018e213f6a0a7de72c2dfc0d607346b",
+    "observed": {
+      "blank": {
+        "attempts": 1,
+        "cycles": 1110827,
+        "exit": 110,
+        "packed": "0x6b0705e8b5027ad516de63ff915c4d233944ae2c1fe5d74153857450a1a1b338",
+        "signing": {
+          "bytes": 255,
+          "descriptor": "48bf7849865b0c67d54b8379f2b286119ba7801389e720cd85590b00f025fdd5",
+          "digest": "0x725207eb51abe56afb2b782f5e0c929fd777c1c2d00cb94b3e9ac8d1aade07f5",
+          "entry": 68800,
+          "reads": 3,
+          "resume": 66996,
+          "site": 0
+        }
+      },
+      "malformed": {
+        "attempts": 0,
+        "cycles": 6544,
+        "exit": 7,
+        "packed": "0xc788a395636ac9ad6e1ba7aa8ace80aad4539e105c1922ce3bb12665ba263f2f"
+      },
+      "signed": {
+        "attempts": 1,
+        "cycles": 1394823,
+        "exit": 0,
+        "packed": "0x21bfa95e3b0aabb20997cc90099b6c19737b92d94d1f9e0eef98902d9c26390f",
+        "signing": {
+          "bytes": 255,
+          "descriptor": "48bf7849865b0c67d54b8379f2b286119ba7801389e720cd85590b00f025fdd5",
+          "digest": "0x725207eb51abe56afb2b782f5e0c929fd777c1c2d00cb94b3e9ac8d1aade07f5",
+          "entry": 68800,
+          "reads": 3,
+          "resume": 66996,
+          "site": 0
+        }
+      }
+    },
+    "packed": "0x21bfa95e3b0aabb20997cc90099b6c19737b92d94d1f9e0eef98902d9c26390f",
+    "parent_instruction_cycles": 37071,
+    "parent_stack_bytes": 3856,
+    "parent_sync_cycles": 165,
+    "program": "7fd1e8b9c6a482704790d289cf6e9d0f71c3564215725d3022b408b5b4e603df",
+    "scheduler_and_loading": 114890,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 3,
+      "2081": 9
+    },
+    "transaction": "0xaa10756147af3477bdce214e51cf6dab3940ef01cc38989e16a39844d02bc38c"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68800,
+        "return": 66996
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1250154,
+    "cycles": 1401578,
+    "exit": 0,
+    "instructions": 16183,
+    "label": "reordered",
+    "lock": "0xf3f3b9ddc7ad8f31fddc35f61d27461a8018e213f6a0a7de72c2dfc0d607346b",
+    "observed": {
+      "blank": {
+        "attempts": 1,
+        "cycles": 1122628,
+        "exit": 110,
+        "packed": "0x381b06ebf9cc44f4ec3c0c4ec7c684098f4270052cb889eb802470a54e727b63",
+        "signing": {
+          "bytes": 255,
+          "descriptor": "944dcc4c42d2f637a331bdeff462ce5a83fc0fda530afc443ea34b4109dd1538",
+          "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+          "entry": 68800,
+          "reads": 3,
+          "resume": 66996,
+          "site": 0
+        }
+      },
+      "malformed": {
+        "attempts": 0,
+        "cycles": 6544,
+        "exit": 7,
+        "packed": "0x70a64a009d2ea361112af1e2f78182bccdd86ad87bf5075f08fcace6766606f4"
+      },
+      "signed": {
+        "attempts": 1,
+        "cycles": 1401578,
+        "exit": 0,
+        "packed": "0x87743c45fe981ee07e2a66789317b40e95b540fbe65d09dea26f3201fe542749",
+        "signing": {
+          "bytes": 255,
+          "descriptor": "944dcc4c42d2f637a331bdeff462ce5a83fc0fda530afc443ea34b4109dd1538",
+          "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+          "entry": 68800,
+          "reads": 3,
+          "resume": 66996,
+          "site": 0
+        }
+      }
+    },
+    "packed": "0x87743c45fe981ee07e2a66789317b40e95b540fbe65d09dea26f3201fe542749",
+    "parent_instruction_cycles": 36377,
+    "parent_stack_bytes": 3856,
+    "parent_sync_cycles": 157,
+    "program": "7fd1e8b9c6a482704790d289cf6e9d0f71c3564215725d3022b408b5b4e603df",
+    "scheduler_and_loading": 114890,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 3,
+      "2081": 8
+    },
+    "transaction": "0x582c7b177977ae13c54e48bd9962b33d668fafe467f87ebef0e1aa8b57640a7c"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0x019583811742f4fb5a15f227e12b065738bacb306ec3de1138d5c0a2991cde5e",
+        "index": 1,
+        "kind": "raw-without-cell-deps",
+        "pc": 82584,
+        "return": 78548
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1246454,
+    "cycles": 1491244,
+    "exit": 0,
+    "instructions": 37429,
+    "label": "partial",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": {
+      "blank": {
+        "attempts": 1,
+        "cycles": 266156,
+        "exit": 23,
+        "packed": "0x84265091201b4a59b20b3f2bb3c353e12ace77bf9995ad013f180d1f90735099",
+        "signing": {
+          "bytes": 364,
+          "descriptor": "457087794df80c14fef2b3ff6e98ea69337dc938f62ea160b185bc057e098064",
+          "digest": "0x019583811742f4fb5a15f227e12b065738bacb306ec3de1138d5c0a2991cde5e",
+          "entry": 82584,
+          "reads": 4,
+          "resume": 78548,
+          "site": 1
+        }
+      },
+      "malformed": {
+        "attempts": 0,
+        "cycles": 16861,
+        "exit": 14,
+        "packed": "0x2ec84cfa52182311a7945e68accfbb53774aea8985cd9151646392e5627004a4"
+      },
+      "signed": {
+        "attempts": 1,
+        "cycles": 1491244,
+        "exit": 0,
+        "packed": "0x726fdb4d26ddc3e0e9065b68dde71db692936a58f8610c180f15d5ab07cebdd8",
+        "signing": {
+          "bytes": 364,
+          "descriptor": "457087794df80c14fef2b3ff6e98ea69337dc938f62ea160b185bc057e098064",
+          "digest": "0x019583811742f4fb5a15f227e12b065738bacb306ec3de1138d5c0a2991cde5e",
+          "entry": 82584,
+          "reads": 4,
+          "resume": 78548,
+          "site": 1
+        }
+      }
+    },
+    "packed": "0x726fdb4d26ddc3e0e9065b68dde71db692936a58f8610c180f15d5ab07cebdd8",
+    "parent_instruction_cycles": 93320,
+    "parent_stack_bytes": 11280,
+    "parent_sync_cycles": 102080,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 49390,
+    "syscalls": {
+      "2051": 4,
+      "2074": 9,
+      "2081": 32,
+      "2083": 2,
+      "2601": 1,
+      "2602": 1,
+      "93": 1
+    },
+    "transaction": "0x988180639c482e562bf00a9ddb142d0ced1c2ebfae6e3da2ec59e83edfb4cd03"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xd049da2ec2184dae00f4c796fbcb9dc3712b3d6e779d6b8f125ede500defde7b",
+        "index": 1,
+        "kind": "raw-without-cell-deps",
+        "pc": 82584,
+        "return": 78548
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1241269,
+    "cycles": 1442944,
+    "exit": 0,
+    "instructions": 20369,
+    "label": "close",
+    "lock": "0x43c65f28cfd18fe9292f70f947eb1cd6877e4d057ff371b3a2ef488399af1de8",
+    "observed": {
+      "blank": {
+        "attempts": 1,
+        "cycles": 223161,
+        "exit": 23,
+        "packed": "0x6501439c54f074ebc41a256e700f8fa2c33809f2832fc18bb6daa541cfe50064",
+        "signing": {
+          "bytes": 217,
+          "descriptor": "830a44e582e4f5bffa09bc44e642d574175651d6ee0be2259cfd44c174e6e93d",
+          "digest": "0xd049da2ec2184dae00f4c796fbcb9dc3712b3d6e779d6b8f125ede500defde7b",
+          "entry": 82584,
+          "reads": 3,
+          "resume": 78548,
+          "site": 1
+        }
+      },
+      "malformed": {
+        "attempts": 0,
+        "cycles": 16861,
+        "exit": 14,
+        "packed": "0x0d1947dfbfb7aad0641101b3265b4206483725ad6478e0a62009880bfefbb543"
+      },
+      "signed": {
+        "attempts": 1,
+        "cycles": 1442944,
+        "exit": 0,
+        "packed": "0xe6691d92063adaa5f4c5852f47d5b9b8130c961f07d86b55d2f18ff48625f878",
+        "signing": {
+          "bytes": 217,
+          "descriptor": "830a44e582e4f5bffa09bc44e642d574175651d6ee0be2259cfd44c174e6e93d",
+          "digest": "0xd049da2ec2184dae00f4c796fbcb9dc3712b3d6e779d6b8f125ede500defde7b",
+          "entry": 82584,
+          "reads": 3,
+          "resume": 78548,
+          "site": 1
+        }
+      }
+    },
+    "packed": "0xe6691d92063adaa5f4c5852f47d5b9b8130c961f07d86b55d2f18ff48625f878",
+    "parent_instruction_cycles": 50496,
+    "parent_stack_bytes": 6800,
+    "parent_sync_cycles": 101789,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 49390,
+    "syscalls": {
+      "2051": 3,
+      "2074": 4,
+      "2081": 18,
+      "2083": 1,
+      "2601": 1,
+      "2602": 1,
+      "93": 1
+    },
+    "transaction": "0xb4f8eeb91f22600476bc680a9dcd67c37390cc2f62fef52606f3d793ef32c56f"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xba47deedd21588f00936b5635451aea056f23fa77710355da990b03aef9e061d",
+        "index": 0,
+        "kind": "packed",
+        "lengths": [
+          97,
+          11
+        ],
+        "offsets": [
+          182,
+          287
+        ],
+        "pc": 79768,
+        "prefix": "0x",
+        "return": 68808,
+        "suffix": "0x00557308db97bf2bea3daca03c0ba111b381f9410000000100e803a0000000000000002b"
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1243858,
+    "cycles": 1446575,
+    "exit": 0,
+    "instructions": 19946,
+    "label": "revoked",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": {
+      "blank": {
+        "attempts": 1,
+        "cycles": 1181843,
+        "exit": 23,
+        "packed": "0xb6599485c3045730c39f70496816c89599f8aab73799e7e1ce9666acd9d1c878",
+        "signing": {
+          "bytes": 108,
+          "descriptor": "ffbb606601a5613b77f790fa7de728299adb9a924577210afc5c2e9b4f579d05",
+          "digest": "0xba47deedd21588f00936b5635451aea056f23fa77710355da990b03aef9e061d",
+          "entry": 79768,
+          "reads": 3,
+          "resume": 68808,
+          "site": 0
+        }
+      },
+      "malformed": {
+        "attempts": 0,
+        "cycles": 16852,
+        "exit": 14,
+        "packed": "0x159603e6f17efed610a24bcf310fab259ec47bd049f21349b64f99be4190a996"
+      },
+      "signed": {
+        "attempts": 1,
+        "cycles": 1446575,
+        "exit": 0,
+        "packed": "0x6249d30c4a74fcd60910add043c796da1b682348916ae8ce24e1a8b8eb5ef7ee",
+        "signing": {
+          "bytes": 108,
+          "descriptor": "ffbb606601a5613b77f790fa7de728299adb9a924577210afc5c2e9b4f579d05",
+          "digest": "0xba47deedd21588f00936b5635451aea056f23fa77710355da990b03aef9e061d",
+          "entry": 79768,
+          "reads": 3,
+          "resume": 68808,
+          "site": 0
+        }
+      }
+    },
+    "packed": "0x6249d30c4a74fcd60910add043c796da1b682348916ae8ce24e1a8b8eb5ef7ee",
+    "parent_instruction_cycles": 51560,
+    "parent_stack_bytes": 14448,
+    "parent_sync_cycles": 101751,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 49406,
+    "syscalls": {
+      "2051": 10,
+      "2074": 3,
+      "2081": 14,
+      "2601": 1,
+      "2602": 1,
+      "93": 1
+    },
+    "transaction": "0xaa062e1f76a8cbd9c4bc8cddc84e6b0a9dff7a8a4fee9395b5c1f4d633d1922c"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 6544,
+    "exit": 7,
+    "instructions": 323,
+    "label": "funding header",
+    "lock": "0xf3f3b9ddc7ad8f31fddc35f61d27461a8018e213f6a0a7de72c2dfc0d607346b",
+    "observed": null,
+    "packed": "0x2eaf26482afe0274b4183123ed9709e8b098cf1caa74d4225dc023f5fa9b6e60",
+    "parent_instruction_cycles": 3090,
+    "parent_stack_bytes": 3328,
+    "parent_sync_cycles": 30,
+    "program": "7fd1e8b9c6a482704790d289cf6e9d0f71c3564215725d3022b408b5b4e603df",
+    "scheduler_and_loading": 3424,
+    "syscalls": {
+      "2074": 2,
+      "2081": 2,
+      "93": 1
+    },
+    "transaction": "0x3a512768ee1696953fa3601d9b9c83f416b14490704e736defbd6886a14df03b"
+  },
+  {
+    "calls": [
+      {
+        "digest": "0xa060a9045ea2695cc6466ce77ae3ae6266f43d16361b74ce5359572f40e127ab",
+        "index": 0,
+        "kind": "raw-without-cell-deps",
+        "pc": 68800,
+        "return": 66996
+      }
+    ],
+    "child_instruction_and_sync_cycles": 1249057,
+    "cycles": 1401144,
+    "exit": 110,
+    "instructions": 16269,
+    "label": "funding signature",
+    "lock": "0xf3f3b9ddc7ad8f31fddc35f61d27461a8018e213f6a0a7de72c2dfc0d607346b",
+    "observed": null,
+    "packed": "0x3ca16e787fff9996f7e9da71236488c434cf5b155604d203ba83caf1c3c2a0c6",
+    "parent_instruction_cycles": 37032,
+    "parent_stack_bytes": 3856,
+    "parent_sync_cycles": 165,
+    "program": "7fd1e8b9c6a482704790d289cf6e9d0f71c3564215725d3022b408b5b4e603df",
+    "scheduler_and_loading": 114890,
+    "syscalls": {
+      "2043": 1,
+      "2051": 3,
+      "2074": 3,
+      "2081": 9
+    },
+    "transaction": "0x3a512768ee1696953fa3601d9b9c83f416b14490704e736defbd6886a14df03b"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 35721,
+    "exit": 6,
+    "instructions": 6108,
+    "label": "zero relative delay",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": null,
+    "packed": "0xd5e481a594c212a1ad8cb59a8b0ace3ce7d32306f0ddd2c8c3b1eb6d2cddd0bf",
+    "parent_instruction_cycles": 22605,
+    "parent_stack_bytes": 4992,
+    "parent_sync_cycles": 176,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 12940,
+    "syscalls": {
+      "2074": 4,
+      "2081": 17,
+      "2083": 2,
+      "93": 1
+    },
+    "transaction": "0xfbfaf0faa75184a84a8b1d02004cc0595650a873abadc1207c7518f5a75b211e"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 21898,
+    "exit": 15,
+    "instructions": 2978,
+    "label": "settlement hash",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": null,
+    "packed": "0x11ee84a437160d390ac4d31e6fe80dec7a0a2371db6e526648202190d4c0a60c",
+    "parent_instruction_cycles": 8863,
+    "parent_stack_bytes": 4976,
+    "parent_sync_cycles": 95,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 12940,
+    "syscalls": {
+      "2074": 4,
+      "2081": 4,
+      "93": 1
+    },
+    "transaction": "0x988180639c482e562bf00a9ddb142d0ced1c2ebfae6e3da2ec59e83edfb4cd03"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 67444,
+    "exit": 19,
+    "instructions": 20455,
+    "label": "stale successor",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": null,
+    "packed": "0xca99fb636ae57f521b8fbacac05fad38e2cca7536b98d1eea15f8f80907866e2",
+    "parent_instruction_cycles": 54192,
+    "parent_stack_bytes": 11280,
+    "parent_sync_cycles": 312,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 12940,
+    "syscalls": {
+      "2074": 7,
+      "2081": 20,
+      "2083": 2,
+      "93": 1
+    },
+    "transaction": "0x36785d21301c1ffc1ffa2d4021ade9a3687e4e1bc7b7e273197fcf5ffb45d47a"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 71648,
+    "exit": 18,
+    "instructions": 21788,
+    "label": "short successor",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": null,
+    "packed": "0x6e5acb9ad57798ee8e871da97eb3d93249ba570d27528922c33ac7712748063a",
+    "parent_instruction_cycles": 58394,
+    "parent_stack_bytes": 11280,
+    "parent_sync_cycles": 314,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 12940,
+    "syscalls": {
+      "2074": 7,
+      "2081": 23,
+      "2083": 2,
+      "93": 1
+    },
+    "transaction": "0x9aed3b7db3fcd54d8ef7eeb95992e91f942912b253f456dd9a31dca0424f0aa2"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 17107,
+    "exit": 14,
+    "instructions": 584,
+    "label": "final header",
+    "lock": "0x43c65f28cfd18fe9292f70f947eb1cd6877e4d057ff371b3a2ef488399af1de8",
+    "observed": null,
+    "packed": "0xa37f6da44ac19d1c0ca3fac35a50c6eae1b62a0f5c9ef12b9141f8f7daf10ebb",
+    "parent_instruction_cycles": 4097,
+    "parent_stack_bytes": 4544,
+    "parent_sync_cycles": 70,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 12940,
+    "syscalls": {
+      "2074": 2,
+      "2081": 3,
+      "93": 1
+    },
+    "transaction": "0xb4f8eeb91f22600476bc680a9dcd67c37390cc2f62fef52606f3d793ef32c56f"
+  },
+  {
+    "calls": [],
+    "child_instruction_and_sync_cycles": 0,
+    "cycles": 20350,
+    "exit": 17,
+    "instructions": 1665,
+    "label": "older version",
+    "lock": "0xc59f2a10d2de892da208da3a76af645d8d1289a307600b04e45bc1190467e7d8",
+    "observed": null,
+    "packed": "0xebb5cadab51c3389a30c9879be9795aa351aaed4d06627f6732eb87808cddff4",
+    "parent_instruction_cycles": 7341,
+    "parent_stack_bytes": 7664,
+    "parent_sync_cycles": 69,
+    "program": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "scheduler_and_loading": 12940,
+    "syscalls": {
+      "2074": 3,
+      "2081": 4,
+      "93": 1
+    },
+    "transaction": "0xaa062e1f76a8cbd9c4bc8cddc84e6b0a9dff7a8a4fee9395b5c1f4d633d1922c"
+  }
+]
