@@ -1,12 +1,32 @@
 module fiber::commitment;
 
-// Script args follow the 53-byte Molecule Script prefix.
-private const ARG: u64 = 53;
-private const PARTIES: u64 = 72;
-private const REMOTE: u64 = 254;
-private const LOCAL: u64 = 255;
+error CommitmentError {
+    MultipleInputs = 5,
+    InvalidSince = 6,
+    InvalidUnlockType = 7,
+    InvalidWithPreimageFlag = 8,
+    InvalidSettlementCount = 9,
+    InvalidExpiry = 11,
+    ArgsLenError = 12,
+    WitnessLenError = 13,
+    EmptyWitnessArgsError = 14,
+    WitnessHashError = 15,
+    InvalidRevocationVersion = 17,
+    OutputCapacityError = 18,
+    OutputLockError = 19,
+    OutputTypeError = 20,
+    OutputUdtAmountError = 21,
+    PreimageError = 22,
+    AuthError = 23,
+}
 
-private fn auth_index() -> u64 {
+// Script args follow the 53-byte Molecule Script prefix.
+const ARG: u64 = 53;
+const PARTIES: u64 = 72;
+const REMOTE: u64 = 254;
+const LOCAL: u64 = 255;
+
+fn auth_index() -> u64 {
     let auth = Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72");
     let n = ckb::cell_count(source::cell_dep(0));
     for i in 0..n {
@@ -15,7 +35,7 @@ private fn auth_index() -> u64 {
     return n;
 }
 
-private fn delay() -> u64 {
+fn delay() -> u64 {
     let mut value: u64 = 0;
     for i in 0..8 {
         value = value * 256 + ckb::cell_lock_u8(source::group_input(0), ARG + 27 - i);
@@ -25,7 +45,7 @@ private fn delay() -> u64 {
 
 // Match ckb-std epoch comparison, including zero-length normalization and
 // the upstream scale factor when a fractional HTLC delay exceeds 1800.
-private fn mature(part: u64) -> bool {
+fn mature(part: u64) -> bool {
     let cell = source::group_input(0);
     if ckb::cell_lock_u8(cell, ARG + 56) != 0 { return true; }
     let actual = ckb::input_since_at(cell);
@@ -55,7 +75,7 @@ private fn mature(part: u64) -> bool {
     return ((actual >> 24) & 65535) * length >= index * blocks;
 }
 
-private fn timestamp() -> u64 {
+fn timestamp() -> u64 {
     let n = ckb::cell_count(source::input(0));
     for i in 0..n {
         let since = ckb::input_since_at(source::input(i));
@@ -66,13 +86,13 @@ private fn timestamp() -> u64 {
 
 // Revocation signs the first serialized output and its Molecule Bytes,
 // followed by the aggregate key hash, delay and big-endian new version.
-private fn revoke() -> u64 {
+fn revoke() -> u64 {
     let w = source::group_input(0);
-    if witness::size(w) != 121 { return 13; }
+    require witness::size(w) == 121 else CommitmentError::WitnessLenError;
     for i in 0..8 {
         let old = ckb::cell_lock_u8(w, ARG + 28 + i);
         let next = witness::byte(w, 17 + i);
-        if old > next { return 17; }
+        require old <= next else CommitmentError::InvalidRevocationVersion;
         if old < next { break; }
     }
     let raw = ckb::transaction_u32_le(4);
@@ -80,32 +100,33 @@ private fn revoke() -> u64 {
     let data = raw + ckb::transaction_u32_le(raw + 24);
     let output_start = outputs + ckb::transaction_u32_le(outputs + 4);
     let data_start = data + ckb::transaction_u32_le(data + 4);
-    let offsets: Vec<u64> = [output_start, data_start];
-    let lengths: Vec<u64> = [ckb::transaction_u32_le(output_start), ckb::transaction_u32_le(data_start) + 4];
-    let prefix: Vec<u8> = [];
     let mut suffix: Vec<u8> = Vec::new();
     for i in 0..28 { suffix.push(ckb::cell_lock_u8(w, ARG + i) as u8); }
     for i in 0..8 { suffix.push(witness::byte(w, 17 + i) as u8); }
-    let digest = ckb::transaction_blake2b_gather(offsets, lengths, prefix, suffix).0;
+    let digest = ckb::transaction_blake2b_gather(
+        [(output_start, ckb::transaction_u32_le(output_start)),
+         (data_start, ckb::transaction_u32_le(data_start) + 4)],
+        b"", suffix,
+    ).0;
     let mut payload: Vec<u8> = Vec::new();
     payload.push(7 as u8);
     for i in 25..121 { payload.push(witness::byte(w, i) as u8); }
-    for i in 0..32 { payload.push(digest[i]); }
+    payload.extend_from_slice(digest);
     for i in 0..20 { payload.push(ckb::cell_lock_u8(w, ARG + i) as u8); }
     let selected = auth_index();
-    if selected == ckb::cell_count(source::cell_dep(0)) { return 23; }
-    ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 96, 32, 20);
+    require selected != ckb::cell_count(source::cell_dep(0)) else CommitmentError::AuthError;
+    require ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 96, 32, 20) else CommitmentError::AuthError;
     return 0;
 }
 
-private fn amount_at(offset: u64) -> u128 {
+fn amount_at(offset: u64) -> u128 {
     let w = source::group_input(0);
     let low = witness::u64_le(w, offset) as u128;
     let high = witness::u64_le(w, offset + 8) as u128;
     return high * 4294967296 * 4294967296 + low;
 }
 
-private fn preimage(entry: u64, width: u64, unlock: u64) -> bool {
+fn preimage(entry: u64, width: u64, unlock: u64) -> bool {
     let w = source::group_input(0);
     let mut size: u64 = 0;
     if witness::byte(w, unlock + 1) == 1 { size = 32; }
@@ -125,76 +146,76 @@ private fn preimage(entry: u64, width: u64, unlock: u64) -> bool {
     return true;
 }
 
-private fn authenticate(unlock: u64, key: u64, selected: u64, digest: Hash) -> u64 {
+fn authenticate(unlock: u64, key: u64, selected: u64, digest: Hash) -> u64 {
     let w = source::group_input(0);
     let mut payload: Vec<u8> = Vec::new();
     payload.push(0 as u8);
     for i in 0..65 { payload.push(witness::byte(w, unlock + 2 + i) as u8); }
     let message = digest.0;
-    for i in 0..32 { payload.push(message[i]); }
+    payload.extend_from_slice(message);
     for i in 0..20 { payload.push(witness::byte(w, key + i) as u8); }
-    ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 65, 32, 20);
+    require ckb::trusted_spawn_wait_cell_dep_hex4(selected, Hash::from_bytes(b"\x24\xcb\xc0\x57\x6a\xfd\x0b\xb1\xe7\x38\x71\x36\x3d\x47\x24\xd5\xa0\x9f\x42\x8c\x16\x09\x0a\x0f\x2c\xb7\x1d\xe6\xa4\x22\x13\x72"), payload, 1, 65, 32, 20) else CommitmentError::AuthError;
     return 0;
 }
 
-private fn successor(expected: Hash, value: u128, party: bool) -> u64 {
+fn successor(expected: Hash, value: u128, party: bool) -> u64 {
     let before = source::group_input(0);
     let after = source::output(0);
     let size = ckb::cell_lock_size(before);
-    if ckb::cell_lock_size(after) != size { return 19; }
+    require ckb::cell_lock_size(after) == size else CommitmentError::OutputLockError;
     // Includes code hash, hash type, args length and the first 36 argument bytes.
     for i in 16..89 {
-        if ckb::cell_lock_u8(before, i) != ckb::cell_lock_u8(after, i) { return 19; }
+        require ckb::cell_lock_u8(before, i) == ckb::cell_lock_u8(after, i) else CommitmentError::OutputLockError;
     }
     let hash = expected.0;
     for i in 0..20 {
-        if ckb::cell_lock_u8(after, ARG + 36 + i) != hash[i] as u64 { return 19; }
+        require ckb::cell_lock_u8(after, ARG + 36 + i) == hash[i] as u64 else CommitmentError::OutputLockError;
     }
-    if ckb::cell_lock_u8(after, ARG + 56) != 1 { return 19; }
-    if size == 111 && ckb::cell_lock_u8(after, ARG + 57) != 1 { return 19; }
+    require ckb::cell_lock_u8(after, ARG + 56) == 1 else CommitmentError::OutputLockError;
+    require size != 111 || ckb::cell_lock_u8(after, ARG + 57) == 1 else CommitmentError::OutputLockError;
     if ckb::cell_has_type(before) {
-        if !party && ckb::cell_capacity(before) != ckb::cell_capacity(after) { return 18; }
-        if !ckb::cell_has_type(after) { return 20; }
-        if ckb::cell_type_hash(before) != ckb::cell_type_hash(after) { return 20; }
-        if ckb::cell_data_size(after) < 16 { return 21; }
+        require party || ckb::cell_capacity(before) == ckb::cell_capacity(after) else CommitmentError::OutputCapacityError;
+        require ckb::cell_has_type(after) else CommitmentError::OutputTypeError;
+        require ckb::cell_type_hash(before) == ckb::cell_type_hash(after) else CommitmentError::OutputTypeError;
+        require ckb::cell_data_size(after) >= 16 else CommitmentError::OutputUdtAmountError;
         let high = ckb::cell_data_u64_le(after, 8) as u128;
         let low = ckb::cell_data_u64_le(after, 0) as u128;
-        if high * 4294967296 * 4294967296 + low != value { return 21; }
+        require high * 4294967296 * 4294967296 + low == value else CommitmentError::OutputUdtAmountError;
     } else {
-        if ckb::cell_has_type(after) { return 20; }
-        if ckb::cell_capacity(after) as u128 != value { return 18; }
+        require !ckb::cell_has_type(after) else CommitmentError::OutputTypeError;
+        require ckb::cell_capacity(after) as u128 == value else CommitmentError::OutputCapacityError;
     }
     return 0;
 }
 
-private fn validate() -> u64 {
+fn validate() -> u64 {
     let w = source::group_input(0);
-    if ckb::cell_count(w) != 1 { return 5; }
+    require ckb::cell_count(w) == 1 else CommitmentError::MultipleInputs;
     let size = ckb::cell_lock_size(w);
     let mut width: u64 = 20;
     if size == 111 {
-        if ckb::cell_lock_u8(w, ARG + 57) != 1 { return 12; }
+        require ckb::cell_lock_u8(w, ARG + 57) == 1 else CommitmentError::ArgsLenError;
         width = 32;
     } else {
-        if size != 110 { return 12; }
+        require size == 110 else CommitmentError::ArgsLenError;
     }
     let n = witness::size(w);
-    if n < 17 { return 13; }
+    require n >= 17 else CommitmentError::WitnessLenError;
     for i in 0..4 {
-        if witness::u32_le(w, i * 4) != 16 { return 14; }
+        require witness::u32_le(w, i * 4) == 16 else CommitmentError::EmptyWitnessArgsError;
     }
     if witness::byte(w, 16) == 0 { return revoke(); }
-    if n < 18 { return 13; }
+    require n >= 18 else CommitmentError::WitnessLenError;
     let pending = witness::byte(w, 17);
     let stride = 65 + width;
     let parties = 18 + stride * pending;
     let end = parties + PARTIES;
-    if n < end { return 13; }
+    require n >= end else CommitmentError::WitnessLenError;
     let original = witness::blake2b_span(w, 17, end - 17).0;
     for i in 0..20 {
-        if ckb::cell_lock_u8(w, ARG + 36 + i) != original[i] as u64 { return 15; }
+        require ckb::cell_lock_u8(w, ARG + 36 + i) == original[i] as u64 else CommitmentError::WitnessHashError;
     }
-    if n == end { return 9; }
+    require n != end else CommitmentError::InvalidSettlementCount;
 
     // Validate the complete unlock stream. The reference uses byte 16 only
     // to select the branch, then walks records up to the end of the witness.
@@ -202,19 +223,19 @@ private fn validate() -> u64 {
     let mut records: u64 = 0;
     for i in 0..((n - end) / 67 + 1) {
         if cursor == n { break; }
-        if cursor + 67 > n { return 13; }
+        require cursor + 67 <= n else CommitmentError::WitnessLenError;
         let tag = witness::byte(w, cursor);
-        if tag >= pending && tag < REMOTE { return 7; }
+        require tag < pending || tag >= REMOTE else CommitmentError::InvalidUnlockType;
         let flag = witness::byte(w, cursor + 1);
-        if flag > 1 { return 8; }
+        require flag <= 1 else CommitmentError::InvalidWithPreimageFlag;
         cursor += 67 + flag * 32;
-        if cursor > n { return 13; }
+        require cursor <= n else CommitmentError::WitnessLenError;
         records += 1;
     }
-    if cursor != n { return 13; }
+    require cursor == n else CommitmentError::WitnessLenError;
     let mut value = ckb::cell_capacity(w) as u128;
     if ckb::cell_has_type(w) {
-        if ckb::cell_data_size(w) < 16 { return 21; }
+        require ckb::cell_data_size(w) >= 16 else CommitmentError::OutputUdtAmountError;
         let high = ckb::cell_data_u64_le(w, 8) as u128;
         value = high * 4294967296 * 4294967296 + ckb::cell_data_u64_le(w, 0) as u128;
     }
@@ -227,13 +248,13 @@ private fn validate() -> u64 {
         if cursor < n && witness::byte(w, cursor) == i {
             let entry = 18 + i * stride;
             if expiry == 0 {
-                if !mature(1) { return 6; }
-                if !preimage(entry, width, cursor) { return 22; }
+                require mature(1) else CommitmentError::InvalidSince;
+                require preimage(entry, width, cursor) else CommitmentError::PreimageError;
             } else {
-                if !mature(2) { return 6; }
+                require mature(2) else CommitmentError::InvalidSince;
                 let minimum = witness::u64_le(w, entry + stride - 8);
-                if minimum >> 61 != 2 { return 11; }
-                if (expiry & 0x00ffffffffffffff) < (minimum & 0x00ffffffffffffff) { return 11; }
+                require minimum >> 61 == 2 else CommitmentError::InvalidExpiry;
+                require (expiry & 0x00ffffffffffffff) >= (minimum & 0x00ffffffffffffff) else CommitmentError::InvalidExpiry;
             }
             let amount = amount_at(entry + 1);
             if amount >= value { value = 0; } else { value = value - amount; }
@@ -246,13 +267,13 @@ private fn validate() -> u64 {
             keep.push(1 as u8);
         }
     }
-    if records > 1 { return 9; }
+    require records <= 1 else CommitmentError::InvalidSettlementCount;
     let mut settled: u64 = 0;
     let mut complete = false;
     if records == 1 {
         settled = witness::byte(w, cursor);
-        if settled != REMOTE && settled != LOCAL { return 7; }
-        if !mature(3) { return 6; }
+        require settled == REMOTE || settled == LOCAL else CommitmentError::InvalidUnlockType;
+        require mature(3) else CommitmentError::InvalidSince;
         let mut key = parties;
         let mut other = parties + 36;
         if settled == LOCAL { key = parties + 36; other = parties; }
@@ -283,7 +304,7 @@ private fn validate() -> u64 {
     // The reference validates the successor before launching any auth child.
     // Replay the checked record offsets in order without materializing signatures.
     let selected = auth_index();
-    if selected == ckb::cell_count(source::cell_dep(0)) { return 23; }
+    require selected != ckb::cell_count(source::cell_dep(0)) else CommitmentError::AuthError;
     let digest = ckb::raw_transaction_hash_without_cell_deps();
     cursor = end;
     for i in 0..total {
@@ -303,11 +324,11 @@ private fn validate() -> u64 {
     return 0;
 }
 
-public lock unlock() {
+pub lock unlock() {
     validate() == 0
 }
 
 // Diagnostic entry only. Its metadata selects a Type group.
-public action diagnostic() -> u64 {
+pub action diagnostic() -> u64 {
     return validate();
 }

@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 const read = file => JSON.parse(readFileSync(file, 'utf8'))
 const [option] = process.argv.slice(2)
 assert.ok([undefined, '--records-only'].includes(option))
-const saved = read('research/failure-abi/signed.json')
+const saved = read('docs/signed.json')
 const evidence = read('research/mixed-bundle/evidence.json')
 const channel = saved.cellscript
 const reversed = structuredClone(channel.funded.tx)
@@ -54,8 +54,8 @@ for (const [i, [stage, size, len, family, domain]] of [
   if (option === '--records-only') continue
   const dir = `target/mixed-review/${family}`
   const meta = read(`${dir}/metadata.json`)
-  assert.equal(meta.runtime.proof_plan.length, code === 3 ? 29 : 140)
-  assert.equal(meta.metadata_schema_version, 80)
+  assert.equal(meta.runtime.proof_plan.length, code === 3 ? 30 : 142)
+  assert.equal(meta.metadata_schema_version, 81)
   if (family === 'funding') {
     const [access] = meta.runtime.ckb_runtime_accesses.filter(r => r.syscall === 'EXEC')
     assert.deepEqual(access.provenance.index, {kind:'dynamic', binding:'selected'})

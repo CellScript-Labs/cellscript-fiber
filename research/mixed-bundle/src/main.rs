@@ -33,7 +33,7 @@ fn write(path: &Path, data: &Value) {
 }
 fn freeze(path: &Path, network: &Value, package: &str) {
     fs::create_dir_all(path.join("src")).unwrap();
-    fs::copy(format!("research/failure-abi/source/{package}/src/main.cell"), path.join("src/main.cell")).unwrap();
+    fs::copy(format!("{package}/src/main.cell"), path.join("src/main.cell")).unwrap();
     let genesis = network["genesis_hash"].as_str().unwrap();
     let manifest = fs::read_to_string(format!("{package}/Cell.toml")).unwrap();
     fs::write(
@@ -52,7 +52,7 @@ fn freeze(path: &Path, network: &Value, package: &str) {
 }
 
 fn main() {
-    let saved: Value = serde_json::from_slice(&fs::read("research/failure-abi/signed.json").unwrap()).unwrap();
+    let saved: Value = serde_json::from_slice(&fs::read("docs/signed.json").unwrap()).unwrap();
     let network = json!({"chain_id":"ckb_integration_test","genesis_hash":saved["genesis"]});
     let auth = fs::read(".deps/fiber/deps/auth").unwrap();
     assert_eq!(hash(&auth), saved["code_hashes"][0]);
@@ -82,6 +82,7 @@ fn compile(work: &Path, package: &str, code: usize, network: &Value, saved: &Val
     let module = compile_ordinary_module(root, "dev", Default::default(), entry.clone()).unwrap();
     let independent = compile_module(root, "dev", Default::default(), entry).unwrap();
     let [elf, metadata, record, map] = independent.bundle();
+    assert_eq!(elf, fs::read(format!("target/artifacts/{package}.elf")).unwrap());
     assert_eq!(hash(elf), saved["code_hashes"][code]);
     assert_eq!(module.artifact(), elf);
     assert_eq!(format!("0x{}", hex::encode(Sha256::digest(elf))), saved["sha256"][code]);

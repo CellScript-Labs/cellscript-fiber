@@ -1,5 +1,7 @@
 # Fiber Scripts evidence · 2026-12-12
 
+> Historical study at the [earlier revision](https://github.com/CellScript-Labs/cellscript-fiber/blob/73123c2e2067aaf7d9c86a20b47bb68da82c67d9/docs/EQUIVALENCE.md). Use the [default measurements and signed replay](DEFAULT.md) for the current build.
+
 ## Reference and coverage
 
 [Upstream revision](https://github.com/nervosnetwork/fiber-scripts/tree/6bfcebfb62f2eee2af2cec881eaa795595268c58) · [Entry source](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs) · [Entry history](https://github.com/nervosnetwork/fiber-scripts/commits/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs)

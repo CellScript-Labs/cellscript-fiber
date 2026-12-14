@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+**[0.40 default build](docs/DEFAULT.md)** · 52 paired numeric exits match, including 29 rejections. [Signed SDK replay](research/mixed-bundle/)
+
 [Reserved raw witness signatures](research/raw-session/) · Both signing sessions reconstruct five channel spends per development chain and preserve every byte before each signature.
 
 [Checked funding, settlement and revocation](research/execution-review/) · Both SDKs match three admitted call locations before and after signing.
@@ -14,7 +16,7 @@
 
 **[Frame allocation and verifier costs](research/function-frames/)** · All 52 exits hold across two compiler builds. Seven group cycle increases are split by VM generation.
 
-**Experimental research at the original compiler pin.** The native funding and commitment Locks match all 52 paired verdicts. **26 rejection codes differ.** Only 7 of 19 unmodified upstream tests pass with the native Locks. Do not use these artifacts to control funds.
+**Experimental research.** The native funding and commitment Locks match all 52 paired verdicts. All 29 rejection codes match. Both Locks pass all 19 upstream tests. Do not use these artifacts to control funds.
 
 | Reference | Identity |
 | --- | --- |
@@ -22,7 +24,7 @@
 | Original authors | Nervos Network, including quake, Quake Wang and jjy · [Full upstream history](https://github.com/nervosnetwork/fiber-scripts/commits/6bfcebfb62f2eee2af2cec881eaa795595268c58) |
 | Upstream license | No repository-wide license found at this pin |
 | New implementation | [MIT](LICENSE) · [Attribution and scope](NOTICE.md) |
-| Compiler | [CellScript `1f465296`](https://github.com/CellScript-Labs/CellScript/commit/1f465296582894c0269e890a6fd05c8f9fc1e1b8), Edition 2027, authoring v14 |
+| Compiler | [CellScript `246a0694`](https://github.com/CellScript-Labs/CellScript/commit/246a0694582619ed54f2f2d2f53d1fc730713fe9), Edition 2027, authoring v16 |
 
 ## Maintainer Invitation
 
@@ -36,7 +38,7 @@ Until such an arrangement is established, this repository remains an independent
 
 ## 0.40 Failure ABI trial
 
-The mapped Fiber native Locks matched **52/52 verdicts and numeric exits** in the original paired corpus. All 29 rejections agreed, up from 3/29 on the historical translation. See the [separate source, signed node trials, costs and replay instructions](research/failure-abi/README.md). The default build and the results below retain the original compiler pin.
+The mapped Fiber native Locks matched **52/52 verdicts and numeric exits** in the original paired corpus. All 29 rejections agreed, up from 3/29 on the historical translation. See the [separate source, signed node trials, costs and replay instructions](research/failure-abi/README.md). The default build now uses these errors.
 
 ## What runs today
 
@@ -44,20 +46,22 @@ The mapped Fiber native Locks matched **52/52 verdicts and numeric exits** in th
 
 [Funding](funding/src/main.cell) validates the raw envelope, computes the channel signing digest and replaces its VM with the pinned Schnorr verifier. [Commitment](commitment/src/main.cell) handles partial settlement, both payment hash layouts, expiry, typed amounts and revocation. It spawns and waits for the original auth verifier. A [local node trial](docs/SIGNED_NODE.md) exercises a two-party opening, two jointly signed commitments per implementation, a split payout and a revocation on each side.
 
-The native Locks return booleans. The [upstream suite](scripts/upstream.sh) checks specific error numbers, including inside successful lifecycle tests. A separate numeric diagnostic entry for each program passes 19 of 19 tests when substituted in that harness. It has Type-group metadata and is excluded from the signed node trial. [Review the distinction](docs/COMMITMENT.md) before interpreting those results.
+The [upstream suite](scripts/upstream.sh) checks the exact rejection codes of both deployed native Locks. The separate diagnostic entries remain isolated from signed trials.
 
 [Funding measurements](docs/FUNDING.md) · [Commitment measurements](docs/COMMITMENT.md) · [Evidence and limits](docs/EQUIVALENCE.md) · [CellScript feedback](CELLSCRIPT_FEEDBACK.md)
 
 ## Reproduce
+
+Use a full Git clone and Node 22.18 or newer with npm for the signed SDK replay.
 
 On Linux x86-64, install Git, Bash, Rust via rustup, Clang 16+ and LLVM tools and standard build tools. The first run needs network access.
 
 ```bash
 rustup toolchain install 1.97.1 --profile minimal
 rustup toolchain install 1.85.1 --profile minimal --component llvm-tools-preview --target riscv64imac-unknown-none-elf
-./scripts/check.sh
+./research/mixed-bundle/replay.sh
 ```
 
 The check builds the pinned sources, runs the original suite, compares the [funding](docs/funding.json) and [commitment](docs/commitments.json) fixtures, replays the earlier [framing probe](docs/measurements.json), runs the numeric diagnostic suite and verifies the saved signed transactions offline. All ELF, metadata, lowering records and source maps pass through the independent checker. No sibling workspace is required.
 
-Run `./scripts/upstream.sh native` after the check to reproduce the **failing** upstream numeric assertions directly. It returns the upstream failure status. Run `./scripts/node.sh` to repeat the check and create a fresh local chain. See [node prerequisites](docs/SIGNED_NODE.md) and [handover notes](docs/HANDOVER.md). No production replacement, channel migration or mainnet deployment is authorized.
+Run `./scripts/node.sh` to repeat the check and create a fresh local chain. See [node prerequisites](docs/SIGNED_NODE.md) and [handover notes](docs/HANDOVER.md). No production replacement, channel migration or mainnet deployment is authorized.

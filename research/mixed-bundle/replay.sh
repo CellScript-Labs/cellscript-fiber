@@ -3,15 +3,12 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 lab=research/mixed-bundle
-./scripts/prepare.sh
-if [[ ! -f .deps/fiber/build/release/funding-lock || ! -f .deps/fiber/build/release/commitment-lock ]]; then
-    ./scripts/reference.sh
-fi
-"$lab/prepare.sh" "$@"
+unset CARGO_TARGET_DIR
+"$lab/prepare.sh"
+"$lab/verify.sh"
 export CARGO_TARGET_DIR="$PWD/target/mixed-build"
 export SDK_CLI="$CARGO_TARGET_DIR/debug/examples/cellc"
-cargo build --locked --manifest-path "$lab/Cargo.toml" --example cellc
+cargo build --locked --manifest-path "$lab/Cargo.toml" --bins --example cellc
 cargo run --locked --manifest-path "$lab/Cargo.toml"
 cmp "$lab/evidence.json" target/mixed-review/evidence.json
 node "$lab/check.mjs"
-"$lab/verify.sh"

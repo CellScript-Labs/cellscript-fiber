@@ -1,5 +1,7 @@
 # Commitment Lock
 
+> Historical study at the [earlier revision](https://github.com/CellScript-Labs/cellscript-fiber/blob/73123c2e2067aaf7d9c86a20b47bb68da82c67d9/docs/COMMITMENT.md). Use the [default measurements and signed replay](DEFAULT.md) for the current build.
+
 A party may enforce the channel state after a delay, resolve pending payments with a preimage or expiry, or revoke a commitment using a jointly signed output. This [implementation](../commitment/src/main.cell) follows the [pinned Rust entry](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/commitment-lock/src/main.rs). The settlement flag dates to [8387efd0d](https://github.com/nervosnetwork/fiber-scripts/commit/8387efd0d). The [full payment hash change](https://github.com/nervosnetwork/fiber-scripts/commit/7d112d9c5) extended the legacy format. The [successor Type restriction](https://github.com/nervosnetwork/fiber-scripts/commit/e7e1c9ba5) is also part of this reference. These are upstream protocol decisions.
 
 ## Wire behavior

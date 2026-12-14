@@ -1,5 +1,7 @@
 # Witness handling and review
 
+> Historical study at the [earlier revision](https://github.com/CellScript-Labs/cellscript-fiber/blob/73123c2e2067aaf7d9c86a20b47bb68da82c67d9/docs/WITNESS.md). Use the [default measurements and signed replay](DEFAULT.md) for the current build.
+
 [Recorded layouts](witness.json) · [Executable checks](../tests/witness.rs) · [Signed transactions](SIGNED_NODE.md) · [Feedback](../CELLSCRIPT_FEEDBACK.md)
 
 ## This implementation

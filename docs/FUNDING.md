@@ -1,5 +1,7 @@
 # Funding Lock and external Schnorr verification
 
+> Historical study at the [earlier revision](https://github.com/CellScript-Labs/cellscript-fiber/blob/73123c2e2067aaf7d9c86a20b47bb68da82c67d9/docs/FUNDING.md). Use the [default measurements and signed replay](DEFAULT.md) for the current build.
+
 The [funding package](../funding/src/main.cell) implements the [upstream funding entry](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs). It admits one group input, requires the 16-byte empty WitnessArgs marker followed by a 32-byte x-only public key and a 64-byte signature, and uses the first 20 bytes of Script arguments as the expected key hash. The test includes trailing argument bytes. For a shorter argument the translation explicitly rejects. The reference's slice failure on short arguments is outside the tested exit contract.
 
 Following [ba2c0e3](https://github.com/nervosnetwork/fiber-scripts/commit/ba2c0e3), the signing digest is CKB Blake2b over the raw transaction with its CellDep vector replaced by an empty vector. The Lock locates the upstream auth program by data hash. It invokes EXEC with four hex arguments carrying algorithm 7, the 96-byte witness suffix, that digest and the expected key hash. A returning call cannot authorize a spend.

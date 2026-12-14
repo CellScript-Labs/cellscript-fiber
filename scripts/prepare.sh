@@ -21,3 +21,6 @@ checkout .deps/fiber https://github.com/nervosnetwork/fiber-scripts.git "$(cat u
 if [[ ${1:-} == --node ]]; then
   checkout .deps/ckb https://github.com/nervosnetwork/ckb.git "$(cat node/ckb.rev)"
 fi
+if [[ ${1:-} == --sdk ]]; then
+  checkout .deps/ckb-sdk-rust https://github.com/nervosnetwork/ckb-sdk-rust.git "$(cat research/mixed-bundle/sdk.rev)"
+fi

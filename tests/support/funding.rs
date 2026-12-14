@@ -108,11 +108,7 @@ fn compare_funding_programs() {
     use FundingCase::*;
     let result = cellscript::compile_path_with_executable_surface_policy(
         "funding",
-        cellscript::CompileOptions {
-            target: Some("riscv64-elf".into()),
-            target_profile: Some("ckb".into()),
-            ..Default::default()
-        },
+        cellscript::CompileOptions { target: Some("riscv64-elf".into()), target_profile: Some("ckb".into()), ..Default::default() },
         Some(cellscript::CompileEntryScope::Lock("unlock".into())),
         cellscript::ExecutableSurfacePolicy::DenyFailClosed,
     )
@@ -155,8 +151,7 @@ fn compare_funding_programs() {
         let b = measure(translated, &auth, case, exit == 0);
         let d = measure(&diagnostic, &auth, case, exit == 0);
         assert_eq!(d["exit"], exit);
-        let native_exit = if matches!(exit, 6..=8) { 5 } else { exit };
-        assert_eq!(b["exit"], native_exit);
+        assert_eq!(b["exit"], exit);
         assert_eq!(a["tx_bytes"], d["tx_bytes"]);
         if case != WrongDomain {
             assert_eq!(a["signing_digest"], d["signing_digest"]);

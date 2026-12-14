@@ -6,7 +6,8 @@ resolver_model = "single-package-coordinate-v1"
 edition = "2027"
 name = "fiber-commitment"
 version = "0.1.0"
-source_hash = "1220a32b6feaaa4b6686b695230b3dae2b28871d662ac91419dd10189379c378"
+source_hash = "bf7463e4fca49e614f4b1a7282c38031e9af29a9bd08ce4f2603b2dfd5bc686d"
+compiler_source_hash = "cc309fca646545dbf7e587134f7940c305652b63315de27827c02404f8cf2c61"
 compiler_requirement = "=0.33.0-alpha.2"
 resolver_compiler_version = "0.33.0-alpha.2"
 
@@ -14,3 +15,15 @@ resolver_compiler_version = "0.33.0-alpha.2"
 manifest_digest = "sha256:0047fdddec6ad85da534ce2b3917eca6978e6ed6dc0481d78e959babe20ba2ad"
 
 [dependencies]
+
+[package_build]
+edition = "2027"
+compatibility_profile_hash = "33fb381338e5b21ba3a3ab20600739766c8725e83da8e963ab7b5efe9ea261e0"
+compiler_version = "0.33.0-alpha.2"
+target_profile = "ckb"
+artifact_hash = "eb4d161c43485c07113ec65d5ba5bb383a6ef14877caf7b6a43186ce952c00c9"
+metadata_hash = "0284a5799f96e0d77340ee9e8b8fa407d06553d36345781933920a302cfea411"
+schema_hash = "44f4c69744d5f8c55d642062949dcae49bc4e7ef43d388c5a12f42b5633d163e"
+cell_data_codec_manifest_hash = "c7fce705f8b954839e8b0ebbf2d0b8dcea004dd88aea379ce3f86d0c51833e33"
+abi_hash = "0e980fa7e7a4272fdefcb9db34f126f9f9ae793a1248c585b3e694374b500c59"
+constraints_hash = "9a93b867b463ee85c45f2185438d4d3f83c19dbe9d9aead03a67e8000d183774"

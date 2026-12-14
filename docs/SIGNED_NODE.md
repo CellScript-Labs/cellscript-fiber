@@ -1,5 +1,7 @@
 # Signed Fiber channel transitions
 
+> Historical study at the [earlier revision](https://github.com/CellScript-Labs/cellscript-fiber/blob/73123c2e2067aaf7d9c86a20b47bb68da82c67d9/docs/SIGNED_NODE.md). Use the [default measurements and signed replay](DEFAULT.md) for the current build.
+
 Run `./scripts/check.sh` to replay the [saved public transactions](signed.json) without a node. To generate fresh evidence, install the [project prerequisites](../README.md), Rust 1.95.0, Clang, libclang, CMake and the CKB native build dependencies. Run `./scripts/node.sh`. It builds the pinned node unless `CKB_BIN` points to an existing matching executable. The launcher checks the reported version and revision prefix. Record the binary SHA-256 for every run. A matching version string alone cannot attest a binary.
 
 The [node revision](../node/ckb.rev) is [CKB 0.207.0](https://github.com/nervosnetwork/ckb/commit/f7fa4436737756f97a24e254f22c13a36316ecea). The retained run used SHA-256 `1324c336361f7293914cccd691ce9fe249a122b49a02800d82607a49c6f9644b`. Genesis is `0xb1308c5915db1ae2ed1511f83daf95224bbdef11e226d7054b5720b9efee90d5`. The harness only starts a disposable local integration chain. It creates fresh keys and nonce seeds in process. Neither private keys nor secret nonces are recorded.

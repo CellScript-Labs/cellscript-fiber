@@ -834,20 +834,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c3e64b0cc0439b12df2fa678eae89a1c56a529fd067a9115f7827f1fffd22b32"
 
 [[package]]
-name = "fiber-mixed-bundle"
-version = "0.1.0"
-dependencies = [
- "camino",
- "cellscript",
- "cellscript-ckb-adapter",
- "ckb-jsonrpc-types",
- "ckb-types",
- "hex",
- "serde_json",
- "sha2",
-]
-
-[[package]]
 name = "colorchoice"
 version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1137,6 +1123,20 @@ name = "fastrand"
 version = "2.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
+
+[[package]]
+name = "fiber-mixed-bundle"
+version = "0.1.0"
+dependencies = [
+ "camino",
+ "cellscript",
+ "cellscript-ckb-adapter",
+ "ckb-jsonrpc-types",
+ "ckb-types",
+ "hex",
+ "serde_json",
+ "sha2",
+]
 
 [[package]]
 name = "find-msvc-tools"

@@ -6,7 +6,8 @@ resolver_model = "single-package-coordinate-v1"
 edition = "2027"
 name = "fiber-funding"
 version = "0.1.0"
-source_hash = "8cbc5184a6a0979718adb89123bf5459baa0e560d13086e17dd4346d8b214589"
+source_hash = "5c99a1cb5a7ccf28e173c3cebdf4e91be6f95c555af161e5f11ccbe456e72641"
+compiler_source_hash = "bbf2d88719fe2df619b7c3fbc6896ce32373814b83f8205a2e7edd36d3ac491d"
 compiler_requirement = "=0.33.0-alpha.2"
 resolver_compiler_version = "0.33.0-alpha.2"
 
@@ -14,3 +15,15 @@ resolver_compiler_version = "0.33.0-alpha.2"
 manifest_digest = "sha256:fdc5ec74beeae4aca8a5c77471c89a0669db35146b84e9161cc8c94a3ab070c0"
 
 [dependencies]
+
+[package_build]
+edition = "2027"
+compatibility_profile_hash = "33fb381338e5b21ba3a3ab20600739766c8725e83da8e963ab7b5efe9ea261e0"
+compiler_version = "0.33.0-alpha.2"
+target_profile = "ckb"
+artifact_hash = "a6a0a2d8c3318ef1fd7addbde442415ef214817416eccf65ffdaeca794ebf239"
+metadata_hash = "4b427c2efc9420523f2b0b0abe2042e3d1a8f391fad313f4eb070c0ca821a9eb"
+schema_hash = "44f4c69744d5f8c55d642062949dcae49bc4e7ef43d388c5a12f42b5633d163e"
+cell_data_codec_manifest_hash = "eb00b35843b53fbcc2c291cbb87869e0517915997e80901ea5b4952b34f2815e"
+abi_hash = "ff4d265b1028ea54b6971a1ad9a43382a10926f235b561335dc9765c34b94ed5"
+constraints_hash = "f1695c5624321a59028f0d77e7a61ef13c5af75e07e29aa9f9bc804e414125a1"

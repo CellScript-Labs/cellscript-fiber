@@ -1,6 +1,6 @@
 # Fiber programs with external channel messages
 
-Both ProtocolBundle modes reproduce five [committed spends and one positive dry run](../failure-abi/signed.json) byte for byte. This is a replay of the [Failure ABI experiment](../failure-abi/). It uses its original [funding and commitment sources](../failure-abi/source/), the two trusted-verifier manifests in this repository and the [development compiler](compiler.rev). The newly compiled ELFs match the deployed SHA-256 and CKB data hashes. The original `ckb-auth` program remains external.
+Both ProtocolBundle modes reproduce five [committed spends and one positive dry run](../../docs/signed.json) byte for byte. It uses the [funding](../../funding/) and [commitment](../../commitment/) packages, the two trusted-verifier manifests in this repository and the [development compiler](compiler.rev). The newly compiled ELFs match the deployed SHA-256 and CKB data hashes. The original `ckb-auth` program remains external.
 
 | Transaction | Raw witness bytes | Signed bytes | Auth dependency index | Observed status |
 | --- | ---: | ---: | ---: | --- |
@@ -24,10 +24,10 @@ The two channel implementations have different code identities. The replay prese
 
 ## Reproduce
 
-Use the [project prerequisites](../../README.md#reproduce), Node 22.18 or later, a full Git clone with the [historical commit](../failure-abi/baseline.rev), and checkouts containing the [compiler](compiler.rev) and [SDK](sdk.rev) commits. The compiler revision may be unavailable on the public remote.
+Use a full clone, Node 22.18 or newer with npm and the [project prerequisites](../../README.md#reproduce). From the repository root, run
 
-```bash
-research/mixed-bundle/replay.sh /path/to/CellScript /path/to/ckb-sdk-rust
+```sh
+./research/mixed-bundle/replay.sh
 ```
 
-The script extracts pinned development dependencies into a separate target tree, uses the original upstream build when available, and checks both mode outputs and the receipt replay. Public CI runs `node research/mixed-bundle/check.mjs --records-only` on the saved evidence and the regular public-pin checks. These projections add no new transactions to the original verdict corpus.
+The [default build](../../docs/DEFAULT.md) uses the [compiler](compiler.rev) and [SDK](sdk.rev) pinned here. The replay regenerates and compares the checked transactions.

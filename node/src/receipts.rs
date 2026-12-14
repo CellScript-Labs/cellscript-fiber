@@ -174,7 +174,6 @@ fn verify_leg(ctx: &mut Vm, saved: &Value, codes: &[String], keys: [PublicKey; 2
     ];
     ensure!(controls.len() == cases.len());
     for (i, (label, step, exit)) in cases.into_iter().enumerate() {
-        let exit = if translated && i != 1 { 5 } else { exit };
         let row = &controls[i];
         let result = &row["result"];
         let code = &codes[start + if i < 2 { 1 } else { 2 }];

@@ -1,5 +1,9 @@
 # CellScript feedback · Fiber Scripts
 
+## Default build at [246a0694](compiler.rev)
+
+52 paired numeric exits match, including 29 rejections. See the [VM measurements and replay](docs/DEFAULT.md). The parent commitment frame is still expensive. Use the generation records to separate parent memory, external authentication and process replacement.
+
 ## High · A zero range in a raw witness needs a trusted writer
 
 At 41fb19f8 the [channel probes](research/execution-review/) could

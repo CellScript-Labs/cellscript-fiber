@@ -1,7 +1,7 @@
 module fiber::funding_envelope;
 
 // Exercise the funding witness envelope before the external Schnorr verifier.
-action verify() {
+pub action verify() {
     let first = source::group_input(0);
     require ckb::cell_count(first) == 1;
     require witness::size(first) == 112;

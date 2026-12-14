@@ -67,7 +67,6 @@ pub fn run(
     };
     let mut rejected = vec![];
     let mut reject = |name: &str, tx: Value, code: &str, exit: i64| -> Result<()> {
-        let exit = if translated && exit != 110 { 5 } else { exit };
         let result = net.dry_run_rejects(&tx, name, Some("Inputs[0].Lock"), Some(code), Some(exit))?;
         rejected.push(json!({"tx":tx,"result":result}));
         Ok(())
