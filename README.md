@@ -1,5 +1,7 @@
 # Fiber Scripts in CellScript
 
+[Signed replay on 0.40](research/checked-v17/) covers 5 entries and 351 proof records in each admission mode. Both modes passed 36 generated SDK tests. The report identifies the programs exercised on a fresh local chain.
+
 **[0.40 default build](docs/DEFAULT.md)** · 52 paired numeric exits match, including 29 rejections. [Signed SDK replay](research/mixed-bundle/)
 
 [Reserved raw witness signatures](research/raw-session/) · Both signing sessions reconstruct five channel spends per development chain and preserve every byte before each signature.

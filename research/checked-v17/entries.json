@@ -1,0 +1,92 @@
+[
+  {
+    "path": "commitment",
+    "kind": "lock",
+    "name": "unlock",
+    "entry": "commitment-unlock",
+    "scope": "fiber",
+    "bytes": 52032,
+    "elf": "4f48df797697653fa9b0989268016bc141bc7e40560f16ebbdd26e6df197a58c",
+    "effects": "8b308a003ade88817221ba8b6dcf91ca8e0eee4f75d3772a1418b4383236b6bf",
+    "plans": 142,
+    "proof": "27c46c5ce40c437dd0fe15d005ad3c1d413ebc553c4bd21348cc393303e0e7c6",
+    "selectors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "commitment",
+    "kind": "action",
+    "name": "diagnostic",
+    "entry": "commitment-diagnostic",
+    "scope": "fiber",
+    "bytes": 51992,
+    "elf": "89f8a9ec3ff9bcc3cbd255d10eb632421ad4512eabd520672782d137a06d478d",
+    "effects": "8b308a003ade88817221ba8b6dcf91ca8e0eee4f75d3772a1418b4383236b6bf",
+    "plans": 142,
+    "proof": "27c46c5ce40c437dd0fe15d005ad3c1d413ebc553c4bd21348cc393303e0e7c6",
+    "selectors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tests": [
+      10,
+      0,
+      2
+    ]
+  },
+  {
+    "path": "funding",
+    "kind": "lock",
+    "name": "unlock",
+    "entry": "funding-unlock",
+    "scope": "fiber",
+    "bytes": 13968,
+    "elf": "7fd1e8b9c6a482704790d289cf6e9d0f71c3564215725d3022b408b5b4e603df",
+    "effects": "49ba9cd00b0b0fb303703084c4604fd7ccd534669925dbd609978dd4285da366",
+    "plans": 30,
+    "proof": "9b17df37d92b30bfc750c5848a74d95d6a87fbd8cfd2a13786a2e7d152df1cd7",
+    "selectors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tests": [
+      3,
+      0,
+      9
+    ]
+  },
+  {
+    "path": "funding",
+    "kind": "action",
+    "name": "diagnostic",
+    "entry": "funding-diagnostic",
+    "scope": "fiber",
+    "bytes": 13928,
+    "elf": "affa469b67ab9ed045e54bb910f8a7f7e59147c8b5897335d16e6ae10f5cb749",
+    "effects": "49ba9cd00b0b0fb303703084c4604fd7ccd534669925dbd609978dd4285da366",
+    "plans": 30,
+    "proof": "9b17df37d92b30bfc750c5848a74d95d6a87fbd8cfd2a13786a2e7d152df1cd7",
+    "selectors": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tests": [
+      10,
+      0,
+      2
+    ]
+  },
+  {
+    "path": "src/main.cell",
+    "kind": "action",
+    "name": "verify",
+    "entry": "src_main.cell-verify",
+    "scope": "fiber",
+    "bytes": 1912,
+    "elf": "9c6404addcca3ede6fbc76e25ff42e734608e8e36bfc7397cec666b6fa2d5b0a",
+    "effects": "a1ddde455b0e8d49d28ac4ae90c5b48db21750e47ab1159c32222b9d137702b0",
+    "plans": 7,
+    "proof": "c52b52891110542735dd12dbfb062a29833d14e74268929e94aca2897fb537f1",
+    "selectors": "a55fcf524907deaeb566447b8c6d1d6a6b6aac95653ffb7fe0388504e6b98c5b",
+    "tests": [
+      10,
+      0,
+      2
+    ]
+  }
+]
