@@ -28,7 +28,7 @@
 | Original authors | Nervos Network, including quake, Quake Wang and jjy · [Full upstream history](https://github.com/nervosnetwork/fiber-scripts/commits/6bfcebfb62f2eee2af2cec881eaa795595268c58) |
 | Upstream license | No repository-wide license found at this pin |
 | New implementation | [MIT](LICENSE) · [Attribution and scope](NOTICE.md) |
-| Compiler | [CellScript `246a0694`](https://github.com/CellScript-Labs/CellScript/commit/246a0694582619ed54f2f2d2f53d1fc730713fe9), Edition 2027, authoring v16 |
+| Compiler | [CellScript `ff66ab05`](https://github.com/CellScript-Labs/CellScript/commit/ff66ab053e07440c522b0b68929be8cb2570d69d), Edition 2027, authoring v17 |
 
 ## Maintainer Invitation
 

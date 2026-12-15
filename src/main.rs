@@ -34,9 +34,9 @@ fn main() {
             assert_eq!(selected["ckb_script_group"]["group_kind"], role);
             let effects = &selected["effects"];
             let (process, reads, count, helpers) = if package == "funding" {
-                (json!(["exec"]), 6, 30, vec!["helper:validate"])
+                (json!(["exec"]), 6, 35, vec!["helper:validate"])
             } else {
-                (json!(["spawn", "wait"]), 16, 142, vec!["helper:authenticate", "helper:revoke"])
+                (json!(["spawn", "wait"]), 16, 147, vec!["helper:authenticate", "helper:revoke"])
             };
             assert_eq!(effects["process_ops"], process);
             assert_eq!(effects["context_reads"].as_array().unwrap().len(), reads);

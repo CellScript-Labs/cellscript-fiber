@@ -1,14 +1,16 @@
 # Default build and signed replay
 
-The [compiler pin](https://github.com/CellScript-Labs/CellScript/commit/246a0694582619ed54f2f2d2f53d1fc730713fe9) uses Edition 2027, authoring v16.
+The [compiler pin](https://github.com/CellScript-Labs/CellScript/commit/ff66ab053e07440c522b0b68929be8cb2570d69d) uses Edition 2027, authoring v17.
 52 paired numeric exits match, including 29 rejections. Both Locks run all 19 upstream tests directly. The funding Lock transfers execution to the Schnorr verifier. The commitment Lock spawns the pinned authentication program. The signed review covers five committed spends and a positive dry run with reordered dependencies. The diagnostic harness has a separate entry type and supplies no deployment evidence.
 
 | Corpus | Program | Pairs | Accepted | Group cycles | Tx bytes | ELF B | CKB | Stack B | Touched B |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [funding](funding.json) | Rust | 12 | 5 | 10,342,631 | 4,873 | 74,280 | 74,341 | 2,576 | 618,496 |
-| [funding](funding.json) | CellScript | 12 | 5 | 9,816,753 | 4,873 | 14,328 | 14,389 | 3,856 | 24,576 |
+| [funding](funding.json) | CellScript | 12 | 5 | 9,725,251 | 4,873 | 14,328 | 14,389 | 3,904 | 24,576 |
 | [commitments](commitments.json) | Rust | 40 | 18 | 36,593,315 | 22,691 | 107,472 | 107,533 | 3,776 | 655,360 |
-| [commitments](commitments.json) | CellScript | 40 | 18 | 34,928,552 | 22,691 | 53,296 | 53,357 | 14,576 | 73,728 |
+| [commitments](commitments.json) | CellScript | 40 | 18 | 34,657,565 | 22,691 | 53,616 | 53,677 | 14,704 | 73,728 |
+
+The v17 Locks use fixed witness widths and bulk hash appends. Settlement reads the little-endian amount through a typed witness view. Compared with the [previous default](https://github.com/CellScript-Labs/cellscript-fiber/blob/6b91db1cb2d7a9fc9cab9ef45f6af057cffbdfbf/docs/DEFAULT.md), Funding saves 91,502 cycles and adds 48 bytes of peak stack. Commitment saves 270,987 cycles and adds 128 bytes of peak stack and 320 ELF bytes. Transaction lengths and numeric exits agree in every pair.
 
 Each program runs once per fixture. Cycles and serialized transaction
 bytes are sums. The rows include rejected cases. Code dependency changes
@@ -20,18 +22,7 @@ The JSON rows retain individual observations.
 
 ## Reproduce
 
-Start with a full Git clone, the [project toolchain](../README.md#reproduce)
-and Node 22.18 or newer with npm. From the repository root, run
-
-```sh
-./research/mixed-bundle/replay.sh
-```
-
-This includes the paired VM suite and [offline node replay](signed.json).
-The [signed review](../research/mixed-bundle/) checks transaction bytes
-through the generated Developer and Architect builders. The two modes
-share the same [compiler revision](../compiler.rev) and use the
-[pinned SDK](../research/mixed-bundle/sdk.rev).
+Build the pinned default programs using the [project prerequisites](../README.md#reproduce). Run the replay, witness and failure ABI tests. The [signed transactions](signed.json) can also be replayed with the node crate’s receipt tests. The [mixed bundle study](../research/mixed-bundle/) records the earlier SDK comparison.
 
 The selected deployment identities are part of these fixtures. Any ELF
 change requires fresh dependency resolution and signature review.

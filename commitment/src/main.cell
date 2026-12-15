@@ -20,9 +20,23 @@ error CommitmentError {
     AuthError = 23,
 }
 
+struct WitnessHeader has fixed, serializable {
+    size: u32,
+    lock_start: u32,
+    input_start: u32,
+    output_start: u32,
+}
+
+const HEADER: u64 = encoded_size::<WitnessHeader>();
+const WORD: u64 = encoded_size::<Hash>();
+const SIGNATURE: u64 = 3 * WORD;
+
 // Script args follow the 53-byte Molecule Script prefix.
 const ARG: u64 = 53;
-const PARTIES: u64 = 72;
+struct SettlementAmount has fixed, serializable { value: u128, }
+const AMOUNT_BYTES: u64 = encoded_size::<SettlementAmount>();
+const PARTY_BYTES: u64 = 20 + AMOUNT_BYTES;
+const PARTIES: u64 = 2 * PARTY_BYTES;
 const REMOTE: u64 = 254;
 const LOCAL: u64 = 255;
 
@@ -88,7 +102,7 @@ fn timestamp() -> u64 {
 // followed by the aggregate key hash, delay and big-endian new version.
 fn revoke() -> u64 {
     let w = source::group_input(0);
-    require witness::size(w) == 121 else CommitmentError::WitnessLenError;
+    require witness::size(w) == 25 + SIGNATURE else CommitmentError::WitnessLenError;
     for i in 0..8 {
         let old = ckb::cell_lock_u8(w, ARG + 28 + i);
         let next = witness::byte(w, 17 + i);
@@ -110,7 +124,10 @@ fn revoke() -> u64 {
     ).0;
     let mut payload: Vec<u8> = Vec::new();
     payload.push(7 as u8);
-    for i in 25..121 { payload.push(witness::byte(w, i) as u8); }
+    for i in 0..3 {
+        let part = witness::bytes32(w, 25 + i * WORD);
+        payload.extend_from_slice(part);
+    }
     payload.extend_from_slice(digest);
     for i in 0..20 { payload.push(ckb::cell_lock_u8(w, ARG + i) as u8); }
     let selected = auth_index();
@@ -120,10 +137,7 @@ fn revoke() -> u64 {
 }
 
 fn amount_at(offset: u64) -> u128 {
-    let w = source::group_input(0);
-    let low = witness::u64_le(w, offset) as u128;
-    let high = witness::u64_le(w, offset + 8) as u128;
-    return high * 4294967296 * 4294967296 + low;
+    return witness::view_at::<SettlementAmount>(source::group_input(0), offset).value;
 }
 
 fn preimage(entry: u64, width: u64, unlock: u64) -> bool {
@@ -150,7 +164,11 @@ fn authenticate(unlock: u64, key: u64, selected: u64, digest: Hash) -> u64 {
     let w = source::group_input(0);
     let mut payload: Vec<u8> = Vec::new();
     payload.push(0 as u8);
-    for i in 0..65 { payload.push(witness::byte(w, unlock + 2 + i) as u8); }
+    for i in 0..2 {
+        let part = witness::bytes32(w, unlock + 2 + i * WORD);
+        payload.extend_from_slice(part);
+    }
+    payload.push(witness::byte(w, unlock + 2 + 2 * WORD) as u8);
     let message = digest.0;
     payload.extend_from_slice(message);
     for i in 0..20 { payload.push(witness::byte(w, key + i) as u8); }
@@ -201,9 +219,10 @@ fn validate() -> u64 {
     }
     let n = witness::size(w);
     require n >= 17 else CommitmentError::WitnessLenError;
-    for i in 0..4 {
-        require witness::u32_le(w, i * 4) == 16 else CommitmentError::EmptyWitnessArgsError;
-    }
+    require (witness::view_at::<WitnessHeader>(w, 0).size as u64) == HEADER else CommitmentError::EmptyWitnessArgsError;
+    require (witness::view_at::<WitnessHeader>(w, 0).lock_start as u64) == HEADER else CommitmentError::EmptyWitnessArgsError;
+    require (witness::view_at::<WitnessHeader>(w, 0).input_start as u64) == HEADER else CommitmentError::EmptyWitnessArgsError;
+    require (witness::view_at::<WitnessHeader>(w, 0).output_start as u64) == HEADER else CommitmentError::EmptyWitnessArgsError;
     if witness::byte(w, 16) == 0 { return revoke(); }
     require n >= 18 else CommitmentError::WitnessLenError;
     let pending = witness::byte(w, 17);
